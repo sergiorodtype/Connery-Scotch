@@ -60,7 +60,7 @@ shapes = (
 ref = U;
 },
 {
-pos = (658,194);
+pos = (654,194);
 ref = horncomb;
 }
 );
@@ -80,7 +80,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 668;
+width = 664;
 },
 {
 background = {
