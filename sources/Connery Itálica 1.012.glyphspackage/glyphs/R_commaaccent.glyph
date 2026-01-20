@@ -62,7 +62,7 @@ shapes = (
 ref = R;
 },
 {
-pos = (295,0);
+pos = (296,0);
 ref = commaaccentcomb;
 }
 );
