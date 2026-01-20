@@ -1,0 +1,186 @@
+{
+color = 8;
+glyphname = dieresiscombsmcp_gravecombsmcp.smcp;
+layers = (
+{
+background = {
+shapes = (
+{
+alignment = 1;
+ref = dieresiscomb.smcp;
+},
+{
+alignment = -1;
+angle = 10;
+pos = (163,91);
+ref = gravecomb.smcp;
+}
+);
+};
+layerId = "46DCCA9C-8ACC-4B7E-AA11-BF84ACA4CBBA";
+shapes = (
+{
+alignment = 1;
+ref = dieresiscomb.smcp;
+},
+{
+alignment = -1;
+angle = 10;
+pos = (163,91);
+ref = gravecomb.smcp;
+}
+);
+width = 233;
+},
+{
+background = {
+shapes = (
+{
+alignment = 1;
+ref = dieresiscomb.smcp;
+},
+{
+alignment = -1;
+angle = 10;
+pos = (166,89);
+ref = gravecomb.smcp;
+}
+);
+};
+layerId = m005;
+shapes = (
+{
+alignment = 1;
+ref = dieresiscomb.smcp;
+},
+{
+alignment = -1;
+angle = 10;
+pos = (166,89);
+ref = gravecomb.smcp;
+}
+);
+width = 259;
+},
+{
+background = {
+shapes = (
+{
+alignment = 1;
+ref = dieresiscomb.smcp;
+},
+{
+alignment = -1;
+angle = 10;
+pos = (177,100);
+ref = gravecomb.smcp;
+}
+);
+};
+layerId = "59504889-CB00-402A-85FD-B384B1F06D0E";
+shapes = (
+{
+alignment = 1;
+ref = dieresiscomb.smcp;
+},
+{
+alignment = -1;
+angle = 10;
+pos = (177,100);
+ref = gravecomb.smcp;
+}
+);
+width = 302;
+},
+{
+background = {
+shapes = (
+{
+alignment = 1;
+ref = dieresiscomb.smcp;
+},
+{
+alignment = -1;
+angle = 10;
+pos = (160,101);
+ref = gravecomb.smcp;
+}
+);
+};
+layerId = m004;
+shapes = (
+{
+alignment = 1;
+ref = dieresiscomb.smcp;
+},
+{
+alignment = -1;
+angle = 10;
+pos = (160,101);
+ref = gravecomb.smcp;
+}
+);
+width = 233;
+},
+{
+background = {
+shapes = (
+{
+alignment = 1;
+ref = dieresiscomb.smcp;
+},
+{
+alignment = -1;
+angle = 10;
+pos = (158,89);
+ref = gravecomb.smcp;
+}
+);
+};
+layerId = master01;
+shapes = (
+{
+alignment = 1;
+ref = dieresiscomb.smcp;
+},
+{
+alignment = -1;
+angle = 10;
+pos = (158,89);
+ref = gravecomb.smcp;
+}
+);
+width = 259;
+},
+{
+background = {
+shapes = (
+{
+alignment = 1;
+ref = dieresiscomb.smcp;
+},
+{
+alignment = -1;
+angle = 10;
+pos = (169,93);
+ref = gravecomb.smcp;
+}
+);
+};
+layerId = m006;
+shapes = (
+{
+alignment = 1;
+ref = dieresiscomb.smcp;
+},
+{
+alignment = -1;
+angle = 10;
+pos = (169,93);
+ref = gravecomb.smcp;
+}
+);
+width = 302;
+}
+);
+}

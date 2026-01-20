@@ -1,0 +1,225 @@
+{
+color = 8;
+glyphname = questiondown;
+kernLeft = questiondown;
+kernRight = questiondown;
+layers = (
+{
+background = {
+shapes = (
+{
+angle = 180;
+pos = (392,483);
+ref = question;
+}
+);
+};
+layerId = master01;
+shapes = (
+{
+angle = 180;
+pos = (392,483);
+ref = question;
+}
+);
+userData = {
+com.hugojourdan.ColorFlow = {
+"0" = 0;
+"1" = 0;
+"10" = 0;
+"11" = 0;
+"2" = 0;
+"3" = 0;
+"4" = 0;
+"5" = 0;
+"6" = 0;
+"7" = 0;
+"8" = 0;
+"9" = 0;
+};
+};
+width = 391;
+},
+{
+background = {
+shapes = (
+{
+angle = 180;
+pos = (375,483);
+ref = question;
+}
+);
+};
+layerId = "46DCCA9C-8ACC-4B7E-AA11-BF84ACA4CBBA";
+shapes = (
+{
+angle = 180;
+pos = (375,483);
+ref = question;
+}
+);
+userData = {
+com.hugojourdan.ColorFlow = {
+"0" = 0;
+"1" = 0;
+"10" = 0;
+"11" = 0;
+"2" = 0;
+"3" = 0;
+"4" = 0;
+"5" = 0;
+"6" = 0;
+"7" = 0;
+"8" = 0;
+"9" = 0;
+};
+};
+width = 375;
+},
+{
+background = {
+shapes = (
+{
+angle = 180;
+pos = (378,483);
+ref = question;
+}
+);
+};
+layerId = "59504889-CB00-402A-85FD-B384B1F06D0E";
+shapes = (
+{
+angle = 180;
+pos = (378,483);
+ref = question;
+}
+);
+userData = {
+com.hugojourdan.ColorFlow = {
+"0" = 0;
+"1" = 0;
+"10" = 0;
+"11" = 0;
+"2" = 0;
+"3" = 0;
+"4" = 0;
+"5" = 0;
+"6" = 0;
+"7" = 0;
+"8" = 0;
+"9" = 0;
+};
+};
+width = 377;
+},
+{
+background = {
+shapes = (
+{
+angle = 180;
+pos = (375,483);
+ref = question;
+}
+);
+};
+layerId = m004;
+shapes = (
+{
+angle = 180;
+pos = (375,483);
+ref = question;
+}
+);
+userData = {
+com.hugojourdan.ColorFlow = {
+"0" = 0;
+"1" = 0;
+"10" = 0;
+"11" = 0;
+"2" = 0;
+"3" = 0;
+"4" = 0;
+"5" = 0;
+"6" = 0;
+"7" = 0;
+"8" = 0;
+"9" = 0;
+};
+};
+width = 375;
+},
+{
+background = {
+shapes = (
+{
+angle = 180;
+pos = (392,483);
+ref = question;
+}
+);
+};
+layerId = m005;
+shapes = (
+{
+angle = 180;
+pos = (392,483);
+ref = question;
+}
+);
+userData = {
+com.hugojourdan.ColorFlow = {
+"0" = 0;
+"1" = 0;
+"10" = 0;
+"11" = 0;
+"2" = 0;
+"3" = 0;
+"4" = 0;
+"5" = 0;
+"6" = 0;
+"7" = 0;
+"8" = 0;
+"9" = 0;
+};
+};
+width = 391;
+},
+{
+background = {
+shapes = (
+{
+angle = 180;
+pos = (378,483);
+ref = question;
+}
+);
+};
+layerId = m006;
+shapes = (
+{
+angle = 180;
+pos = (378,483);
+ref = question;
+}
+);
+userData = {
+com.hugojourdan.ColorFlow = {
+"0" = 0;
+"1" = 0;
+"10" = 0;
+"11" = 0;
+"2" = 0;
+"3" = 0;
+"4" = 0;
+"5" = 0;
+"6" = 0;
+"7" = 0;
+"8" = 0;
+"9" = 0;
+};
+};
+width = 377;
+}
+);
+unicode = 191;
+}
