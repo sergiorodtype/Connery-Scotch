@@ -20,7 +20,7 @@ shapes = (
 ref = Uhorn;
 },
 {
-pos = (300,194);
+pos = (307,194);
 ref = gravecomb;
 }
 );
@@ -40,7 +40,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 664;
+width = 687;
 },
 {
 background = {
@@ -144,7 +144,7 @@ shapes = (
 ref = Uhorn;
 },
 {
-pos = (308,194);
+pos = (307,194);
 ref = gravecomb;
 }
 );
@@ -164,7 +164,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 664;
+width = 669;
 },
 {
 background = {
