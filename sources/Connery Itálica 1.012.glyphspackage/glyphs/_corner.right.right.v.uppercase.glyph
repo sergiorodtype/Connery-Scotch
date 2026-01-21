@@ -1,0 +1,86 @@
+{
+export = 0;
+glyphname = _corner.right.right.v.uppercase;
+layers = (
+{
+anchors = (
+{
+name = left;
+pos = (8,41);
+},
+{
+name = origin;
+pos = (23,118);
+},
+{
+name = right;
+pos = (-13,118);
+}
+);
+layerId = "46DCCA9C-8ACC-4B7E-AA11-BF84ACA4CBBA";
+shapes = (
+{
+closed = 0;
+nodes = (
+(0,0,l),
+(13,64,o),
+(46,77,o),
+(84,77,cs),
+(101,77,l),
+(109,118,l),
+(-23,118,l)
+);
+}
+);
+width = 79;
+},
+{
+anchors = (
+{
+name = left;
+pos = (7,30);
+},
+{
+name = origin;
+pos = (24,122);
+},
+{
+name = right;
+pos = (-12,122);
+}
+);
+layerId = m005;
+shapes = (
+{
+closed = 0;
+nodes = (
+(0,0,l),
+(12,62,o),
+(41,71,o),
+(89,71,cs),
+(108,71,l),
+(118,122,l),
+(-23,122,l)
+);
+}
+);
+width = 74;
+},
+{
+layerId = "59504889-CB00-402A-85FD-B384B1F06D0E";
+width = 200;
+},
+{
+layerId = m004;
+width = 200;
+},
+{
+layerId = master01;
+width = 200;
+},
+{
+layerId = m006;
+width = 200;
+}
+);
+}

@@ -8,11 +8,11 @@ layers = (
 background = {
 shapes = (
 {
-pos = (220,0);
+pos = (224,0);
 ref = e;
 },
 {
-pos = (376,0);
+pos = (380,0);
 ref = circumflexcomb_gravecomb;
 }
 );
@@ -89,11 +89,11 @@ width = 472;
 background = {
 shapes = (
 {
-pos = (880,0);
+pos = (896,0);
 ref = e;
 },
 {
-pos = (1057,0);
+pos = (1073,0);
 ref = circumflexcomb_gravecomb;
 }
 );
