@@ -1,8 +1,5 @@
 {
 displayStrings = (
-"Ř",
-R,
-"/_corner.left.left.v.uppercase   /_corner.right.left.v.uppercase V/_corner.left.right.v.uppercase   /_corner.right.right.v.uppercase",
-"/nbspace"
+"/_corner.left.left.v.uppercase   /_corner.right.left.v.uppercase V/_corner.left.right.v.uppercase   /_corner.right.right.v.uppercase"
 );
 }
