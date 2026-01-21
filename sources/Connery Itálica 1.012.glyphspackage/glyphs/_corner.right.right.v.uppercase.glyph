@@ -67,8 +67,36 @@ nodes = (
 width = 74;
 },
 {
+anchors = (
+{
+name = left;
+pos = (8,41);
+},
+{
+name = origin;
+pos = (27,136);
+},
+{
+name = right;
+pos = (-30,136);
+}
+);
 layerId = "59504889-CB00-402A-85FD-B384B1F06D0E";
-width = 200;
+shapes = (
+{
+closed = 0;
+nodes = (
+(0,0,l),
+(8,40,o),
+(29,54,o),
+(73,54,cs),
+(105,54,l),
+(121,136,l),
+(-62,136,l)
+);
+}
+);
+width = 94;
 },
 {
 layerId = m004;
