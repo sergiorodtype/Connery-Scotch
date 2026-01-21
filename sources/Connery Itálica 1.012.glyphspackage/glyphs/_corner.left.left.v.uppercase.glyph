@@ -6,15 +6,15 @@ layers = (
 anchors = (
 {
 name = left;
-pos = (159,118);
+pos = (169,118);
 },
 {
 name = origin;
-pos = (111,118);
+pos = (122,118);
 },
 {
 name = right;
-pos = (95,34);
+pos = (105,35);
 }
 );
 layerId = "46DCCA9C-8ACC-4B7E-AA11-BF84ACA4CBBA";
@@ -22,39 +22,95 @@ shapes = (
 {
 closed = 0;
 nodes = (
-(173,118,l),
-(23,118,l),
-(15,77,l),
-(28,77,ls),
-(76,77,o),
-(101,67,o),
-(88,0,c)
+(180,118,l),
+(33,118,l),
+(25,77,l),
+(45,77,ls),
+(83,77,o),
+(111,64,o),
+(99,0,c)
 );
 }
 );
-width = 88;
-},
-{
-layerId = m005;
-width = 600;
-},
-{
-layerId = "59504889-CB00-402A-85FD-B384B1F06D0E";
-width = 600;
+width = 99;
 },
 {
 anchors = (
 {
 name = left;
-pos = (71,114);
+pos = (170,122);
 },
 {
 name = origin;
-pos = (23,114);
+pos = (116,122);
 },
 {
 name = right;
-pos = (7,34);
+pos = (99,38);
+}
+);
+layerId = m005;
+shapes = (
+{
+closed = 0;
+nodes = (
+(188,122,l),
+(24,122,l),
+(15,71,l),
+(32,71,ls),
+(80,71,o),
+(103,56,o),
+(92,0,cs)
+);
+}
+);
+width = 92;
+},
+{
+anchors = (
+{
+name = left;
+pos = (188,146);
+},
+{
+name = origin;
+pos = (122,146);
+},
+{
+name = right;
+pos = (100,34);
+}
+);
+layerId = "59504889-CB00-402A-85FD-B384B1F06D0E";
+shapes = (
+{
+closed = 0;
+nodes = (
+(201,146,l),
+(28,146,l),
+(12,64,l),
+(31,64,ls),
+(75,64,o),
+(103,45,o),
+(94,0,c)
+);
+}
+);
+width = 94;
+},
+{
+anchors = (
+{
+name = left;
+pos = (159,114);
+},
+{
+name = origin;
+pos = (111,114);
+},
+{
+name = right;
+pos = (95,34);
 }
 );
 layerId = m004;
@@ -62,25 +118,81 @@ shapes = (
 {
 closed = 0;
 nodes = (
-(95,114,l),
-(-64,114,l),
-(-72,81,l),
-(-59,81,ls),
-(-11,81,o),
-(11,61,o),
-(0,0,c)
+(183,114,l),
+(22,114,l),
+(16,81,l),
+(29,81,ls),
+(77,81,o),
+(99,61,o),
+(88,0,c)
 );
 }
 );
-width = 73;
+width = 88;
 },
 {
+anchors = (
+{
+name = left;
+pos = (163,107);
+},
+{
+name = origin;
+pos = (109,107);
+},
+{
+name = right;
+pos = (96,38);
+}
+);
 layerId = master01;
-width = 600;
+shapes = (
+{
+closed = 0;
+nodes = (
+(181,107,l),
+(21,107,l),
+(15,71,l),
+(28,71,ls),
+(76,71,o),
+(100,56,o),
+(89,0,cs)
+);
+}
+);
+width = 89;
 },
 {
+anchors = (
+{
+name = left;
+pos = (176,112);
+},
+{
+name = origin;
+pos = (110,112);
+},
+{
+name = right;
+pos = (94,34);
+}
+);
 layerId = m006;
-width = 600;
+shapes = (
+{
+closed = 0;
+nodes = (
+(187,112,l),
+(20,112,l),
+(12,71,l),
+(25,71,ls),
+(69,71,o),
+(97,52,o),
+(88,0,c)
+);
+}
+);
+width = 88;
 }
 );
 }

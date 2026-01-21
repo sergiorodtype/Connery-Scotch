@@ -25,6 +25,20 @@ com.hugojourdan.ColorFlow = {
 width = 195;
 },
 {
+anchors = (
+{
+name = left;
+pos = (22,88);
+},
+{
+name = origin;
+pos = (5,0);
+},
+{
+name = right;
+pos = (46,0);
+}
+);
 layerId = "46DCCA9C-8ACC-4B7E-AA11-BF84ACA4CBBA";
 userData = {
 com.hugojourdan.ColorFlow = {
@@ -85,20 +99,6 @@ com.hugojourdan.ColorFlow = {
 width = 195;
 },
 {
-anchors = (
-{
-name = left;
-pos = (-115,0);
-},
-{
-name = origin;
-pos = (-47,0);
-},
-{
-name = right;
-pos = (-29,92);
-}
-);
 background = {
 anchors = (
 {

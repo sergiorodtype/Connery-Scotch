@@ -48,29 +48,14 @@ nodes = (
 };
 hints = (
 {
-name = _corner.right.right.leg.upprercase;
+name = _corner.left.left.v.uppercase;
 options = 1;
 origin = (0,6);
-scale = (1.07,1);
 type = Corner;
 },
 {
-name = _corner.left.left.leg.upprercase;
+name = _corner.left.right.v.uppercase;
 origin = (0,5);
-scale = (0.86,1);
-type = Corner;
-},
-{
-name = _corner.left.right.leg.upprercase;
-options = 1;
-origin = (0,2);
-scale = (0.82,1);
-type = Corner;
-},
-{
-name = _corner.left.left.leg.upprercase;
-origin = (0,1);
-scale = (1.05,1);
 type = Corner;
 }
 );
@@ -152,28 +137,14 @@ nodes = (
 };
 hints = (
 {
-name = _corner.left.left.leg.upprercase;
-origin = (0,5);
-scale = (0.88,1);
-type = Corner;
-},
-{
-name = _corner.left.right.leg.upprercase;
-options = 1;
-origin = (0,2);
-scale = (0.82,1);
-type = Corner;
-},
-{
-name = _corner.left.left.leg.upprercase;
-origin = (0,1);
-scale = (1.05,1);
-type = Corner;
-},
-{
 name = _corner.left.left.v.uppercase;
 options = 1;
 origin = (0,6);
+type = Corner;
+},
+{
+name = _corner.left.right.v.uppercase;
+origin = (0,5);
 type = Corner;
 }
 );
@@ -257,29 +228,14 @@ nodes = (
 };
 hints = (
 {
-name = _corner.right.right.leg.upprercase;
+name = _corner.left.left.v.uppercase;
 options = 1;
 origin = (0,6);
-scale = (0.95,1);
 type = Corner;
 },
 {
-name = _corner.left.left.leg.upprercase;
+name = _corner.left.right.v.uppercase;
 origin = (0,5);
-scale = (0.88,1);
-type = Corner;
-},
-{
-name = _corner.left.right.leg.upprercase;
-options = 1;
-origin = (0,2);
-scale = (0.82,1);
-type = Corner;
-},
-{
-name = _corner.left.left.leg.upprercase;
-origin = (0,1);
-scale = (1.05,1);
 type = Corner;
 }
 );
@@ -363,28 +319,14 @@ nodes = (
 };
 hints = (
 {
-name = _corner.left.left.leg.upprercase;
-origin = (0,5);
-scale = (0.86,1);
-type = Corner;
-},
-{
-name = _corner.left.right.leg.upprercase;
-options = 1;
-origin = (0,2);
-scale = (0.82,1);
-type = Corner;
-},
-{
-name = _corner.left.left.leg.upprercase;
-origin = (0,1);
-scale = (1.05,1);
-type = Corner;
-},
-{
 name = _corner.left.left.v.uppercase;
 options = 1;
 origin = (0,6);
+type = Corner;
+},
+{
+name = _corner.left.right.v.uppercase;
+origin = (0,5);
 type = Corner;
 }
 );
@@ -466,6 +408,19 @@ nodes = (
 }
 );
 };
+hints = (
+{
+name = _corner.left.left.v.uppercase;
+options = 1;
+origin = (0,6);
+type = Corner;
+},
+{
+name = _corner.left.right.v.uppercase;
+origin = (0,5);
+type = Corner;
+}
+);
 layerId = m005;
 shapes = (
 {
@@ -544,28 +499,14 @@ nodes = (
 };
 hints = (
 {
-name = _corner.right.right.leg.upprercase;
+name = _corner.left.left.v.uppercase;
 options = 1;
 origin = (0,6);
 type = Corner;
 },
 {
-name = _corner.right.left.leg.upprercase;
+name = _corner.left.right.v.uppercase;
 origin = (0,5);
-scale = (0.9,1);
-type = Corner;
-},
-{
-name = _corner.left.right.leg.upprercase;
-options = 1;
-origin = (0,2);
-scale = (0.82,1);
-type = Corner;
-},
-{
-name = _corner.left.left.leg.upprercase;
-origin = (0,1);
-scale = (1.05,1);
 type = Corner;
 }
 );
