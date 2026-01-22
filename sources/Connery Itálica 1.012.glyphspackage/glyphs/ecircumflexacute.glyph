@@ -8,11 +8,11 @@ layers = (
 background = {
 shapes = (
 {
-pos = (5700,0);
+pos = (5900,0);
 ref = e;
 },
 {
-pos = (5856,0);
+pos = (6056,0);
 ref = circumflexcomb_acutecomb;
 }
 );
@@ -49,11 +49,11 @@ width = 462;
 background = {
 shapes = (
 {
-pos = (1024,0);
+pos = (1056,0);
 ref = e;
 },
 {
-pos = (1168,0);
+pos = (1200,0);
 ref = circumflexcomb_acutecomb;
 }
 );
@@ -90,11 +90,11 @@ width = 472;
 background = {
 shapes = (
 {
-pos = (6612,0);
+pos = (6844,0);
 ref = e;
 },
 {
-pos = (6785,0);
+pos = (7017,0);
 ref = circumflexcomb_acutecomb;
 }
 );
@@ -131,11 +131,11 @@ width = 534;
 background = {
 shapes = (
 {
-pos = (1824,0);
+pos = (1888,0);
 ref = e;
 },
 {
-pos = (1975,0);
+pos = (2039,0);
 ref = circumflexcomb_acutecomb;
 }
 );
@@ -172,11 +172,11 @@ width = 463;
 background = {
 shapes = (
 {
-pos = (5016,0);
+pos = (5192,0);
 ref = e;
 },
 {
-pos = (5166,0);
+pos = (5342,0);
 ref = circumflexcomb_acutecomb;
 }
 );
@@ -213,11 +213,11 @@ width = 468;
 background = {
 shapes = (
 {
-pos = (6156,0);
+pos = (6372,0);
 ref = e;
 },
 {
-pos = (6316,0);
+pos = (6532,0);
 ref = circumflexcomb_acutecomb;
 }
 );

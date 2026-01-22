@@ -1,5 +1,5 @@
 {
-color = 0;
+color = 4;
 glyphname = Wgrave;
 kernLeft = V;
 kernRight = V;
@@ -62,7 +62,7 @@ shapes = (
 ref = W;
 },
 {
-pos = (410,194);
+pos = (419,194);
 ref = gravecomb;
 }
 );
@@ -82,7 +82,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 953;
+width = 957;
 },
 {
 background = {
@@ -146,7 +146,7 @@ shapes = (
 ref = W;
 },
 {
-pos = (428,194);
+pos = (437,194);
 ref = gravecomb;
 }
 );
@@ -166,7 +166,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 954;
+width = 963;
 },
 {
 background = {

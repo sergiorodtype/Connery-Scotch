@@ -1,5 +1,5 @@
 {
-color = 0;
+color = 4;
 glyphname = Wacute;
 kernLeft = V;
 kernRight = V;
@@ -62,7 +62,7 @@ shapes = (
 ref = W;
 },
 {
-pos = (431,194);
+pos = (440,194);
 ref = acutecomb;
 }
 );
@@ -82,7 +82,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 953;
+width = 957;
 },
 {
 background = {
@@ -102,7 +102,7 @@ shapes = (
 ref = W;
 },
 {
-pos = (554,194);
+pos = (564,194);
 ref = acutecomb;
 }
 );
@@ -122,7 +122,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 1141;
+width = 1158;
 },
 {
 background = {
@@ -142,7 +142,7 @@ shapes = (
 ref = W;
 },
 {
-pos = (451,194);
+pos = (460,194);
 ref = acutecomb;
 }
 );
@@ -162,7 +162,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 954;
+width = 963;
 },
 {
 background = {
@@ -222,7 +222,7 @@ shapes = (
 ref = W;
 },
 {
-pos = (563,194);
+pos = (565,194);
 ref = acutecomb;
 }
 );
@@ -242,7 +242,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 1143;
+width = 1138;
 }
 );
 unicode = 7810;

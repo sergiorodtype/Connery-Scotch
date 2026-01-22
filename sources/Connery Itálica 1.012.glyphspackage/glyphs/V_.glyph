@@ -1,5 +1,5 @@
 {
-color = 0;
+color = 4;
 glyphname = V;
 kernLeft = V;
 kernRight = V;
@@ -56,6 +56,17 @@ type = Corner;
 {
 name = _corner.left.right.v.uppercase;
 origin = (0,5);
+type = Corner;
+},
+{
+name = _corner.right.right.v.uppercase;
+origin = (0,1);
+type = Corner;
+},
+{
+name = _corner.right.left.v.uppercase;
+options = 1;
+origin = (0,2);
 type = Corner;
 }
 );
@@ -193,7 +204,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 661;
+width = 664;
 },
 {
 background = {
@@ -350,6 +361,17 @@ type = Corner;
 name = _corner.left.right.v.uppercase;
 origin = (0,5);
 type = Corner;
+},
+{
+name = _corner.right.left.v.uppercase;
+options = 1;
+origin = (0,2);
+type = Corner;
+},
+{
+name = _corner.right.right.v.uppercase;
+origin = (0,1);
+type = Corner;
 }
 );
 layerId = m004;
@@ -386,7 +408,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 602;
+width = 669;
 },
 {
 background = {
@@ -541,6 +563,17 @@ type = Corner;
 name = _corner.left.right.v.uppercase;
 origin = (0,5);
 type = Corner;
+},
+{
+name = _corner.right.left.v.uppercase;
+options = 1;
+origin = (0,2);
+type = Corner;
+},
+{
+name = _corner.right.right.v.uppercase;
+origin = (0,1);
+type = Corner;
 }
 );
 layerId = m006;
@@ -577,7 +610,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 675;
+width = 742;
 }
 );
 unicode = 86;

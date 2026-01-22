@@ -23,16 +23,16 @@ shapes = (
 closed = 0;
 nodes = (
 (0,0,l),
-(13,64,o),
-(46,77,o),
-(84,77,cs),
-(101,77,l),
-(109,118,l),
+(13,62,o),
+(49,77,o),
+(88,77,cs),
+(104,77,l),
+(112,118,l),
 (-23,118,l)
 );
 }
 );
-width = 79;
+width = 89;
 },
 {
 anchors = (
@@ -64,7 +64,7 @@ nodes = (
 );
 }
 );
-width = 74;
+width = 94;
 },
 {
 anchors = (
@@ -99,16 +99,100 @@ nodes = (
 width = 94;
 },
 {
+anchors = (
+{
+name = left;
+pos = (8,41);
+},
+{
+name = origin;
+pos = (22,110);
+},
+{
+name = right;
+pos = (-14,110);
+}
+);
 layerId = m004;
-width = 200;
+shapes = (
+{
+closed = 0;
+nodes = (
+(0,0,l),
+(13,66,o),
+(50,77,o),
+(88,77,cs),
+(109,77,l),
+(115,110,l),
+(-25,110,l)
+);
+}
+);
+width = 94;
 },
 {
+anchors = (
+{
+name = left;
+pos = (8,41);
+},
+{
+name = origin;
+pos = (21,107);
+},
+{
+name = right;
+pos = (-15,107);
+}
+);
 layerId = master01;
-width = 200;
+shapes = (
+{
+closed = 0;
+nodes = (
+(0,0,l),
+(10,50,o),
+(47,71,o),
+(90,71,cs),
+(101,71,l),
+(107,107,l),
+(-27,107,l)
+);
+}
+);
+width = 87;
 },
 {
+anchors = (
+{
+name = left;
+pos = (8,41);
+},
+{
+name = origin;
+pos = (22,112);
+},
+{
+name = right;
+pos = (-14,112);
+}
+);
 layerId = m006;
-width = 200;
+shapes = (
+{
+closed = 0;
+nodes = (
+(0,0,l),
+(11,57,o),
+(44,71,o),
+(82,71,cs),
+(103,71,l),
+(110,112,l),
+(-26,112,l)
+);
+}
+);
+width = 89;
 }
 );
 }
