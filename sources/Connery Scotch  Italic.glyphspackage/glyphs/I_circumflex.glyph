@@ -62,7 +62,7 @@ shapes = (
 ref = I;
 },
 {
-pos = (82,194);
+pos = (83,194);
 ref = circumflexcomb;
 }
 );

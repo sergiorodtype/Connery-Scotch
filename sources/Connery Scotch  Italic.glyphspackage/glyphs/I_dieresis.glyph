@@ -62,7 +62,7 @@ shapes = (
 ref = I;
 },
 {
-pos = (62,194);
+pos = (63,194);
 ref = dieresiscomb;
 }
 );

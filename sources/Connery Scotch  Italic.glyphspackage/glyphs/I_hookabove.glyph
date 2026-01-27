@@ -20,7 +20,7 @@ shapes = (
 ref = I;
 },
 {
-pos = (129,194);
+pos = (130,194);
 ref = hookabovecomb;
 }
 );

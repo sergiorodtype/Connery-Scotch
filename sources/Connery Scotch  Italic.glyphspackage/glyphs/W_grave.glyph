@@ -62,7 +62,7 @@ shapes = (
 ref = W;
 },
 {
-pos = (419,194);
+pos = (423,194);
 ref = gravecomb;
 }
 );
@@ -82,7 +82,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 957;
+width = 960;
 },
 {
 background = {

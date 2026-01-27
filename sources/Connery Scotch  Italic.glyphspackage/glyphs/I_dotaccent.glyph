@@ -62,7 +62,7 @@ shapes = (
 ref = I;
 },
 {
-pos = (149,194);
+pos = (150,194);
 ref = dotaccentcomb;
 }
 );

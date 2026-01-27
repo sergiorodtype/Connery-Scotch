@@ -20,7 +20,7 @@ shapes = (
 ref = E;
 },
 {
-pos = (212,0);
+pos = (213,0);
 ref = dotbelowcomb;
 }
 );
@@ -100,7 +100,7 @@ shapes = (
 ref = E;
 },
 {
-pos = (319,0);
+pos = (316,0);
 ref = dotbelowcomb;
 }
 );
@@ -120,7 +120,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 699;
+width = 696;
 },
 {
 background = {

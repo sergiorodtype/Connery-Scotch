@@ -62,7 +62,7 @@ shapes = (
 ref = S;
 },
 {
-pos = (192,194);
+pos = (191,194);
 ref = caroncomb;
 }
 );
@@ -82,7 +82,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 508;
+width = 506;
 },
 {
 background = {

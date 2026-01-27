@@ -60,7 +60,7 @@ shapes = (
 ref = I;
 },
 {
-pos = (65,194);
+pos = (66,194);
 ref = tildecomb;
 }
 );

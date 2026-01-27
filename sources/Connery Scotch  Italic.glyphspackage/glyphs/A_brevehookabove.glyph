@@ -22,7 +22,7 @@ shapes = (
 ref = A;
 },
 {
-pos = (281,194);
+pos = (280,194);
 ref = brevecomb_hookabovecomb;
 }
 );
@@ -42,7 +42,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 674;
+width = 667;
 },
 {
 background = {
@@ -82,7 +82,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 702;
+width = 700;
 },
 {
 background = {

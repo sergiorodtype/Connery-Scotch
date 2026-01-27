@@ -42,7 +42,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 702;
+width = 700;
 },
 {
 background = {
@@ -62,7 +62,7 @@ shapes = (
 ref = A;
 },
 {
-pos = (297,194);
+pos = (296,194);
 ref = gravecomb;
 }
 );
@@ -82,7 +82,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 674;
+width = 667;
 },
 {
 background = {
