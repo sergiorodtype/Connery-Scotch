@@ -6,12 +6,12 @@ layers = (
 background = {
 shapes = (
 {
-pos = (14656,0);
+pos = (14784,0);
 ref = jdotless;
 },
 {
 alignment = 1;
-pos = (14745,0);
+pos = (14873,0);
 ref = acute;
 }
 );
@@ -33,11 +33,11 @@ width = 253;
 background = {
 shapes = (
 {
-pos = (12824,0);
+pos = (12936,0);
 ref = jdotless;
 },
 {
-pos = (12910,0);
+pos = (13022,0);
 ref = acute;
 }
 );
@@ -83,11 +83,11 @@ width = 410;
 background = {
 shapes = (
 {
-pos = (15114,0);
+pos = (15246,0);
 ref = jdotless;
 },
 {
-pos = (15209,0);
+pos = (15341,0);
 ref = acute;
 }
 );
@@ -108,11 +108,11 @@ width = 256;
 background = {
 shapes = (
 {
-pos = (17862,0);
+pos = (18018,0);
 ref = jdotless;
 },
 {
-pos = (17962,0);
+pos = (18118,0);
 ref = acute;
 }
 );

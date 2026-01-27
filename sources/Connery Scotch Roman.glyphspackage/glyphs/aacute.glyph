@@ -24,7 +24,7 @@ pos = (185,0);
 ref = acutecomb;
 }
 );
-width = 500;
+width = 496;
 },
 {
 background = {
