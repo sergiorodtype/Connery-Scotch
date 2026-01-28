@@ -1,0 +1,150 @@
+{
+color = 4;
+glyphname = jacute;
+layers = (
+{
+background = {
+shapes = (
+{
+ref = jdotless;
+},
+{
+pos = (97,0);
+ref = acutecomb;
+}
+);
+};
+layerId = "46DCCA9C-8ACC-4B7E-AA11-BF84ACA4CBBA";
+shapes = (
+{
+ref = jdotless;
+},
+{
+pos = (97,0);
+ref = acutecomb;
+}
+);
+width = 307;
+},
+{
+background = {
+shapes = (
+{
+ref = jdotless;
+},
+{
+pos = (83,0);
+ref = acutecomb;
+}
+);
+};
+layerId = m005;
+shapes = (
+{
+ref = jdotless;
+},
+{
+pos = (83,0);
+ref = acutecomb;
+}
+);
+width = 316;
+},
+{
+background = {
+shapes = (
+{
+ref = jdotless;
+},
+{
+pos = (119,0);
+ref = acutecomb;
+}
+);
+};
+layerId = "59504889-CB00-402A-85FD-B384B1F06D0E";
+shapes = (
+{
+ref = jdotless;
+},
+{
+pos = (119,0);
+ref = acutecomb;
+}
+);
+width = 394;
+},
+{
+background = {
+shapes = (
+{
+ref = jdotless;
+},
+{
+pos = (111,0);
+ref = acutecomb;
+}
+);
+};
+layerId = m004;
+shapes = (
+{
+ref = jdotless;
+},
+{
+pos = (111,0);
+ref = acutecomb;
+}
+);
+width = 313;
+},
+{
+background = {
+shapes = (
+{
+ref = jdotless;
+},
+{
+pos = (103,0);
+ref = acutecomb;
+}
+);
+};
+layerId = master01;
+shapes = (
+{
+ref = jdotless;
+},
+{
+pos = (103,0);
+ref = acutecomb;
+}
+);
+width = 320;
+},
+{
+background = {
+shapes = (
+{
+ref = jdotless;
+},
+{
+pos = (137,0);
+ref = acutecomb;
+}
+);
+};
+layerId = m006;
+shapes = (
+{
+ref = jdotless;
+},
+{
+pos = (137,0);
+ref = acutecomb;
+}
+);
+width = 389;
+}
+);
+}

@@ -1,0 +1,223 @@
+{
+color = 8;
+glyphname = northWestArrow;
+layers = (
+{
+background = {
+shapes = (
+{
+angle = 135;
+pos = (590,211);
+ref = rightArrow;
+}
+);
+};
+layerId = "46DCCA9C-8ACC-4B7E-AA11-BF84ACA4CBBA";
+shapes = (
+{
+angle = 135;
+pos = (590,211);
+ref = rightArrow;
+}
+);
+userData = {
+com.hugojourdan.ColorFlow = {
+"0" = 0;
+"1" = 0;
+"10" = 0;
+"11" = 0;
+"2" = 0;
+"3" = 0;
+"4" = 0;
+"5" = 0;
+"6" = 0;
+"7" = 0;
+"8" = 0;
+"9" = 0;
+};
+};
+width = 476;
+},
+{
+background = {
+shapes = (
+{
+angle = 135;
+pos = (611,203);
+ref = rightArrow;
+}
+);
+};
+layerId = master01;
+shapes = (
+{
+angle = 135;
+pos = (611,203);
+ref = rightArrow;
+}
+);
+userData = {
+com.hugojourdan.ColorFlow = {
+"0" = 0;
+"1" = 0;
+"10" = 0;
+"11" = 0;
+"2" = 0;
+"3" = 0;
+"4" = 0;
+"5" = 0;
+"6" = 0;
+"7" = 0;
+"8" = 0;
+"9" = 0;
+};
+};
+width = 506;
+},
+{
+background = {
+shapes = (
+{
+angle = 135;
+pos = (619,202);
+ref = rightArrow;
+}
+);
+};
+layerId = "59504889-CB00-402A-85FD-B384B1F06D0E";
+shapes = (
+{
+angle = 135;
+pos = (619,202);
+ref = rightArrow;
+}
+);
+userData = {
+com.hugojourdan.ColorFlow = {
+"0" = 0;
+"1" = 0;
+"10" = 0;
+"11" = 0;
+"2" = 0;
+"3" = 0;
+"4" = 0;
+"5" = 0;
+"6" = 0;
+"7" = 0;
+"8" = 0;
+"9" = 0;
+};
+};
+width = 520;
+},
+{
+background = {
+shapes = (
+{
+angle = 135;
+pos = (590,211);
+ref = rightArrow;
+}
+);
+};
+layerId = m004;
+shapes = (
+{
+angle = 135;
+pos = (590,211);
+ref = rightArrow;
+}
+);
+userData = {
+com.hugojourdan.ColorFlow = {
+"0" = 0;
+"1" = 0;
+"10" = 0;
+"11" = 0;
+"2" = 0;
+"3" = 0;
+"4" = 0;
+"5" = 0;
+"6" = 0;
+"7" = 0;
+"8" = 0;
+"9" = 0;
+};
+};
+width = 476;
+},
+{
+background = {
+shapes = (
+{
+angle = 135;
+pos = (611,203);
+ref = rightArrow;
+}
+);
+};
+layerId = m005;
+shapes = (
+{
+angle = 135;
+pos = (611,203);
+ref = rightArrow;
+}
+);
+userData = {
+com.hugojourdan.ColorFlow = {
+"0" = 0;
+"1" = 0;
+"10" = 0;
+"11" = 0;
+"2" = 0;
+"3" = 0;
+"4" = 0;
+"5" = 0;
+"6" = 0;
+"7" = 0;
+"8" = 0;
+"9" = 0;
+};
+};
+width = 506;
+},
+{
+background = {
+shapes = (
+{
+angle = 135;
+pos = (619,202);
+ref = rightArrow;
+}
+);
+};
+layerId = m006;
+shapes = (
+{
+angle = 135;
+pos = (619,202);
+ref = rightArrow;
+}
+);
+userData = {
+com.hugojourdan.ColorFlow = {
+"0" = 0;
+"1" = 0;
+"10" = 0;
+"11" = 0;
+"2" = 0;
+"3" = 0;
+"4" = 0;
+"5" = 0;
+"6" = 0;
+"7" = 0;
+"8" = 0;
+"9" = 0;
+};
+};
+width = 520;
+}
+);
+unicode = 8598;
+}

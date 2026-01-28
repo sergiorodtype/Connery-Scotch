@@ -1,0 +1,151 @@
+{
+color = 4;
+glyphname = IJ;
+layers = (
+{
+background = {
+shapes = (
+{
+ref = I;
+},
+{
+pos = (306,0);
+ref = J;
+}
+);
+};
+layerId = "46DCCA9C-8ACC-4B7E-AA11-BF84ACA4CBBA";
+shapes = (
+{
+ref = I;
+},
+{
+pos = (302,0);
+ref = J;
+}
+);
+width = 759;
+},
+{
+background = {
+shapes = (
+{
+ref = I;
+},
+{
+pos = (329,0);
+ref = J;
+}
+);
+};
+layerId = m005;
+shapes = (
+{
+ref = I;
+},
+{
+pos = (327,0);
+ref = J;
+}
+);
+width = 830;
+},
+{
+background = {
+shapes = (
+{
+ref = I;
+},
+{
+pos = (423,0);
+ref = J;
+}
+);
+};
+layerId = "59504889-CB00-402A-85FD-B384B1F06D0E";
+shapes = (
+{
+ref = I;
+},
+{
+pos = (423,0);
+ref = J;
+}
+);
+width = 1012;
+},
+{
+background = {
+shapes = (
+{
+ref = I;
+},
+{
+pos = (306,0);
+ref = J;
+}
+);
+};
+layerId = m004;
+shapes = (
+{
+ref = I;
+},
+{
+pos = (290,0);
+ref = J;
+}
+);
+width = 743;
+},
+{
+background = {
+shapes = (
+{
+ref = I;
+},
+{
+pos = (328,0);
+ref = J;
+}
+);
+};
+layerId = master01;
+shapes = (
+{
+ref = I;
+},
+{
+pos = (326,0);
+ref = J;
+}
+);
+width = 829;
+},
+{
+background = {
+shapes = (
+{
+ref = I;
+},
+{
+pos = (430,0);
+ref = J;
+}
+);
+};
+layerId = m006;
+shapes = (
+{
+ref = I;
+},
+{
+pos = (442,0);
+ref = J;
+}
+);
+width = 1050;
+}
+);
+unicode = 306;
+}

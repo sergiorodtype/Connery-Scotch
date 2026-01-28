@@ -1,0 +1,186 @@
+{
+color = 8;
+glyphname = dieresiscomb_gravecomb;
+layers = (
+{
+background = {
+shapes = (
+{
+alignment = 1;
+ref = dieresiscomb;
+},
+{
+alignment = -1;
+angle = 10;
+pos = (146,103);
+ref = gravecomb;
+}
+);
+};
+layerId = "46DCCA9C-8ACC-4B7E-AA11-BF84ACA4CBBA";
+shapes = (
+{
+alignment = 1;
+ref = dieresiscomb;
+},
+{
+alignment = -1;
+angle = 10;
+pos = (146,103);
+ref = gravecomb;
+}
+);
+width = 256;
+},
+{
+background = {
+shapes = (
+{
+alignment = 1;
+ref = dieresiscomb;
+},
+{
+alignment = -1;
+angle = 10;
+pos = (139,115);
+ref = gravecomb;
+}
+);
+};
+layerId = m005;
+shapes = (
+{
+alignment = 1;
+ref = dieresiscomb;
+},
+{
+alignment = -1;
+angle = 10;
+pos = (139,115);
+ref = gravecomb;
+}
+);
+width = 289;
+},
+{
+background = {
+shapes = (
+{
+alignment = 1;
+ref = dieresiscomb;
+},
+{
+alignment = -1;
+angle = 10;
+pos = (167,137);
+ref = gravecomb;
+}
+);
+};
+layerId = "59504889-CB00-402A-85FD-B384B1F06D0E";
+shapes = (
+{
+alignment = 1;
+ref = dieresiscomb;
+},
+{
+alignment = -1;
+angle = 10;
+pos = (167,137);
+ref = gravecomb;
+}
+);
+width = 414;
+},
+{
+background = {
+shapes = (
+{
+alignment = 1;
+ref = dieresiscomb;
+},
+{
+alignment = -1;
+angle = 10;
+pos = (149,93);
+ref = gravecomb;
+}
+);
+};
+layerId = m004;
+shapes = (
+{
+alignment = 1;
+ref = dieresiscomb;
+},
+{
+alignment = -1;
+angle = 10;
+pos = (149,93);
+ref = gravecomb;
+}
+);
+width = 262;
+},
+{
+background = {
+shapes = (
+{
+alignment = 1;
+ref = dieresiscomb;
+},
+{
+alignment = -1;
+angle = 10;
+pos = (136,101);
+ref = gravecomb;
+}
+);
+};
+layerId = master01;
+shapes = (
+{
+alignment = 1;
+ref = dieresiscomb;
+},
+{
+alignment = -1;
+angle = 10;
+pos = (136,101);
+ref = gravecomb;
+}
+);
+width = 289;
+},
+{
+background = {
+shapes = (
+{
+alignment = 1;
+ref = dieresiscomb;
+},
+{
+alignment = -1;
+angle = 10;
+pos = (169,131);
+ref = gravecomb;
+}
+);
+};
+layerId = m006;
+shapes = (
+{
+alignment = 1;
+ref = dieresiscomb;
+},
+{
+alignment = -1;
+angle = 10;
+pos = (169,131);
+ref = gravecomb;
+}
+);
+width = 414;
+}
+);
+}
