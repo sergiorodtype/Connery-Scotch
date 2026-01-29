@@ -1,5 +1,5 @@
 {
-color = 0;
+color = 4;
 glyphname = Ytilde;
 layers = (
 {
@@ -20,7 +20,7 @@ shapes = (
 ref = Y;
 },
 {
-pos = (242,194);
+pos = (250,194);
 ref = tildecomb;
 }
 );
@@ -40,7 +40,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 660;
+width = 673;
 },
 {
 background = {
@@ -60,7 +60,7 @@ shapes = (
 ref = Y;
 },
 {
-pos = (204,194);
+pos = (220,194);
 ref = tildecomb;
 }
 );
@@ -80,7 +80,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 584;
+width = 613;
 },
 {
 background = {
@@ -100,7 +100,7 @@ shapes = (
 ref = Y;
 },
 {
-pos = (322,194);
+pos = (314,194);
 ref = tildecomb;
 }
 );
@@ -120,7 +120,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 722;
+width = 745;
 },
 {
 background = {
@@ -140,7 +140,7 @@ shapes = (
 ref = Y;
 },
 {
-pos = (212,194);
+pos = (228,194);
 ref = tildecomb;
 }
 );
@@ -160,7 +160,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 594;
+width = 630;
 },
 {
 background = {
@@ -180,7 +180,7 @@ shapes = (
 ref = Y;
 },
 {
-pos = (231,194);
+pos = (240,194);
 ref = tildecomb;
 }
 );
@@ -200,7 +200,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 648;
+width = 661;
 },
 {
 background = {
@@ -220,7 +220,7 @@ shapes = (
 ref = Y;
 },
 {
-pos = (308,194);
+pos = (323,194);
 ref = tildecomb;
 }
 );
@@ -240,7 +240,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 708;
+width = 747;
 }
 );
 unicode = 7928;

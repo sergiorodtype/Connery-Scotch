@@ -20,7 +20,7 @@ shapes = (
 ref = I;
 },
 {
-pos = (130,194);
+pos = (136,194);
 ref = hookabovecomb;
 }
 );
@@ -40,7 +40,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 313;
+width = 325;
 },
 {
 background = {
@@ -160,7 +160,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 301;
+width = 305;
 },
 {
 background = {

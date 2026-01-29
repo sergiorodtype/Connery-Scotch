@@ -82,7 +82,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 558;
+width = 569;
 },
 {
 background = {
@@ -102,7 +102,7 @@ shapes = (
 ref = a;
 },
 {
-pos = (398,0);
+pos = (399,0);
 ref = ogonekcomb;
 }
 );
@@ -122,7 +122,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 658;
+width = 661;
 },
 {
 background = {
@@ -202,7 +202,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 568;
+width = 573;
 },
 {
 background = {

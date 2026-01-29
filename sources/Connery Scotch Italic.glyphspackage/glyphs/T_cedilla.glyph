@@ -62,7 +62,7 @@ shapes = (
 ref = T;
 },
 {
-pos = (209,0);
+pos = (215,0);
 ref = cedillacomb;
 }
 );
@@ -82,7 +82,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 641;
+width = 653;
 },
 {
 background = {
@@ -142,7 +142,7 @@ shapes = (
 ref = T;
 },
 {
-pos = (219,0);
+pos = (228,0);
 ref = cedillacomb;
 }
 );
@@ -162,7 +162,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 649;
+width = 667;
 },
 {
 background = {

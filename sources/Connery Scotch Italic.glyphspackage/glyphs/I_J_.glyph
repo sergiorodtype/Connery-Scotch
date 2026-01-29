@@ -20,11 +20,11 @@ shapes = (
 ref = I;
 },
 {
-pos = (302,0);
+pos = (314,0);
 ref = J;
 }
 );
-width = 759;
+width = 773;
 },
 {
 background = {
@@ -92,11 +92,11 @@ shapes = (
 ref = I;
 },
 {
-pos = (290,0);
+pos = (294,0);
 ref = J;
 }
 );
-width = 743;
+width = 755;
 },
 {
 background = {

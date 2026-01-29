@@ -1,5 +1,5 @@
 {
-color = 0;
+color = 4;
 glyphname = Yacute;
 kernLeft = Y;
 kernRight = Y;
@@ -22,7 +22,7 @@ shapes = (
 ref = Y;
 },
 {
-pos = (307,194);
+pos = (315,194);
 ref = acutecomb;
 }
 );
@@ -42,7 +42,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 660;
+width = 673;
 },
 {
 background = {
@@ -62,7 +62,7 @@ shapes = (
 ref = Y;
 },
 {
-pos = (281,194);
+pos = (297,194);
 ref = acutecomb;
 }
 );
@@ -82,7 +82,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 584;
+width = 613;
 },
 {
 background = {
@@ -102,7 +102,7 @@ shapes = (
 ref = Y;
 },
 {
-pos = (387,194);
+pos = (379,194);
 ref = acutecomb;
 }
 );
@@ -122,7 +122,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 722;
+width = 745;
 },
 {
 background = {
@@ -142,7 +142,7 @@ shapes = (
 ref = Y;
 },
 {
-pos = (295,194);
+pos = (311,194);
 ref = acutecomb;
 }
 );
@@ -162,7 +162,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 594;
+width = 630;
 },
 {
 background = {
@@ -182,7 +182,7 @@ shapes = (
 ref = Y;
 },
 {
-pos = (301,194);
+pos = (310,194);
 ref = acutecomb;
 }
 );
@@ -202,7 +202,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 648;
+width = 661;
 },
 {
 background = {
@@ -222,7 +222,7 @@ shapes = (
 ref = Y;
 },
 {
-pos = (381,194);
+pos = (396,194);
 ref = acutecomb;
 }
 );
@@ -242,7 +242,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 708;
+width = 747;
 }
 );
 unicode = 221;

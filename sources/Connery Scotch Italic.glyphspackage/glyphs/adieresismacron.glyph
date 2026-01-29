@@ -48,7 +48,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 558;
+width = 569;
 },
 {
 background = {
@@ -120,11 +120,11 @@ shapes = (
 ref = a;
 },
 {
-pos = (113,0);
+pos = (114,0);
 ref = dieresiscomb;
 },
 {
-pos = (253,198);
+pos = (254,198);
 ref = macroncomb;
 }
 );
@@ -144,7 +144,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 658;
+width = 661;
 },
 {
 background = {
@@ -240,7 +240,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 568;
+width = 573;
 },
 {
 background = {

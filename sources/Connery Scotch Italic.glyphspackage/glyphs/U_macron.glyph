@@ -62,7 +62,7 @@ shapes = (
 ref = U;
 },
 {
-pos = (277,194);
+pos = (283,194);
 ref = macroncomb;
 }
 );
@@ -82,7 +82,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 686;
+width = 688;
 },
 {
 background = {
@@ -142,7 +142,7 @@ shapes = (
 ref = U;
 },
 {
-pos = (275,194);
+pos = (284,194);
 ref = macroncomb;
 }
 );
@@ -162,7 +162,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 669;
+width = 678;
 },
 {
 background = {

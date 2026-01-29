@@ -14,7 +14,7 @@ name = origin;
 },
 {
 name = right;
-pos = (16,87);
+pos = (13,62);
 }
 );
 layerId = "46DCCA9C-8ACC-4B7E-AA11-BF84ACA4CBBA";
@@ -23,8 +23,8 @@ shapes = (
 closed = 0;
 nodes = (
 (-53,0,l),
-(85,0,l),
-(93,41,l),
+(95,0,l),
+(103,41,l),
 (83,41,ls),
 (35,41,o),
 (11,57,o),
@@ -32,7 +32,7 @@ nodes = (
 );
 }
 );
-width = 85;
+width = 95;
 },
 {
 anchors = (
@@ -45,7 +45,7 @@ name = origin;
 },
 {
 name = right;
-pos = (17,86);
+pos = (14,70);
 }
 );
 background = {
@@ -165,7 +165,7 @@ name = origin;
 },
 {
 name = right;
-pos = (18,92);
+pos = (11,55);
 }
 );
 background = {
@@ -191,7 +191,7 @@ nodes = (
 (-82,0,l),
 (88,0,l),
 (94,33,l),
-(81,33,ls),
+(83,33,ls),
 (33,33,o),
 (12,59,o),
 (22,113,c)
@@ -204,14 +204,15 @@ width = 88;
 anchors = (
 {
 name = left;
-pos = (-33,0);
+pos = (-32,0);
 },
 {
 name = origin;
+pos = (1,0);
 },
 {
 name = right;
-pos = (17,87);
+pos = (13,62);
 }
 );
 layerId = master01;
@@ -219,17 +220,17 @@ shapes = (
 {
 closed = 0;
 nodes = (
-(-53,0,l),
-(85,0,l),
-(93,41,l),
-(83,41,ls),
-(35,41,o),
-(11,57,o),
-(24,128,c)
+(-52,0,l),
+(86,0,l),
+(93,36,l),
+(83,36,ls),
+(35,36,o),
+(10,52,o),
+(24,123,c)
 );
 }
 );
-width = 85;
+width = 86;
 },
 {
 anchors = (

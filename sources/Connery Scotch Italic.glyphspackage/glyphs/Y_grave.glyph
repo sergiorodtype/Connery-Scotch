@@ -1,5 +1,5 @@
 {
-color = 0;
+color = 4;
 glyphname = Ygrave;
 kernLeft = Y;
 kernRight = Y;
@@ -22,7 +22,7 @@ shapes = (
 ref = Y;
 },
 {
-pos = (292,194);
+pos = (300,194);
 ref = gravecomb;
 }
 );
@@ -42,7 +42,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 660;
+width = 673;
 },
 {
 background = {
@@ -62,7 +62,7 @@ shapes = (
 ref = Y;
 },
 {
-pos = (260,194);
+pos = (276,194);
 ref = gravecomb;
 }
 );
@@ -82,7 +82,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 584;
+width = 613;
 },
 {
 background = {
@@ -146,7 +146,7 @@ shapes = (
 ref = Y;
 },
 {
-pos = (272,194);
+pos = (288,194);
 ref = gravecomb;
 }
 );
@@ -166,7 +166,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 594;
+width = 630;
 },
 {
 background = {
@@ -186,7 +186,7 @@ shapes = (
 ref = Y;
 },
 {
-pos = (280,194);
+pos = (289,194);
 ref = gravecomb;
 }
 );
@@ -206,7 +206,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 648;
+width = 661;
 },
 {
 background = {
