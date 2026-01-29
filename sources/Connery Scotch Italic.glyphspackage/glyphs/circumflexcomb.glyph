@@ -7,6 +7,10 @@ layers = (
 {
 anchors = (
 {
+name = _circumflex;
+pos = (195,689);
+},
+{
 name = _top;
 pos = (159,481);
 },
@@ -100,6 +104,10 @@ width = 227;
 },
 {
 anchors = (
+{
+name = _circumflex;
+pos = (192,690);
+},
 {
 name = _top;
 pos = (159,481);
@@ -195,6 +203,10 @@ width = 217;
 {
 anchors = (
 {
+name = _circumflex;
+pos = (215,705);
+},
+{
 name = _top;
 pos = (173,481);
 },
@@ -288,6 +300,10 @@ width = 249;
 },
 {
 anchors = (
+{
+name = _circumflex;
+pos = (189,688);
+},
 {
 name = _top;
 pos = (160,481);
@@ -383,6 +399,10 @@ width = 217;
 {
 anchors = (
 {
+name = _circumflex;
+pos = (192,689);
+},
+{
 name = _top;
 pos = (163,481);
 },
@@ -476,6 +496,10 @@ width = 227;
 },
 {
 anchors = (
+{
+name = _circumflex;
+pos = (212,690);
+},
 {
 name = _top;
 pos = (175,481);

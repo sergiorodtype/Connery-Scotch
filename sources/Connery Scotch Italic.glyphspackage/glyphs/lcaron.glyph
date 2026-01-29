@@ -47,7 +47,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 365;
+width = 364;
 },
 {
 background = {
@@ -91,7 +91,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 279;
+width = 278;
 },
 {
 background = {
@@ -135,7 +135,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 441;
+width = 431;
 },
 {
 background = {
@@ -179,7 +179,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 290;
+width = 285;
 },
 {
 background = {
@@ -222,7 +222,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 323;
+width = 322;
 },
 {
 background = {
@@ -266,7 +266,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 451;
+width = 441;
 }
 );
 metricLeft = "=l";

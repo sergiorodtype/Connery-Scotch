@@ -22,7 +22,7 @@ shapes = (
 ref = r;
 },
 {
-pos = (127,0);
+pos = (124,0);
 ref = commaaccentcomb;
 }
 );
@@ -42,7 +42,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 455;
+width = 451;
 },
 {
 background = {
@@ -62,7 +62,7 @@ shapes = (
 ref = r;
 },
 {
-pos = (95,0);
+pos = (85,0);
 ref = commaaccentcomb;
 }
 );
@@ -82,7 +82,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 417;
+width = 406;
 },
 {
 background = {
@@ -102,7 +102,7 @@ shapes = (
 ref = r;
 },
 {
-pos = (186,0);
+pos = (178,0);
 ref = commaaccentcomb;
 }
 );
@@ -122,7 +122,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 582;
+width = 564;
 },
 {
 background = {
@@ -142,7 +142,7 @@ shapes = (
 ref = r;
 },
 {
-pos = (89,0);
+pos = (79,0);
 ref = commaaccentcomb;
 }
 );
@@ -162,7 +162,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 412;
+width = 397;
 },
 {
 background = {
@@ -182,7 +182,7 @@ shapes = (
 ref = r;
 },
 {
-pos = (132,0);
+pos = (129,0);
 ref = commaaccentcomb;
 }
 );
@@ -202,7 +202,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 463;
+width = 459;
 },
 {
 background = {
@@ -222,7 +222,7 @@ shapes = (
 ref = r;
 },
 {
-pos = (179,0);
+pos = (165,0);
 ref = commaaccentcomb;
 }
 );
@@ -242,7 +242,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 576;
+width = 552;
 }
 );
 unicode = 343;

@@ -72,7 +72,7 @@ ref = circumflexcomb;
 layerId = "46DCCA9C-8ACC-4B7E-AA11-BF84ACA4CBBA";
 shapes = (
 {
-pos = (2,10);
+alignment = 1;
 ref = circumflexcomb;
 }
 );

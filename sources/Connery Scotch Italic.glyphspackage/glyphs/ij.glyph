@@ -20,11 +20,11 @@ shapes = (
 ref = i;
 },
 {
-pos = (277,0);
+pos = (263,0);
 ref = j;
 }
 );
-width = 584;
+width = 570;
 },
 {
 background = {
@@ -44,11 +44,11 @@ shapes = (
 ref = i;
 },
 {
-pos = (314,0);
+pos = (310,0);
 ref = j;
 }
 );
-width = 630;
+width = 626;
 },
 {
 background = {
@@ -68,11 +68,11 @@ shapes = (
 ref = i;
 },
 {
-pos = (417,0);
+pos = (399,0);
 ref = j;
 }
 );
-width = 811;
+width = 793;
 },
 {
 background = {
@@ -92,11 +92,11 @@ shapes = (
 ref = i;
 },
 {
-pos = (289,0);
+pos = (274,0);
 ref = j;
 }
 );
-width = 602;
+width = 572;
 },
 {
 background = {
@@ -116,11 +116,11 @@ shapes = (
 ref = i;
 },
 {
-pos = (314,0);
+pos = (310,0);
 ref = j;
 }
 );
-width = 634;
+width = 630;
 },
 {
 background = {
@@ -140,11 +140,11 @@ shapes = (
 ref = i;
 },
 {
-pos = (383,0);
+pos = (359,0);
 ref = j;
 }
 );
-width = 772;
+width = 748;
 }
 );
 unicode = 307;
