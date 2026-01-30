@@ -102,7 +102,7 @@ shapes = (
 ref = i;
 },
 {
-pos = (138,0);
+pos = (136,0);
 ref = ogonekcomb;
 }
 );
@@ -222,7 +222,7 @@ shapes = (
 ref = i;
 },
 {
-pos = (122,-1);
+pos = (126,-1);
 ref = ogonekcomb;
 }
 );

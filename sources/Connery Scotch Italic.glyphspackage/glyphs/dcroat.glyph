@@ -1,5 +1,5 @@
 {
-color = 5;
+color = 4;
 glyphname = dcroat;
 kernLeft = o;
 kernRight = d;
@@ -60,7 +60,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 561;
+width = 572;
 },
 {
 background = {

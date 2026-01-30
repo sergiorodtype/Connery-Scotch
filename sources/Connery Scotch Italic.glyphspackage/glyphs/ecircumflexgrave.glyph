@@ -8,11 +8,11 @@ layers = (
 background = {
 shapes = (
 {
-pos = (348,0);
+pos = (364,0);
 ref = e;
 },
 {
-pos = (504,0);
+pos = (520,0);
 ref = circumflexcomb_gravecomb;
 }
 );
@@ -104,7 +104,7 @@ shapes = (
 ref = e;
 },
 {
-pos = (178,0);
+pos = (179,0);
 ref = circumflexcomb_gravecomb;
 }
 );
@@ -124,7 +124,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 544;
+width = 547;
 },
 {
 background = {
@@ -245,7 +245,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 547;
+width = 542;
 }
 );
 metricRight = e;
