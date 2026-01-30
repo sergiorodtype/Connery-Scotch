@@ -122,7 +122,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 526;
+width = 528;
 },
 {
 background = {
@@ -222,7 +222,7 @@ shapes = (
 ref = c;
 },
 {
-pos = (241,0);
+pos = (252,0);
 ref = dotaccentcomb;
 }
 );
@@ -242,7 +242,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 534;
+width = 540;
 }
 );
 unicode = 267;

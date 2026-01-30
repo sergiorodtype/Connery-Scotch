@@ -20,7 +20,7 @@ shapes = (
 ref = a;
 },
 {
-pos = (187,0);
+pos = (198,0);
 ref = circumflexcomb_gravecomb;
 }
 );
@@ -40,7 +40,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 570;
+width = 581;
 },
 {
 background = {
@@ -100,7 +100,7 @@ shapes = (
 ref = a;
 },
 {
-pos = (198,0);
+pos = (196,0);
 ref = circumflexcomb_gravecomb;
 }
 );
@@ -120,7 +120,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 651;
+width = 649;
 },
 {
 background = {
@@ -220,7 +220,7 @@ shapes = (
 ref = a;
 },
 {
-pos = (204,0);
+pos = (203,0);
 ref = circumflexcomb_gravecomb;
 }
 );
@@ -240,7 +240,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 635;
+width = 634;
 }
 );
 unicode = 7847;

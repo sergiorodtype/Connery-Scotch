@@ -1,5 +1,5 @@
 {
-color = 0;
+color = 5;
 glyphname = dcaron;
 kernLeft = o;
 kernRight = d;
@@ -22,7 +22,7 @@ shapes = (
 ref = d;
 },
 {
-pos = (542,-5);
+pos = (553,-5);
 ref = caroncomb.alt;
 }
 );
@@ -42,7 +42,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 561;
+width = 572;
 },
 {
 background = {
@@ -104,7 +104,7 @@ shapes = (
 ref = d;
 },
 {
-pos = (641,-6);
+pos = (649,-6);
 ref = caroncomb.alt;
 }
 );
@@ -124,7 +124,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 655;
+width = 663;
 },
 {
 background = {
@@ -226,7 +226,7 @@ shapes = (
 ref = d;
 },
 {
-pos = (619,-11);
+pos = (630,-11);
 ref = caroncomb.alt;
 }
 );
@@ -246,7 +246,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 642;
+width = 653;
 }
 );
 metricLeft = "=d";

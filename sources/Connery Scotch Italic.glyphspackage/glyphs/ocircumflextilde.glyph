@@ -266,11 +266,11 @@ shapes = (
 ref = o;
 },
 {
-pos = (170,0);
+pos = (163,0);
 ref = circumflexcomb;
 },
 {
-pos = (180,137);
+pos = (173,137);
 ref = tildecomb;
 }
 );

@@ -222,7 +222,7 @@ shapes = (
 ref = o;
 },
 {
-pos = (212,0);
+pos = (205,0);
 ref = acute;
 }
 );

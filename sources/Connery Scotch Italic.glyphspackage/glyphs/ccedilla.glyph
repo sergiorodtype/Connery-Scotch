@@ -122,7 +122,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 526;
+width = 528;
 },
 {
 background = {
@@ -222,7 +222,7 @@ shapes = (
 ref = c;
 },
 {
-pos = (207,-3);
+pos = (218,-3);
 ref = cedillacomb;
 }
 );
@@ -242,7 +242,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 534;
+width = 540;
 }
 );
 unicode = 231;

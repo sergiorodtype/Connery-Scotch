@@ -1,5 +1,5 @@
 {
-color = 4;
+color = 5;
 glyphname = b;
 kernLeft = l;
 kernRight = b;
@@ -434,7 +434,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 644;
+width = 645;
 },
 {
 anchors = (
@@ -866,7 +866,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 637;
+width = 640;
 }
 );
 metricLeft = "=n-32";

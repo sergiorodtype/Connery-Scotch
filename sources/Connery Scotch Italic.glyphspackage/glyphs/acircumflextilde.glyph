@@ -24,11 +24,11 @@ shapes = (
 ref = a;
 },
 {
-pos = (187,0);
+pos = (198,0);
 ref = circumflexcomb;
 },
 {
-pos = (198,134);
+pos = (209,134);
 ref = tildecomb;
 }
 );
@@ -48,7 +48,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 570;
+width = 581;
 },
 {
 background = {

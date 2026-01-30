@@ -60,7 +60,7 @@ shapes = (
 ref = a;
 },
 {
-pos = (238,0);
+pos = (249,0);
 ref = hookabovecomb;
 }
 );
@@ -80,7 +80,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 570;
+width = 581;
 },
 {
 background = {
@@ -100,7 +100,7 @@ shapes = (
 ref = a;
 },
 {
-pos = (251,0);
+pos = (249,0);
 ref = hookabovecomb;
 }
 );
@@ -120,7 +120,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 651;
+width = 649;
 },
 {
 background = {
@@ -220,7 +220,7 @@ shapes = (
 ref = a;
 },
 {
-pos = (259,0);
+pos = (258,0);
 ref = hookabovecomb;
 }
 );
@@ -240,7 +240,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 635;
+width = 634;
 }
 );
 unicode = 7843;
