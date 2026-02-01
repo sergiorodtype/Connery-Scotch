@@ -1,5 +1,5 @@
 {
-color = 0;
+color = 4;
 glyphname = edotaccent;
 kernLeft = a;
 kernRight = e;
@@ -42,7 +42,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 462;
+width = 463;
 },
 {
 background = {
@@ -122,7 +122,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 547;
+width = 535;
 },
 {
 background = {
@@ -162,7 +162,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 463;
+width = 466;
 },
 {
 background = {
@@ -202,7 +202,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 468;
+width = 467;
 },
 {
 background = {
@@ -222,7 +222,7 @@ shapes = (
 ref = e;
 },
 {
-pos = (236,0);
+pos = (237,0);
 ref = dotaccentcomb;
 }
 );
@@ -242,7 +242,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 542;
+width = 535;
 }
 );
 unicode = 279;

@@ -1,5 +1,5 @@
 {
-color = 0;
+color = 4;
 glyphname = ecircumflextilde;
 kernLeft = a;
 kernRight = e;
@@ -50,7 +50,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 462;
+width = 463;
 },
 {
 background = {
@@ -147,7 +147,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 547;
+width = 535;
 },
 {
 background = {
@@ -195,7 +195,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 463;
+width = 466;
 },
 {
 background = {
@@ -243,7 +243,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 468;
+width = 467;
 },
 {
 background = {
@@ -268,11 +268,11 @@ shapes = (
 ref = e;
 },
 {
-pos = (173,0);
+pos = (174,0);
 ref = circumflexcomb;
 },
 {
-pos = (183,137);
+pos = (184,137);
 ref = tildecomb;
 }
 );
@@ -292,7 +292,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 542;
+width = 535;
 }
 );
 metricRight = e;

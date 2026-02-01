@@ -1,5 +1,5 @@
 {
-color = 0;
+color = 4;
 glyphname = ecedilla;
 kernLeft = o;
 kernRight = e;
@@ -82,7 +82,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 462;
+width = 463;
 },
 {
 background = {
@@ -122,7 +122,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 547;
+width = 535;
 },
 {
 background = {
@@ -162,7 +162,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 463;
+width = 466;
 },
 {
 background = {
@@ -202,7 +202,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 468;
+width = 467;
 },
 {
 background = {
@@ -222,7 +222,7 @@ shapes = (
 ref = e;
 },
 {
-pos = (189,0);
+pos = (190,0);
 ref = cedillacomb;
 }
 );
@@ -242,7 +242,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 542;
+width = 535;
 }
 );
 unicode = 553;
