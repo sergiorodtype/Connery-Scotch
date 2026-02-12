@@ -24,7 +24,7 @@ pos = (185,0);
 ref = acutecomb;
 }
 );
-width = 496;
+width = 486;
 },
 {
 background = {
@@ -96,7 +96,7 @@ pos = (181,0);
 ref = acutecomb;
 }
 );
-width = 501;
+width = 491;
 },
 {
 background = {
