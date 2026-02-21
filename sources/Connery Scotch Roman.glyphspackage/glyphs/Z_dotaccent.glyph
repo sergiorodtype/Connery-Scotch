@@ -22,7 +22,7 @@ shapes = (
 ref = Z;
 },
 {
-pos = (257,194);
+pos = (266,194);
 ref = dotaccentcomb;
 }
 );
@@ -42,7 +42,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 591;
+width = 609;
 },
 {
 background = {
@@ -182,7 +182,7 @@ shapes = (
 ref = Z;
 },
 {
-pos = (256,194);
+pos = (266,194);
 ref = dotaccentcomb;
 }
 );
@@ -202,7 +202,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 589;
+width = 609;
 },
 {
 background = {

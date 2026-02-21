@@ -8,10 +8,11 @@ layers = (
 background = {
 shapes = (
 {
+pos = (-40,0);
 ref = A;
 },
 {
-pos = (294,194);
+pos = (254,194);
 ref = ringcomb;
 }
 );
@@ -88,10 +89,11 @@ width = 706;
 background = {
 shapes = (
 {
+pos = (-24,0);
 ref = A;
 },
 {
-pos = (310,194);
+pos = (286,194);
 ref = ringcomb;
 }
 );
@@ -168,10 +170,11 @@ width = 696;
 background = {
 shapes = (
 {
+pos = (-36,0);
 ref = A;
 },
 {
-pos = (298,194);
+pos = (262,194);
 ref = ringcomb;
 }
 );
@@ -208,10 +211,11 @@ width = 753;
 background = {
 shapes = (
 {
+pos = (-68,0);
 ref = A;
 },
 {
-pos = (308,194);
+pos = (240,194);
 ref = ringcomb;
 }
 );

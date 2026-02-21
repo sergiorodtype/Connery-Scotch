@@ -8,10 +8,11 @@ layers = (
 background = {
 shapes = (
 {
+pos = (-40,0);
 ref = A;
 },
 {
-pos = (242,194);
+pos = (202,194);
 ref = tilde;
 }
 );
@@ -88,10 +89,11 @@ width = 706;
 background = {
 shapes = (
 {
+pos = (-24,0);
 ref = A;
 },
 {
-pos = (248,194);
+pos = (224,194);
 ref = tilde;
 }
 );
@@ -168,10 +170,11 @@ width = 696;
 background = {
 shapes = (
 {
+pos = (-36,0);
 ref = A;
 },
 {
-pos = (247,194);
+pos = (211,194);
 ref = tilde;
 }
 );
@@ -208,10 +211,11 @@ width = 753;
 background = {
 shapes = (
 {
+pos = (-68,0);
 ref = A;
 },
 {
-pos = (244,194);
+pos = (176,194);
 ref = tilde;
 }
 );

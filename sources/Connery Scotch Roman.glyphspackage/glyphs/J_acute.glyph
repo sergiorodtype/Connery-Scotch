@@ -20,11 +20,11 @@ shapes = (
 ref = J;
 },
 {
-pos = (266,194);
+pos = (273,194);
 ref = acutecomb;
 }
 );
-width = 460;
+width = 467;
 },
 {
 background = {
@@ -44,11 +44,11 @@ shapes = (
 ref = J;
 },
 {
-pos = (268,194);
+pos = (281,194);
 ref = acutecomb;
 }
 );
-width = 503;
+width = 517;
 },
 {
 background = {
@@ -68,11 +68,11 @@ shapes = (
 ref = J;
 },
 {
-pos = (299,194);
+pos = (302,194);
 ref = acutecomb;
 }
 );
-width = 619;
+width = 622;
 },
 {
 background = {
@@ -116,11 +116,11 @@ shapes = (
 ref = J;
 },
 {
-pos = (272,194);
+pos = (282,194);
 ref = acutecomb;
 }
 );
-width = 492;
+width = 504;
 },
 {
 background = {

@@ -124,7 +124,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 1116;
+width = 1117;
 },
 {
 background = {
@@ -164,7 +164,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 932;
+width = 931;
 },
 {
 background = {
@@ -186,7 +186,7 @@ alignment = -1;
 ref = w.sc;
 },
 {
-pos = (361,46);
+pos = (360,46);
 ref = dieresis.sc;
 }
 );
@@ -246,7 +246,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 1095;
+width = 1096;
 }
 );
 }

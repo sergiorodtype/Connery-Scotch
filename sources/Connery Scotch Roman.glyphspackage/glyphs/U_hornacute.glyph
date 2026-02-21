@@ -8,11 +8,11 @@ layers = (
 background = {
 shapes = (
 {
-pos = (10718,0);
+pos = (10948,0);
 ref = Uhorn;
 },
 {
-pos = (11028,194);
+pos = (11258,194);
 ref = acutecomb;
 }
 );
@@ -50,11 +50,11 @@ width = 745;
 background = {
 shapes = (
 {
-pos = (6990,0);
+pos = (7140,0);
 ref = Uhorn;
 },
 {
-pos = (7306,194);
+pos = (7456,194);
 ref = acutecomb;
 }
 );
@@ -86,17 +86,17 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 782;
+width = 791;
 },
 {
 background = {
 shapes = (
 {
-pos = (2776,0);
+pos = (2836,0);
 ref = Uhorn;
 },
 {
-pos = (3106,194);
+pos = (3166,194);
 ref = acutecomb;
 }
 );
@@ -134,11 +134,11 @@ width = 890;
 background = {
 shapes = (
 {
-pos = (15378,0);
+pos = (15708,0);
 ref = Uhorn;
 },
 {
-pos = (15694,194);
+pos = (16024,194);
 ref = acutecomb;
 }
 );
@@ -176,11 +176,11 @@ width = 734;
 background = {
 shapes = (
 {
-pos = (6990,0);
+pos = (7140,0);
 ref = Uhorn;
 },
 {
-pos = (7310,194);
+pos = (7460,194);
 ref = acutecomb;
 }
 );
@@ -212,17 +212,17 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 784;
+width = 794;
 },
 {
 background = {
 shapes = (
 {
-pos = (4660,0);
+pos = (4760,0);
 ref = Uhorn;
 },
 {
-pos = (4998,194);
+pos = (5098,194);
 ref = acutecomb;
 }
 );

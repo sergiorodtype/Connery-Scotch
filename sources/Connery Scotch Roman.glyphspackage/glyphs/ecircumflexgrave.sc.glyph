@@ -62,7 +62,7 @@ shapes = (
 ref = e.sc;
 },
 {
-pos = (216,46);
+pos = (207,46);
 ref = circumflex_grave.sc;
 }
 );
@@ -82,7 +82,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 587;
+width = 578;
 },
 {
 background = {
@@ -122,7 +122,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 665;
+width = 666;
 },
 {
 background = {
@@ -162,7 +162,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 571;
+width = 570;
 },
 {
 background = {
@@ -182,7 +182,7 @@ shapes = (
 ref = e.sc;
 },
 {
-pos = (218,46);
+pos = (207,46);
 ref = circumflex_grave.sc;
 }
 );
@@ -202,7 +202,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 588;
+width = 576;
 },
 {
 background = {
@@ -242,7 +242,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 664;
+width = 665;
 }
 );
 }

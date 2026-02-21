@@ -8,10 +8,11 @@ layers = (
 background = {
 shapes = (
 {
+pos = (-40,0);
 ref = A;
 },
 {
-pos = (249,194);
+pos = (209,194);
 ref = dieresiscomb;
 }
 );
@@ -88,10 +89,11 @@ width = 706;
 background = {
 shapes = (
 {
+pos = (-24,0);
 ref = A;
 },
 {
-pos = (231,194);
+pos = (207,194);
 ref = dieresiscomb;
 }
 );
@@ -168,10 +170,11 @@ width = 696;
 background = {
 shapes = (
 {
+pos = (-36,0);
 ref = A;
 },
 {
-pos = (253,194);
+pos = (217,194);
 ref = dieresiscomb;
 }
 );
@@ -208,10 +211,11 @@ width = 753;
 background = {
 shapes = (
 {
+pos = (-68,0);
 ref = A;
 },
 {
-pos = (229,194);
+pos = (161,194);
 ref = dieresiscomb;
 }
 );

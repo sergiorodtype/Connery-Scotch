@@ -22,7 +22,7 @@ shapes = (
 ref = idotless;
 },
 {
-pos = (19,0);
+pos = (10,0);
 ref = caroncomb;
 }
 );
@@ -42,7 +42,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 315;
+width = 297;
 },
 {
 background = {
@@ -182,7 +182,7 @@ shapes = (
 ref = idotless;
 },
 {
-pos = (30,0);
+pos = (20,0);
 ref = caroncomb;
 }
 );
@@ -202,7 +202,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 317;
+width = 297;
 },
 {
 background = {

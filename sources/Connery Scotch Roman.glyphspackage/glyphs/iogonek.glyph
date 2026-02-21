@@ -26,11 +26,11 @@ shapes = (
 ref = idotless;
 },
 {
-pos = (86,0);
+pos = (77,0);
 ref = dotaccentcomb;
 },
 {
-pos = (85,0);
+pos = (76,0);
 ref = ogonekcomb;
 }
 );
@@ -50,7 +50,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 315;
+width = 297;
 },
 {
 background = {
@@ -218,11 +218,11 @@ shapes = (
 ref = idotless;
 },
 {
-pos = (97,0);
+pos = (87,0);
 ref = dotaccentcomb;
 },
 {
-pos = (86,0);
+pos = (76,0);
 ref = ogonekcomb;
 }
 );
@@ -242,7 +242,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 317;
+width = 297;
 },
 {
 background = {

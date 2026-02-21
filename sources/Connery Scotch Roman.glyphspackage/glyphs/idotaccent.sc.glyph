@@ -64,7 +64,7 @@ ref = i.sc;
 },
 {
 alignment = 1;
-pos = (139,53);
+pos = (130,53);
 ref = dotaccent.sc;
 }
 );
@@ -84,7 +84,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 367;
+width = 349;
 },
 {
 background = {
@@ -124,7 +124,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 455;
+width = 456;
 },
 {
 background = {
@@ -164,7 +164,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 331;
+width = 330;
 },
 {
 background = {
@@ -186,7 +186,7 @@ ref = i.sc;
 },
 {
 alignment = 1;
-pos = (140,53);
+pos = (129,53);
 ref = dotaccent.sc;
 }
 );
@@ -206,7 +206,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 369;
+width = 347;
 },
 {
 background = {
@@ -246,7 +246,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 455;
+width = 456;
 }
 );
 }

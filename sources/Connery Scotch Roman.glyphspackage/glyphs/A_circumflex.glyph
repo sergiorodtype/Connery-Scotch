@@ -8,11 +8,12 @@ layers = (
 background = {
 shapes = (
 {
+pos = (-40,0);
 ref = A;
 },
 {
 anchor = top;
-pos = (250,194);
+pos = (210,194);
 ref = circumflexcomb;
 }
 );
@@ -92,11 +93,12 @@ width = 706;
 background = {
 shapes = (
 {
+pos = (-24,0);
 ref = A;
 },
 {
 anchor = top;
-pos = (268,194);
+pos = (244,194);
 ref = circumflexcomb;
 }
 );
@@ -176,11 +178,12 @@ width = 696;
 background = {
 shapes = (
 {
+pos = (-36,0);
 ref = A;
 },
 {
 anchor = top;
-pos = (254,194);
+pos = (218,194);
 ref = circumflexcomb;
 }
 );
@@ -218,11 +221,12 @@ width = 753;
 background = {
 shapes = (
 {
+pos = (-68,0);
 ref = A;
 },
 {
 anchor = top;
-pos = (271,194);
+pos = (203,194);
 ref = circumflexcomb;
 }
 );

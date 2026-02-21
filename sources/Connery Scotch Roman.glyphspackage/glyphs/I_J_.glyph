@@ -24,7 +24,7 @@ pos = (316,0);
 ref = J;
 }
 );
-width = 776;
+width = 783;
 },
 {
 background = {
@@ -48,7 +48,7 @@ pos = (357,0);
 ref = J;
 }
 );
-width = 860;
+width = 874;
 },
 {
 background = {
@@ -72,7 +72,7 @@ pos = (469,0);
 ref = J;
 }
 );
-width = 1088;
+width = 1091;
 },
 {
 background = {
@@ -120,7 +120,7 @@ pos = (357,0);
 ref = J;
 }
 );
-width = 849;
+width = 861;
 },
 {
 background = {
