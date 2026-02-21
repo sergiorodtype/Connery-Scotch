@@ -3711,6 +3711,9 @@ braceright = 40;
 f = {
 "@MMK_R_l" = 24;
 };
+f_j = {
+"@MMK_R_f" = 20;
+};
 ocircumflexacute = {
 "@MMK_R_parenright" = 20;
 };
