@@ -22,7 +22,7 @@ shapes = (
 ref = idotless;
 },
 {
-pos = (13,0);
+pos = (36,0);
 ref = hookabovecomb;
 }
 );
@@ -102,7 +102,7 @@ shapes = (
 ref = idotless;
 },
 {
-pos = (113,0);
+pos = (115,0);
 ref = hookabovecomb;
 }
 );
@@ -142,7 +142,7 @@ shapes = (
 ref = idotless;
 },
 {
-pos = (43,0);
+pos = (52,-1);
 ref = hookabovecomb;
 }
 );
@@ -182,7 +182,7 @@ shapes = (
 ref = idotless;
 },
 {
-pos = (65,0);
+pos = (67,0);
 ref = hookabovecomb;
 }
 );
@@ -222,7 +222,7 @@ shapes = (
 ref = idotless;
 },
 {
-pos = (92,0);
+pos = (102,0);
 ref = hookabovecomb;
 }
 );

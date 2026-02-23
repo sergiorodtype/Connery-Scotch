@@ -149,7 +149,7 @@ pos = (117,0);
 },
 {
 name = top;
-pos = (125,481);
+pos = (148,481);
 }
 );
 background = {
@@ -283,7 +283,7 @@ pos = (210,0);
 },
 {
 name = top;
-pos = (233,481);
+pos = (235,481);
 }
 );
 background = {
@@ -417,7 +417,7 @@ pos = (134,0);
 },
 {
 name = top;
-pos = (155,481);
+pos = (164,480);
 }
 );
 background = {
@@ -551,7 +551,7 @@ pos = (136,0);
 },
 {
 name = top;
-pos = (173,481);
+pos = (175,481);
 }
 );
 background = {
@@ -684,7 +684,7 @@ pos = (189,0);
 },
 {
 name = top;
-pos = (212,481);
+pos = (222,481);
 }
 );
 background = {
