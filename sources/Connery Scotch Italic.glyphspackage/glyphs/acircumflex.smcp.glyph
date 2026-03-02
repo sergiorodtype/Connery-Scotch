@@ -1,5 +1,5 @@
 {
-color = 8;
+color = 4;
 glyphname = acircumflex.smcp;
 kernLeft = a.smcp;
 kernRight = a.smcp;
