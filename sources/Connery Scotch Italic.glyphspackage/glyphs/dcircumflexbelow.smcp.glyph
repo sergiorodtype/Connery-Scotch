@@ -1,5 +1,5 @@
 {
-color = 8;
+color = 4;
 glyphname = dcircumflexbelow.smcp;
 kernLeft = d.smcp;
 kernRight = d.smcp;
