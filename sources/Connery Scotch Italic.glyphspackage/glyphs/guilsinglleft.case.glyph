@@ -42,7 +42,7 @@ width = 205;
 background = {
 shapes = (
 {
-pos = (-257,110);
+pos = (-261,110);
 ref = guilsinglleft;
 }
 );
@@ -76,7 +76,7 @@ width = 191;
 background = {
 shapes = (
 {
-pos = (283,100);
+pos = (287,100);
 ref = guilsinglleft;
 }
 );
@@ -110,7 +110,7 @@ width = 250;
 background = {
 shapes = (
 {
-pos = (-243,110);
+pos = (-247,110);
 ref = guilsinglleft;
 }
 );
@@ -178,7 +178,7 @@ width = 205;
 background = {
 shapes = (
 {
-pos = (283,100);
+pos = (287,100);
 ref = guilsinglleft;
 }
 );
