@@ -7,12 +7,12 @@ layers = (
 {
 anchors = (
 {
-name = bottom;
-pos = (264,0);
+name = bottomsmcp;
+pos = (270,0);
 },
 {
-name = top;
-pos = (393,527);
+name = topsmcp;
+pos = (382,527);
 }
 );
 background = {
@@ -155,17 +155,17 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 585;
+width = 593;
 },
 {
 anchors = (
 {
-name = bottom;
-pos = (262,0);
+name = bottomsmcp;
+pos = (257,0);
 },
 {
-name = top;
-pos = (364,527);
+name = topsmcp;
+pos = (369,527);
 }
 );
 background = {
@@ -314,12 +314,12 @@ width = 602;
 {
 anchors = (
 {
-name = bottom;
-pos = (287,0);
+name = bottomsmcp;
+pos = (277,0);
 },
 {
-name = top;
-pos = (410,527);
+name = topsmcp;
+pos = (389,527);
 }
 );
 background = {
@@ -462,17 +462,17 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 636;
+width = 646;
 },
 {
 anchors = (
 {
-name = bottom;
-pos = (264,0);
+name = bottomsmcp;
+pos = (270,0);
 },
 {
-name = top;
-pos = (391,527);
+name = topsmcp;
+pos = (382,527);
 }
 );
 background = {
@@ -620,12 +620,12 @@ width = 612;
 {
 anchors = (
 {
-name = bottom;
-pos = (264,0);
+name = bottomsmcp;
+pos = (267,0);
 },
 {
-name = top;
-pos = (367,527);
+name = topsmcp;
+pos = (379,527);
 }
 );
 background = {
@@ -768,17 +768,17 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 585;
+width = 594;
 },
 {
 anchors = (
 {
-name = bottom;
-pos = (270,0);
+name = bottomsmcp;
+pos = (276,0);
 },
 {
-name = top;
-pos = (406,527);
+name = topsmcp;
+pos = (388,527);
 }
 );
 background = {
@@ -921,7 +921,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 639;
+width = 648;
 }
 );
 metricLeft = "=o.smcp";

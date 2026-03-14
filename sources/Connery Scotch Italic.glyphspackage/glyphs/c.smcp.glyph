@@ -7,12 +7,12 @@ layers = (
 {
 anchors = (
 {
-name = cedilla;
-pos = (260,0);
+name = cedillasmcp;
+pos = (286,0);
 },
 {
-name = top;
-pos = (376,527);
+name = topsmcp;
+pos = (374,527);
 }
 );
 background = {
@@ -118,12 +118,12 @@ width = 563;
 {
 anchors = (
 {
-name = cedilla;
+name = cedillasmcp;
 pos = (256,0);
 },
 {
-name = top;
-pos = (364,527);
+name = topsmcp;
+pos = (369,527);
 }
 );
 background = {
@@ -239,11 +239,11 @@ width = 554;
 {
 anchors = (
 {
-name = cedilla;
-pos = (278,0);
+name = cedillasmcp;
+pos = (296,0);
 },
 {
-name = top;
+name = topsmcp;
 pos = (402,527);
 }
 );
@@ -351,12 +351,12 @@ width = 585;
 {
 anchors = (
 {
-name = cedilla;
-pos = (256,0);
+name = cedillasmcp;
+pos = (266,0);
 },
 {
-name = top;
-pos = (366,527);
+name = topsmcp;
+pos = (270,527);
 }
 );
 background = {
@@ -462,12 +462,12 @@ width = 552;
 {
 anchors = (
 {
-name = cedilla;
-pos = (263,0);
+name = cedillasmcp;
+pos = (276,0);
 },
 {
-name = top;
-pos = (372,527);
+name = topsmcp;
+pos = (380,527);
 }
 );
 background = {
@@ -573,11 +573,11 @@ width = 564;
 {
 anchors = (
 {
-name = cedilla;
-pos = (282,0);
+name = cedillasmcp;
+pos = (316,0);
 },
 {
-name = top;
+name = topsmcp;
 pos = (402,527);
 }
 );
@@ -650,9 +650,9 @@ nodes = (
 (469,533,o),
 (371,533,cs),
 (222,533,o),
-(37,452,o),
+(37,462,o),
 (37,222,cs),
-(37,41,o),
+(37,51,o),
 (155,-6,o),
 (296,-6,cs)
 );
