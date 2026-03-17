@@ -8,11 +8,11 @@ layers = (
 background = {
 shapes = (
 {
-pos = (605,0);
+pos = (965,0);
 ref = i.smcp;
 },
 {
-pos = (724,46);
+pos = (1084,46);
 ref = dotaccentcomb.smcp;
 }
 );
@@ -49,11 +49,11 @@ width = 264;
 background = {
 shapes = (
 {
-pos = (6015,0);
+pos = (6375,0);
 ref = i.smcp;
 },
 {
-pos = (6145,46);
+pos = (6505,46);
 ref = dotaccentcomb.smcp;
 }
 );
@@ -90,11 +90,11 @@ width = 293;
 background = {
 shapes = (
 {
-pos = (14850,0);
+pos = (15210,0);
 ref = i.smcp;
 },
 {
-pos = (15014,46);
+pos = (15374,46);
 ref = dotaccentcomb.smcp;
 }
 );
@@ -125,17 +125,17 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 382;
+width = 383;
 },
 {
 background = {
 shapes = (
 {
-pos = (6005,0);
+pos = (6365,0);
 ref = i.smcp;
 },
 {
-pos = (6124,46);
+pos = (6484,46);
 ref = dotaccentcomb.smcp;
 }
 );
@@ -172,11 +172,11 @@ width = 263;
 background = {
 shapes = (
 {
-pos = (6005,0);
+pos = (6365,0);
 ref = i.smcp;
 },
 {
-pos = (6135,46);
+pos = (6495,46);
 ref = dotaccentcomb.smcp;
 }
 );
@@ -213,11 +213,11 @@ width = 294;
 background = {
 shapes = (
 {
-pos = (14840,0);
+pos = (15200,0);
 ref = i.smcp;
 },
 {
-pos = (15004,46);
+pos = (15364,46);
 ref = dotaccentcomb.smcp;
 }
 );

@@ -102,7 +102,7 @@ shapes = (
 ref = a.smcp;
 },
 {
-pos = (472,0);
+pos = (471,0);
 ref = ogonekcomb.smcp;
 }
 );
@@ -122,7 +122,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 734;
+width = 733;
 },
 {
 background = {

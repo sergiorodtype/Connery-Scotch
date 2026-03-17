@@ -122,11 +122,11 @@ shapes = (
 ref = e.smcp;
 },
 {
-pos = (272,0);
+pos = (271,0);
 ref = dotbelowcomb.smcp;
 },
 {
-pos = (233,46);
+pos = (232,46);
 ref = circumflexcomb.smcp;
 }
 );
@@ -146,7 +146,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 616;
+width = 615;
 },
 {
 background = {

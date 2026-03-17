@@ -102,7 +102,7 @@ shapes = (
 ref = w.smcp;
 },
 {
-pos = (442,46);
+pos = (441,46);
 ref = gravecomb.smcp;
 }
 );
@@ -122,7 +122,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 1026;
+width = 1025;
 },
 {
 background = {

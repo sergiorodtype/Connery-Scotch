@@ -1,5 +1,5 @@
 {
-color = 8;
+color = 4;
 glyphname = lcommaaccent.smcp;
 kernLeft = h.smcp;
 kernRight = l.smcp;
@@ -22,7 +22,7 @@ shapes = (
 ref = l.smcp;
 },
 {
-pos = (441,527);
+pos = (436,527);
 ref = commaaccentcomb;
 }
 );
@@ -42,7 +42,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 454;
+width = 465;
 },
 {
 background = {
@@ -62,7 +62,7 @@ shapes = (
 ref = l.smcp;
 },
 {
-pos = (460,527);
+pos = (497,527);
 ref = commaaccentcomb;
 }
 );
@@ -82,7 +82,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 483;
+width = 504;
 },
 {
 background = {
@@ -102,7 +102,7 @@ shapes = (
 ref = l.smcp;
 },
 {
-pos = (539,527);
+pos = (523,527);
 ref = commaaccentcomb;
 }
 );
@@ -122,7 +122,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 567;
+width = 606;
 },
 {
 background = {
@@ -142,7 +142,7 @@ shapes = (
 ref = l.smcp;
 },
 {
-pos = (453,527);
+pos = (465,527);
 ref = commaaccentcomb;
 }
 );
@@ -162,7 +162,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 477;
+width = 484;
 },
 {
 background = {
@@ -202,7 +202,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 483;
+width = 505;
 },
 {
 background = {
@@ -222,7 +222,7 @@ shapes = (
 ref = l.smcp;
 },
 {
-pos = (539,527);
+pos = (606,527);
 ref = commaaccentcomb;
 }
 );
@@ -242,7 +242,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 567;
+width = 616;
 }
 );
 }

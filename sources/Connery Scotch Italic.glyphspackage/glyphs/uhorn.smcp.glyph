@@ -162,7 +162,7 @@ shapes = (
 ref = u.smcp;
 },
 {
-pos = (587,46);
+pos = (586,46);
 ref = horncomb.smcp;
 }
 );
@@ -182,7 +182,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 574;
+width = 573;
 },
 {
 anchors = (

@@ -102,7 +102,7 @@ shapes = (
 ref = y.smcp;
 },
 {
-pos = (285,46);
+pos = (284,46);
 ref = hookabovecomb.smcp;
 }
 );
@@ -122,7 +122,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 641;
+width = 640;
 },
 {
 background = {

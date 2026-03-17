@@ -26,11 +26,11 @@ shapes = (
 ref = a.smcp;
 },
 {
-pos = (243,46);
+pos = (238,46);
 ref = brevecomb.smcp;
 },
 {
-pos = (297,164);
+pos = (292,164);
 ref = acutecomb.smcp;
 }
 );
@@ -74,11 +74,11 @@ shapes = (
 ref = a.smcp;
 },
 {
-pos = (249,46);
+pos = (246,46);
 ref = brevecomb.smcp;
 },
 {
-pos = (295,165);
+pos = (292,165);
 ref = acutecomb.smcp;
 }
 );
@@ -122,11 +122,11 @@ shapes = (
 ref = a.smcp;
 },
 {
-pos = (300,46);
+pos = (296,46);
 ref = brevecomb.smcp;
 },
 {
-pos = (341,178);
+pos = (337,178);
 ref = acutecomb.smcp;
 }
 );
@@ -146,7 +146,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 734;
+width = 733;
 },
 {
 background = {
@@ -170,11 +170,11 @@ shapes = (
 ref = a.smcp;
 },
 {
-pos = (255,46);
+pos = (251,46);
 ref = brevecomb.smcp;
 },
 {
-pos = (310,164);
+pos = (306,164);
 ref = acutecomb.smcp;
 }
 );
@@ -218,11 +218,11 @@ shapes = (
 ref = a.smcp;
 },
 {
-pos = (256,46);
+pos = (251,46);
 ref = brevecomb.smcp;
 },
 {
-pos = (304,165);
+pos = (299,165);
 ref = acutecomb.smcp;
 }
 );
@@ -266,11 +266,11 @@ shapes = (
 ref = a.smcp;
 },
 {
-pos = (305,46);
+pos = (302,46);
 ref = brevecomb.smcp;
 },
 {
-pos = (343,178);
+pos = (340,178);
 ref = acutecomb.smcp;
 }
 );

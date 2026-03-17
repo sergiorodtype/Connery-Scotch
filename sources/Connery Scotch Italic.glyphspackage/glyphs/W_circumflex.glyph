@@ -102,7 +102,7 @@ shapes = (
 ref = W;
 },
 {
-pos = (518,194);
+pos = (517,194);
 ref = circumflexcomb;
 }
 );
@@ -122,7 +122,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 1158;
+width = 1157;
 },
 {
 background = {

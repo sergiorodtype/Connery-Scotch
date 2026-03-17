@@ -104,7 +104,7 @@ ref = uhorn.smcp;
 },
 {
 alignment = 1;
-pos = (254,0);
+pos = (253,0);
 ref = dotbelowcomb.smcp;
 }
 );
@@ -124,7 +124,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 574;
+width = 573;
 },
 {
 background = {

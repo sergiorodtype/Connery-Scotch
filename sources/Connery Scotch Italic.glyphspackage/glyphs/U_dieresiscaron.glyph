@@ -120,11 +120,11 @@ shapes = (
 ref = U;
 },
 {
-pos = (257,194);
+pos = (256,194);
 ref = dieresiscomb;
 },
 {
-pos = (373,392);
+pos = (372,392);
 ref = caroncomb;
 }
 );
@@ -144,7 +144,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 777;
+width = 776;
 },
 {
 background = {

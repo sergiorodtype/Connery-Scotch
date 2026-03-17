@@ -122,11 +122,11 @@ shapes = (
 ref = A;
 },
 {
-pos = (350,194);
+pos = (349,194);
 ref = brevecomb;
 },
 {
-pos = (321,360);
+pos = (320,360);
 ref = tildecomb;
 }
 );
@@ -146,7 +146,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 794;
+width = 792;
 },
 {
 background = {

@@ -22,7 +22,7 @@ shapes = (
 ref = a.smcp;
 },
 {
-pos = (243,46);
+pos = (238,46);
 ref = brevecomb_hookabovecomb.smcp;
 }
 );
@@ -62,7 +62,7 @@ shapes = (
 ref = a.smcp;
 },
 {
-pos = (249,46);
+pos = (246,46);
 ref = brevecomb_hookabovecomb.smcp;
 }
 );
@@ -102,7 +102,7 @@ shapes = (
 ref = a.smcp;
 },
 {
-pos = (300,46);
+pos = (296,46);
 ref = brevecomb_hookabovecomb.smcp;
 }
 );
@@ -122,7 +122,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 734;
+width = 733;
 },
 {
 background = {
@@ -142,7 +142,7 @@ shapes = (
 ref = a.smcp;
 },
 {
-pos = (255,46);
+pos = (251,46);
 ref = brevecomb_hookabovecomb.smcp;
 }
 );
@@ -182,7 +182,7 @@ shapes = (
 ref = a.smcp;
 },
 {
-pos = (256,46);
+pos = (251,46);
 ref = brevecomb_hookabovecomb.smcp;
 }
 );
@@ -222,7 +222,7 @@ shapes = (
 ref = a.smcp;
 },
 {
-pos = (305,46);
+pos = (302,46);
 ref = brevecomb_hookabovecomb.smcp;
 }
 );

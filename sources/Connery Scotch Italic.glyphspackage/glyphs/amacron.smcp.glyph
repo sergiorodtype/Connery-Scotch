@@ -22,7 +22,7 @@ shapes = (
 ref = a.smcp;
 },
 {
-pos = (239,46);
+pos = (234,46);
 ref = macroncomb.smcp;
 }
 );
@@ -62,7 +62,7 @@ shapes = (
 ref = a.smcp;
 },
 {
-pos = (249,46);
+pos = (246,46);
 ref = macroncomb.smcp;
 }
 );
@@ -102,7 +102,7 @@ shapes = (
 ref = a.smcp;
 },
 {
-pos = (305,46);
+pos = (301,46);
 ref = macroncomb.smcp;
 }
 );
@@ -122,7 +122,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 734;
+width = 733;
 },
 {
 background = {
@@ -142,7 +142,7 @@ shapes = (
 ref = a.smcp;
 },
 {
-pos = (251,46);
+pos = (247,46);
 ref = macroncomb.smcp;
 }
 );
@@ -182,7 +182,7 @@ shapes = (
 ref = a.smcp;
 },
 {
-pos = (256,46);
+pos = (251,46);
 ref = macroncomb.smcp;
 }
 );
@@ -222,7 +222,7 @@ shapes = (
 ref = a.smcp;
 },
 {
-pos = (310,46);
+pos = (307,46);
 ref = macroncomb.smcp;
 }
 );

@@ -102,7 +102,7 @@ shapes = (
 ref = y.smcp;
 },
 {
-pos = (203,46);
+pos = (202,46);
 ref = tildecomb.smcp;
 }
 );
@@ -122,7 +122,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 641;
+width = 640;
 },
 {
 background = {

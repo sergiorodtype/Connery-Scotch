@@ -100,7 +100,7 @@ shapes = (
 ref = Y;
 },
 {
-pos = (314,194);
+pos = (313,194);
 ref = tildecomb;
 }
 );
@@ -120,7 +120,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 745;
+width = 744;
 },
 {
 background = {
