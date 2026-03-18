@@ -102,7 +102,7 @@ shapes = (
 ref = a.smcp;
 },
 {
-pos = (321,46);
+pos = (322,46);
 ref = acutecomb.smcp;
 }
 );
@@ -122,7 +122,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 733;
+width = 734;
 },
 {
 background = {
@@ -222,7 +222,7 @@ shapes = (
 ref = a.smcp;
 },
 {
-pos = (324,46);
+pos = (325,46);
 ref = acutecomb.smcp;
 }
 );
@@ -242,7 +242,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 749;
+width = 750;
 }
 );
 }
