@@ -20,7 +20,7 @@ shapes = (
 ref = Uhorn;
 },
 {
-pos = (334,194);
+pos = (333,194);
 ref = acutecomb;
 }
 );
@@ -40,7 +40,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 688;
+width = 687;
 },
 {
 background = {

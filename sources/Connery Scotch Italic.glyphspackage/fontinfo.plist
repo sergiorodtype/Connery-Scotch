@@ -3421,9 +3421,10 @@ a.smcp = -43;
 };
 "@MMK_L_p.smcp" = {
 "@MMK_R_a.smcp" = -35;
+"@MMK_R_h.smcp" = -8;
 "@MMK_R_j.smcp" = -57;
 "@MMK_R_o.smcp" = 7;
-a.smcp = -36;
+a.smcp = -46;
 };
 "@MMK_L_parenleft" = {
 "@MMK_R_b" = 10;
@@ -4384,6 +4385,7 @@ a.smcp = -45;
 };
 "@MMK_L_p.smcp" = {
 "@MMK_R_a.smcp" = -68;
+"@MMK_R_h.smcp" = -7;
 "@MMK_R_j.smcp" = -59;
 "@MMK_R_o.smcp" = 10;
 a.smcp = -37;
@@ -5346,6 +5348,7 @@ a.smcp = -39;
 };
 "@MMK_L_p.smcp" = {
 "@MMK_R_a.smcp" = -90;
+"@MMK_R_h.smcp" = -1;
 "@MMK_R_j.smcp" = -60;
 "@MMK_R_o.smcp" = 3;
 a.smcp = -40;
@@ -6270,6 +6273,7 @@ a.smcp = -43;
 };
 "@MMK_L_p.smcp" = {
 "@MMK_R_a.smcp" = -35;
+"@MMK_R_h.smcp" = -8;
 "@MMK_R_j.smcp" = -57;
 "@MMK_R_o.smcp" = 7;
 a.smcp = -36;
@@ -7226,6 +7230,7 @@ a.smcp = -45;
 };
 "@MMK_L_p.smcp" = {
 "@MMK_R_a.smcp" = -68;
+"@MMK_R_h.smcp" = -7;
 "@MMK_R_j.smcp" = -59;
 "@MMK_R_o.smcp" = 10;
 a.smcp = -37;
@@ -8189,9 +8194,10 @@ a.smcp = -39;
 };
 "@MMK_L_p.smcp" = {
 "@MMK_R_a.smcp" = -90;
+"@MMK_R_h.smcp" = -1;
 "@MMK_R_j.smcp" = -60;
 "@MMK_R_o.smcp" = 3;
-a.smcp = -40;
+a.smcp = -100;
 };
 "@MMK_L_parenleft" = {
 "@MMK_R_b" = 30;
@@ -8431,7 +8437,7 @@ a.smcp = {
 "@MMK_R_j.smcp" = -8;
 "@MMK_R_n.smcp" = -20;
 "@MMK_R_o.smcp" = -75;
-"@MMK_R_s.smcp" = -30;
+"@MMK_R_s.smcp" = 0;
 "@MMK_R_t.smcp" = -70;
 "@MMK_R_u.smcp" = -50;
 "@MMK_R_v.smcp" = -130;

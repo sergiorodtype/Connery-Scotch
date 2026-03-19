@@ -22,7 +22,7 @@ shapes = (
 ref = z.smcp;
 },
 {
-pos = (161,46);
+pos = (162,46);
 ref = caroncomb.smcp;
 }
 );
@@ -42,7 +42,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 469;
+width = 470;
 },
 {
 background = {

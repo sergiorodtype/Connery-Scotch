@@ -22,7 +22,7 @@ shapes = (
 ref = y.smcp;
 },
 {
-pos = (124,46);
+pos = (125,46);
 ref = dieresiscomb.smcp;
 }
 );
@@ -42,7 +42,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 458;
+width = 459;
 },
 {
 background = {

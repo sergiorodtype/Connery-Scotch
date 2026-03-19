@@ -1,5 +1,5 @@
 {
-color = 8;
+color = 4;
 glyphname = uhorn.smcp;
 kernLeft = u.smcp;
 kernRight = u.smcp;
@@ -42,7 +42,7 @@ shapes = (
 ref = u.smcp;
 },
 {
-pos = (534,46);
+pos = (559,46);
 ref = horncomb.smcp;
 }
 );
@@ -62,7 +62,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 527;
+width = 556;
 },
 {
 anchors = (
@@ -102,7 +102,7 @@ shapes = (
 ref = u.smcp;
 },
 {
-pos = (551,46);
+pos = (600,46);
 ref = horncomb.smcp;
 }
 );
@@ -122,7 +122,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 543;
+width = 594;
 },
 {
 anchors = (
@@ -162,7 +162,7 @@ shapes = (
 ref = u.smcp;
 },
 {
-pos = (586,46);
+pos = (648,46);
 ref = horncomb.smcp;
 }
 );
@@ -182,7 +182,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 573;
+width = 643;
 },
 {
 anchors = (
@@ -222,7 +222,7 @@ shapes = (
 ref = u.smcp;
 },
 {
-pos = (546,46);
+pos = (552,46);
 ref = horncomb.smcp;
 }
 );
@@ -242,7 +242,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 550;
+width = 567;
 },
 {
 anchors = (
@@ -282,7 +282,7 @@ shapes = (
 ref = u.smcp;
 },
 {
-pos = (551,46);
+pos = (585,46);
 ref = horncomb.smcp;
 }
 );
@@ -302,7 +302,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 543;
+width = 580;
 },
 {
 anchors = (
@@ -342,7 +342,7 @@ shapes = (
 ref = u.smcp;
 },
 {
-pos = (587,46);
+pos = (661,46);
 ref = horncomb.smcp;
 }
 );
@@ -362,7 +362,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 574;
+width = 658;
 }
 );
 }

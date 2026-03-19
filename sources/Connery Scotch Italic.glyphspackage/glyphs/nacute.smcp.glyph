@@ -22,7 +22,7 @@ shapes = (
 ref = n.smcp;
 },
 {
-pos = (276,46);
+pos = (277,46);
 ref = acutecomb.smcp;
 }
 );
@@ -42,7 +42,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 640;
+width = 641;
 },
 {
 background = {

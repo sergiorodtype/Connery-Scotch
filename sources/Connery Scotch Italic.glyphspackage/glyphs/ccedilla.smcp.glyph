@@ -22,7 +22,7 @@ shapes = (
 ref = c.smcp;
 },
 {
-pos = (198,0);
+pos = (205,0);
 ref = cedillacomb.smcp;
 }
 );
@@ -62,7 +62,7 @@ shapes = (
 ref = c.smcp;
 },
 {
-pos = (237,0);
+pos = (239,0);
 ref = cedillacomb.smcp;
 }
 );
@@ -102,7 +102,7 @@ shapes = (
 ref = c.smcp;
 },
 {
-pos = (247,0);
+pos = (249,0);
 ref = cedillacomb.smcp;
 }
 );
@@ -142,7 +142,7 @@ shapes = (
 ref = c.smcp;
 },
 {
-pos = (208,0);
+pos = (211,0);
 ref = cedillacomb.smcp;
 }
 );
@@ -182,7 +182,7 @@ shapes = (
 ref = c.smcp;
 },
 {
-pos = (228,0);
+pos = (232,0);
 ref = cedillacomb.smcp;
 }
 );
