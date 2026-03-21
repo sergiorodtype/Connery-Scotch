@@ -1,5 +1,5 @@
 {
-color = 8;
+color = 4;
 glyphname = zdotaccent.smcp;
 kernLeft = z.smcp;
 kernRight = z.smcp;
@@ -17,6 +17,46 @@ ref = dotaccentcomb.smcp;
 );
 };
 layerId = "46DCCA9C-8ACC-4B7E-AA11-BF84ACA4CBBA";
+shapes = (
+{
+ref = z.smcp;
+},
+{
+pos = (215,46);
+ref = dotaccentcomb.smcp;
+}
+);
+userData = {
+com.hugojourdan.ColorFlow = {
+"0" = 0;
+"1" = 0;
+"10" = 0;
+"11" = 0;
+"2" = 0;
+"3" = 0;
+"4" = 0;
+"5" = 0;
+"6" = 0;
+"7" = 0;
+"8" = 0;
+"9" = 0;
+};
+};
+width = 461;
+},
+{
+background = {
+shapes = (
+{
+ref = z.smcp;
+},
+{
+pos = (248,45);
+ref = dotaccentcomb.smcp;
+}
+);
+};
+layerId = master01;
 shapes = (
 {
 ref = z.smcp;
@@ -42,47 +82,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 470;
-},
-{
-background = {
-shapes = (
-{
-ref = z.smcp;
-},
-{
-pos = (248,45);
-ref = dotaccentcomb.smcp;
-}
-);
-};
-layerId = master01;
-shapes = (
-{
-ref = z.smcp;
-},
-{
-pos = (232,45);
-ref = dotaccentcomb.smcp;
-}
-);
-userData = {
-com.hugojourdan.ColorFlow = {
-"0" = 0;
-"1" = 0;
-"10" = 0;
-"11" = 0;
-"2" = 0;
-"3" = 0;
-"4" = 0;
-"5" = 0;
-"6" = 0;
-"7" = 0;
-"8" = 0;
-"9" = 0;
-};
-};
-width = 499;
+width = 489;
 },
 {
 background = {
@@ -102,7 +102,7 @@ shapes = (
 ref = z.smcp;
 },
 {
-pos = (273,46);
+pos = (245,46);
 ref = dotaccentcomb.smcp;
 }
 );
@@ -122,7 +122,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 590;
+width = 598;
 },
 {
 background = {
@@ -142,7 +142,7 @@ shapes = (
 ref = z.smcp;
 },
 {
-pos = (233,46);
+pos = (226,46);
 ref = dotaccentcomb.smcp;
 }
 );
@@ -162,7 +162,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 492;
+width = 483;
 },
 {
 background = {
@@ -182,7 +182,7 @@ shapes = (
 ref = z.smcp;
 },
 {
-pos = (232,45);
+pos = (222,46);
 ref = dotaccentcomb.smcp;
 }
 );
@@ -202,7 +202,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 499;
+width = 489;
 },
 {
 background = {
@@ -222,7 +222,7 @@ shapes = (
 ref = z.smcp;
 },
 {
-pos = (274,46);
+pos = (246,46);
 ref = dotaccentcomb.smcp;
 }
 );
@@ -242,7 +242,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 591;
+width = 599;
 }
 );
 }

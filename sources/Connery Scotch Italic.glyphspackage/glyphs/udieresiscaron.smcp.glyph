@@ -194,7 +194,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 567;
+width = 560;
 },
 {
 background = {
@@ -266,11 +266,11 @@ shapes = (
 ref = u.smcp;
 },
 {
-pos = (237,46);
+pos = (230,46);
 ref = dieresiscomb.smcp;
 },
 {
-pos = (304,165);
+pos = (297,165);
 ref = caroncomb.smcp;
 }
 );
@@ -290,7 +290,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 658;
+width = 651;
 }
 );
 }

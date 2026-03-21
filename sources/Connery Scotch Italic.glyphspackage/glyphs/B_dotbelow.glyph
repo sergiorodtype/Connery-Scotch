@@ -140,7 +140,7 @@ shapes = (
 ref = B;
 },
 {
-pos = (277,0);
+pos = (278,0);
 ref = dotbelowcomb;
 }
 );
@@ -160,7 +160,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 637;
+width = 638;
 },
 {
 background = {

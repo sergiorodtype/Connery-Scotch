@@ -1,5 +1,5 @@
 {
-color = 8;
+color = 4;
 glyphname = wgrave.smcp;
 kernLeft = v.smcp;
 kernRight = v.smcp;
@@ -22,7 +22,7 @@ shapes = (
 ref = w.smcp;
 },
 {
-pos = (301,46);
+pos = (299,46);
 ref = gravecomb.smcp;
 }
 );
@@ -42,7 +42,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 768;
+width = 767;
 },
 {
 background = {
@@ -62,7 +62,7 @@ shapes = (
 ref = w.smcp;
 },
 {
-pos = (317,46);
+pos = (319,46);
 ref = gravecomb.smcp;
 }
 );
@@ -82,7 +82,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 830;
+width = 812;
 },
 {
 background = {
@@ -102,7 +102,7 @@ shapes = (
 ref = w.smcp;
 },
 {
-pos = (441,46);
+pos = (470,46);
 ref = gravecomb.smcp;
 }
 );
@@ -122,7 +122,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 1025;
+width = 1038;
 },
 {
 background = {
@@ -142,7 +142,7 @@ shapes = (
 ref = w.smcp;
 },
 {
-pos = (311,46);
+pos = (305,46);
 ref = gravecomb.smcp;
 }
 );
@@ -162,7 +162,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 790;
+width = 787;
 },
 {
 background = {
@@ -182,7 +182,7 @@ shapes = (
 ref = w.smcp;
 },
 {
-pos = (316,46);
+pos = (313,46);
 ref = gravecomb.smcp;
 }
 );
@@ -202,7 +202,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 830;
+width = 820;
 },
 {
 background = {
@@ -222,7 +222,7 @@ shapes = (
 ref = w.smcp;
 },
 {
-pos = (445,46);
+pos = (462,46);
 ref = gravecomb.smcp;
 }
 );
@@ -242,7 +242,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 1026;
+width = 1031;
 }
 );
 }

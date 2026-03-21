@@ -182,7 +182,7 @@ shapes = (
 ref = d.smcp;
 },
 {
-pos = (256,0);
+pos = (257,0);
 ref = dotbelowcomb.smcp;
 }
 );
@@ -202,7 +202,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 635;
+width = 636;
 },
 {
 background = {

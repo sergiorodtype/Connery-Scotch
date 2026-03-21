@@ -62,7 +62,7 @@ shapes = (
 ref = N;
 },
 {
-pos = (285,194);
+pos = (286,194);
 ref = tilde;
 }
 );
@@ -82,7 +82,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 707;
+width = 709;
 },
 {
 background = {

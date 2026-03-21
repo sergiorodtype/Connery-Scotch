@@ -242,7 +242,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 567;
+width = 560;
 },
 {
 anchors = (
@@ -342,7 +342,7 @@ shapes = (
 ref = u.smcp;
 },
 {
-pos = (661,46);
+pos = (654,46);
 ref = horncomb.smcp;
 }
 );
@@ -362,7 +362,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 658;
+width = 651;
 }
 );
 }

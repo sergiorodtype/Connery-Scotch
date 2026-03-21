@@ -40,7 +40,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 773;
+width = 775;
 },
 {
 background = {
@@ -140,7 +140,7 @@ shapes = (
 ref = I;
 },
 {
-pos = (294,0);
+pos = (295,0);
 ref = J;
 }
 );
@@ -160,7 +160,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 755;
+width = 756;
 },
 {
 background = {
