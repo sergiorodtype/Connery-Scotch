@@ -1,5 +1,5 @@
 {
-color = 8;
+color = 4;
 glyphname = twosuperior;
 kernLeft = two.numr;
 kernRight = two.numr;

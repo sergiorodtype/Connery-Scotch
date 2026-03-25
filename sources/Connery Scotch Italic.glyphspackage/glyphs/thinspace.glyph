@@ -1,5 +1,5 @@
 {
-color = 8;
+color = 4;
 glyphname = thinspace;
 layers = (
 {
@@ -20,7 +20,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 200;
+width = 100;
 },
 {
 layerId = master01;
@@ -60,7 +60,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 200;
+width = 100;
 },
 {
 layerId = m004;
@@ -80,7 +80,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 200;
+width = 100;
 },
 {
 layerId = m005;
@@ -120,7 +120,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 200;
+width = 100;
 }
 );
 unicode = 8201;

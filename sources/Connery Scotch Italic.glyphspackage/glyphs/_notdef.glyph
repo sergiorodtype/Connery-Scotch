@@ -1,5 +1,5 @@
 {
-color = 8;
+color = 4;
 glyphname = .notdef;
 kernLeft = .notdef;
 kernRight = .notdef;
@@ -22,7 +22,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 215;
+width = 200;
 },
 {
 layerId = "46DCCA9C-8ACC-4B7E-AA11-BF84ACA4CBBA";
@@ -42,7 +42,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 215;
+width = 200;
 },
 {
 layerId = "59504889-CB00-402A-85FD-B384B1F06D0E";
@@ -62,7 +62,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 215;
+width = 200;
 },
 {
 layerId = m004;
@@ -82,7 +82,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 215;
+width = 200;
 },
 {
 layerId = m005;
@@ -102,7 +102,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 215;
+width = 200;
 },
 {
 layerId = m006;
@@ -122,7 +122,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 215;
+width = 200;
 }
 );
 }

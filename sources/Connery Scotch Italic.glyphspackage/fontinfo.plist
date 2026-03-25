@@ -3400,14 +3400,14 @@ a.smcp = -51;
 a.smcp = -43;
 };
 "@MMK_L_one" = {
-"@MMK_R_four" = -23;
-"@MMK_R_one" = 8;
+"@MMK_R_four" = -19;
+"@MMK_R_one" = 6;
 "@MMK_R_seven" = -10;
 "@MMK_R_six" = 0;
 };
 "@MMK_L_one.dnom" = {
 "@MMK_R_four.dnom" = -14;
-"@MMK_R_one.dnom" = 6;
+"@MMK_R_one.dnom" = 4;
 "@MMK_R_seven.dnom" = -6;
 };
 "@MMK_L_one.numr" = {
@@ -3566,7 +3566,7 @@ aacute.smcp = -54;
 "@MMK_R_fraction" = 57;
 };
 "@MMK_L_two" = {
-"@MMK_R_four" = -17;
+"@MMK_R_four" = -14;
 };
 "@MMK_L_two.dnom" = {
 "@MMK_R_four.dnom" = -17;
@@ -3666,7 +3666,7 @@ a.smcp = -44;
 "@MMK_R_o.smcp" = -10;
 };
 "@MMK_L_zero" = {
-"@MMK_R_four" = -10;
+"@MMK_R_four" = -8;
 };
 "@MMK_L_zero.dnom" = {
 "@MMK_R_four.dnom" = -6;
@@ -4357,14 +4357,14 @@ a.smcp = -20;
 a.smcp = -45;
 };
 "@MMK_L_one" = {
-"@MMK_R_four" = -16;
-"@MMK_R_one" = 8;
+"@MMK_R_four" = -13;
+"@MMK_R_one" = 6;
 "@MMK_R_seven" = -10;
 "@MMK_R_six" = -18;
 };
 "@MMK_L_one.dnom" = {
 "@MMK_R_four.dnom" = 0;
-"@MMK_R_one.dnom" = 6;
+"@MMK_R_one.dnom" = 4;
 "@MMK_R_seven.dnom" = -6;
 };
 "@MMK_L_one.numr" = {
@@ -5133,7 +5133,7 @@ a.smcp = -59;
 };
 "@MMK_L_four" = {
 "@MMK_R_j" = 30;
-"@MMK_R_two" = 10;
+"@MMK_R_two" = 8;
 };
 "@MMK_L_four.dnom" = {
 "@MMK_R_space" = 0;
@@ -5398,7 +5398,7 @@ a.smcp = -5;
 "@MMK_R_a" = -18;
 "@MMK_R_f" = -21;
 "@MMK_R_g" = -15;
-"@MMK_R_i" = 8;
+"@MMK_R_i" = 20;
 "@MMK_R_j" = 0;
 "@MMK_R_l" = -10;
 "@MMK_R_m" = 10;
@@ -5577,7 +5577,7 @@ a.smcp = -65;
 "@MMK_R_o.smcp" = -5;
 };
 "@MMK_L_zero" = {
-"@MMK_R_four" = -10;
+"@MMK_R_four" = -8;
 };
 "@MMK_L_zero.dnom" = {
 "@MMK_R_four.dnom" = -6;
@@ -6252,14 +6252,14 @@ a.smcp = -51;
 a.smcp = -43;
 };
 "@MMK_L_one" = {
-"@MMK_R_four" = -23;
-"@MMK_R_one" = 8;
+"@MMK_R_four" = -19;
+"@MMK_R_one" = 6;
 "@MMK_R_seven" = -10;
 "@MMK_R_six" = 0;
 };
 "@MMK_L_one.dnom" = {
 "@MMK_R_four.dnom" = -14;
-"@MMK_R_one.dnom" = 6;
+"@MMK_R_one.dnom" = 4;
 "@MMK_R_seven.dnom" = -6;
 };
 "@MMK_L_one.numr" = {
@@ -6418,7 +6418,7 @@ aacute.smcp = -54;
 "@MMK_R_fraction" = 57;
 };
 "@MMK_L_two" = {
-"@MMK_R_four" = -17;
+"@MMK_R_four" = -14;
 };
 "@MMK_L_two.dnom" = {
 "@MMK_R_four.dnom" = -17;
@@ -6518,7 +6518,7 @@ a.smcp = -44;
 "@MMK_R_o.smcp" = -10;
 };
 "@MMK_L_zero" = {
-"@MMK_R_four" = -10;
+"@MMK_R_four" = -8;
 };
 "@MMK_L_zero.dnom" = {
 "@MMK_R_four.dnom" = -6;
@@ -7202,14 +7202,14 @@ a.smcp = -20;
 a.smcp = -45;
 };
 "@MMK_L_one" = {
-"@MMK_R_four" = -16;
-"@MMK_R_one" = 8;
+"@MMK_R_four" = -13;
+"@MMK_R_one" = 6;
 "@MMK_R_seven" = -10;
 "@MMK_R_six" = -18;
 };
 "@MMK_L_one.dnom" = {
 "@MMK_R_four.dnom" = 0;
-"@MMK_R_one.dnom" = 6;
+"@MMK_R_one.dnom" = 4;
 "@MMK_R_seven.dnom" = -6;
 };
 "@MMK_L_one.numr" = {
@@ -7979,7 +7979,7 @@ a.smcp = -59;
 };
 "@MMK_L_four" = {
 "@MMK_R_j" = 30;
-"@MMK_R_two" = 10;
+"@MMK_R_two" = 8;
 };
 "@MMK_L_four.dnom" = {
 "@MMK_R_space" = 0;
@@ -8244,7 +8244,7 @@ a.smcp = -5;
 "@MMK_R_a" = -18;
 "@MMK_R_f" = -21;
 "@MMK_R_g" = -15;
-"@MMK_R_i" = 8;
+"@MMK_R_i" = 20;
 "@MMK_R_j" = 0;
 "@MMK_R_l" = -10;
 "@MMK_R_m" = 10;
@@ -8422,7 +8422,7 @@ a.smcp = -65;
 "@MMK_R_o.smcp" = -5;
 };
 "@MMK_L_zero" = {
-"@MMK_R_four" = -10;
+"@MMK_R_four" = -8;
 };
 "@MMK_L_zero.dnom" = {
 "@MMK_R_four.dnom" = -6;

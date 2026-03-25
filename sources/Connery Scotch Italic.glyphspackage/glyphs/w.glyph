@@ -554,7 +554,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 863;
+width = 859;
 },
 {
 anchors = (
@@ -1106,7 +1106,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 855;
+width = 851;
 }
 );
 metricLeft = "=v";

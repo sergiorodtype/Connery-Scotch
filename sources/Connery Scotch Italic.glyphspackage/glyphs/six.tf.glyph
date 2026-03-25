@@ -1,5 +1,5 @@
 {
-color = 8;
+color = 4;
 glyphname = six.tf;
 kernLeft = six.tf;
 kernRight = six.tf;
@@ -74,7 +74,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 565;
+width = 566;
 },
 {
 background = {

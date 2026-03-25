@@ -134,7 +134,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 881;
+width = 877;
 },
 {
 background = {
@@ -266,7 +266,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 888;
+width = 884;
 }
 );
 metricLeft = o;

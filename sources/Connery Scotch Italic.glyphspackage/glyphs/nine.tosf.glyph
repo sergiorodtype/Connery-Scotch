@@ -1,5 +1,5 @@
 {
-color = 8;
+color = 4;
 glyphname = nine.tosf;
 kernLeft = nine.tosf;
 kernRight = nine.tosf;
@@ -17,7 +17,8 @@ layerId = master01;
 shapes = (
 {
 alignment = -1;
-ref = nine;
+pos = (4,0);
+ref = nine.osf;
 }
 );
 userData = {
@@ -36,7 +37,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 565;
+width = 566;
 },
 {
 background = {
@@ -51,7 +52,8 @@ layerId = "46DCCA9C-8ACC-4B7E-AA11-BF84ACA4CBBA";
 shapes = (
 {
 alignment = -1;
-ref = nine;
+pos = (-1,0);
+ref = nine.osf;
 }
 );
 userData = {
@@ -70,7 +72,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 565;
+width = 566;
 },
 {
 background = {
@@ -87,7 +89,7 @@ shapes = (
 {
 alignment = -1;
 pos = (-18,0);
-ref = nine;
+ref = nine.osf;
 }
 );
 userData = {
@@ -106,7 +108,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 565;
+width = 566;
 },
 {
 background = {
@@ -121,7 +123,7 @@ layerId = m004;
 shapes = (
 {
 alignment = -1;
-ref = nine;
+ref = nine.osf;
 }
 );
 userData = {
@@ -140,7 +142,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 565;
+width = 566;
 },
 {
 background = {
@@ -155,7 +157,7 @@ layerId = m005;
 shapes = (
 {
 alignment = -1;
-ref = nine;
+ref = nine.osf;
 }
 );
 userData = {
@@ -174,7 +176,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 565;
+width = 566;
 },
 {
 background = {
@@ -190,8 +192,8 @@ layerId = m006;
 shapes = (
 {
 alignment = -1;
-pos = (-18,0);
-ref = nine;
+pos = (-14,0);
+ref = nine.osf;
 }
 );
 userData = {
@@ -210,7 +212,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 565;
+width = 566;
 }
 );
 }

@@ -1,5 +1,5 @@
 {
-color = 8;
+color = 4;
 glyphname = sevensuperior;
 kernLeft = seven.numr;
 kernRight = seven.numr;

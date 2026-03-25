@@ -373,7 +373,7 @@ nodes = (
 };
 layerId = "59504889-CB00-402A-85FD-B384B1F06D0E";
 metricLeft = "=n+19";
-metricRight = "=n+5";
+metricRight = "=n-5";
 shapes = (
 {
 closed = 1;
@@ -440,7 +440,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 615;
+width = 605;
 },
 {
 anchors = (

@@ -1,5 +1,5 @@
 {
-color = 8;
+color = 4;
 glyphname = seven.lf;
 kernLeft = seven;
 kernRight = seven;
@@ -45,7 +45,7 @@ background = {
 shapes = (
 {
 alignment = -1;
-pos = (20,107);
+pos = (8,107);
 ref = seven;
 }
 );
@@ -53,8 +53,8 @@ ref = seven;
 layerId = "46DCCA9C-8ACC-4B7E-AA11-BF84ACA4CBBA";
 shapes = (
 {
-alignment = -1;
-pos = (20,107);
+alignment = 1;
+pos = (21,107);
 ref = seven;
 }
 );
@@ -74,7 +74,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 507;
+width = 508;
 },
 {
 background = {
@@ -153,7 +153,7 @@ background = {
 shapes = (
 {
 alignment = -1;
-pos = (20,107);
+pos = (8,107);
 ref = seven;
 }
 );
@@ -161,8 +161,8 @@ ref = seven;
 layerId = m005;
 shapes = (
 {
-alignment = -1;
-pos = (20,107);
+alignment = 1;
+pos = (21,107);
 ref = seven;
 }
 );
@@ -182,7 +182,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 523;
+width = 524;
 },
 {
 background = {
@@ -218,7 +218,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 570;
+width = 569;
 }
 );
 metricLeft = seven;

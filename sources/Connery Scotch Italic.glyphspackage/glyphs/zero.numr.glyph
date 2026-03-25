@@ -1,5 +1,5 @@
 {
-color = 8;
+color = 4;
 glyphname = zero.numr;
 kernLeft = zero.numr;
 kernRight = zero.numr;
@@ -80,7 +80,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 359;
+width = 353;
 },
 {
 background = {
@@ -119,7 +119,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 426;
+width = 423;
 },
 {
 background = {
@@ -197,7 +197,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 359;
+width = 353;
 },
 {
 background = {
@@ -236,7 +236,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 426;
+width = 423;
 }
 );
 userData = {

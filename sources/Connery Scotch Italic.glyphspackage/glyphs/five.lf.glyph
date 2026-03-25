@@ -1,5 +1,5 @@
 {
-color = 8;
+color = 4;
 glyphname = five.lf;
 kernLeft = five;
 kernRight = five;
@@ -43,7 +43,7 @@ background = {
 shapes = (
 {
 alignment = -1;
-pos = (20,100);
+pos = (32,100);
 ref = five;
 }
 );
@@ -51,8 +51,8 @@ ref = five;
 layerId = "46DCCA9C-8ACC-4B7E-AA11-BF84ACA4CBBA";
 shapes = (
 {
-alignment = -1;
-pos = (20,100);
+alignment = 1;
+pos = (19,100);
 ref = five;
 }
 );
@@ -72,7 +72,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 474;
+width = 473;
 },
 {
 background = {

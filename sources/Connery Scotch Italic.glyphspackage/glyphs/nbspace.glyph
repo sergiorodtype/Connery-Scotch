@@ -1,5 +1,5 @@
 {
-color = 8;
+color = 4;
 glyphname = nbspace;
 layers = (
 {
@@ -20,7 +20,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 200;
+width = 190;
 },
 {
 layerId = master01;
@@ -40,7 +40,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 200;
+width = 210;
 },
 {
 layerId = "59504889-CB00-402A-85FD-B384B1F06D0E";
@@ -60,7 +60,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 200;
+width = 215;
 },
 {
 layerId = m004;
@@ -80,7 +80,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 200;
+width = 190;
 },
 {
 layerId = m005;
@@ -100,7 +100,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 200;
+width = 210;
 },
 {
 layerId = m006;
@@ -120,7 +120,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 200;
+width = 215;
 }
 );
 metricWidth = space;

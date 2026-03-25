@@ -1,5 +1,5 @@
 {
-color = 8;
+color = 4;
 glyphname = three.lf;
 kernLeft = three;
 kernRight = three;
@@ -79,7 +79,7 @@ background = {
 shapes = (
 {
 alignment = -1;
-pos = (21,107);
+pos = (33,107);
 ref = three;
 }
 );
@@ -87,7 +87,7 @@ ref = three;
 layerId = "59504889-CB00-402A-85FD-B384B1F06D0E";
 shapes = (
 {
-alignment = -1;
+alignment = 1;
 pos = (21,107);
 ref = three;
 }
@@ -108,7 +108,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 588;
+width = 587;
 },
 {
 background = {
@@ -149,7 +149,7 @@ background = {
 shapes = (
 {
 alignment = -1;
-pos = (21,106);
+pos = (33,106);
 ref = three;
 }
 );
@@ -157,7 +157,7 @@ ref = three;
 layerId = m005;
 shapes = (
 {
-alignment = -1;
+alignment = 1;
 pos = (21,106);
 ref = three;
 }
@@ -178,7 +178,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 516;
+width = 515;
 },
 {
 background = {

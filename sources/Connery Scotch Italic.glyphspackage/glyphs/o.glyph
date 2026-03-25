@@ -1247,7 +1247,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 581;
+width = 577;
 },
 {
 anchors = (
@@ -1492,7 +1492,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 581;
+width = 577;
 }
 );
 unicode = 111;

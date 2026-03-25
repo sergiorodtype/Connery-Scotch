@@ -1,5 +1,5 @@
 {
-color = 8;
+color = 4;
 glyphname = zero.osf;
 kernLeft = zero;
 kernRight = zero;
@@ -66,7 +66,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 577;
+width = 579;
 },
 {
 background = {

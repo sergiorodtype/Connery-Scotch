@@ -1,5 +1,5 @@
 {
-color = 8;
+color = 4;
 glyphname = onequarter;
 layers = (
 {
@@ -24,11 +24,11 @@ shapes = (
 ref = one.numr;
 },
 {
-pos = (326,0);
+pos = (351,0);
 ref = fraction;
 },
 {
-pos = (385,0);
+pos = (410,0);
 ref = three.dnom;
 }
 );
@@ -48,7 +48,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 704;
+width = 732;
 },
 {
 background = {
@@ -72,11 +72,11 @@ shapes = (
 ref = one.numr;
 },
 {
-pos = (325,0);
+pos = (346,0);
 ref = fraction;
 },
 {
-pos = (388,0);
+pos = (409,0);
 ref = three.dnom;
 }
 );
@@ -96,7 +96,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 688;
+width = 724;
 },
 {
 background = {
@@ -120,11 +120,11 @@ shapes = (
 ref = one.numr;
 },
 {
-pos = (410,0);
+pos = (415,0);
 ref = fraction;
 },
 {
-pos = (458,0);
+pos = (463,0);
 ref = three.dnom;
 }
 );
@@ -144,7 +144,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 835;
+width = 847;
 },
 {
 background = {
@@ -168,11 +168,11 @@ shapes = (
 ref = one.numr;
 },
 {
-pos = (325,0);
+pos = (346,0);
 ref = fraction;
 },
 {
-pos = (388,0);
+pos = (409,0);
 ref = three.dnom;
 }
 );
@@ -192,7 +192,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 688;
+width = 725;
 },
 {
 background = {
@@ -216,11 +216,11 @@ shapes = (
 ref = one.numr;
 },
 {
-pos = (326,0);
+pos = (351,0);
 ref = fraction;
 },
 {
-pos = (385,0);
+pos = (410,0);
 ref = three.dnom;
 }
 );
@@ -240,7 +240,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 704;
+width = 731;
 },
 {
 background = {
@@ -264,11 +264,11 @@ shapes = (
 ref = one.numr;
 },
 {
-pos = (410,0);
+pos = (415,0);
 ref = fraction;
 },
 {
-pos = (458,0);
+pos = (463,0);
 ref = three.dnom;
 }
 );
@@ -288,7 +288,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 835;
+width = 848;
 }
 );
 unicode = 188;
