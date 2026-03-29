@@ -13288,9 +13288,9 @@ zerosuperior = None;
 "1" = 0;
 "10" = 0;
 "11" = 0;
-"2" = 0;
+"2" = 878;
 "3" = 0;
-"4" = 0;
+"4" = 670;
 "5" = 0;
 "6" = 0;
 "7" = 0;
@@ -13348,7 +13348,7 @@ master01 = "<null>";
 "1" = 0;
 "10" = 0;
 "11" = 0;
-"2" = 0;
+"2" = 1;
 "3" = 0;
 "4" = 0;
 "5" = 0;
@@ -13359,7 +13359,8 @@ master01 = "<null>";
 };
 "com.hugojourdan.ColorFlow-selectedMaster" = {
 axesValues = (
-56
+56,
+0
 );
 customParameters = (
 {
@@ -13432,7 +13433,7 @@ over = -8;
 pos = 0;
 },
 {
-over = -16;
+over = -8;
 pos = -270;
 },
 {
@@ -13445,21 +13446,21 @@ pos = 11;
 }
 );
 name = "Light Italic";
-stems = (
+stemValues = (
 {
-id = "F2F516A8-D8BB-4339-9187-FF5DC07BCBA0";
+id = "EDC5D7A1-8027-4B4D-9214-A22B1261177C";
 width = 28;
 },
 {
-id = "DB1DFDD2-081C-4882-A1FA-360EC4FEB7C1";
+id = "6658205A-4EC7-438E-B583-F16A58B3E4FE";
 width = 33;
 },
 {
-id = "62F7A1DA-5E88-4524-B76D-FD928CFFDF9D";
+id = "69B4091B-76FB-4E7E-9089-2DE248516C6A";
 width = 56;
 },
 {
-id = "B4864572-F834-43D3-B583-73928FD67898";
+id = "5820E77A-3BEF-4A27-93FA-408D645CA5C5";
 width = 81;
 }
 );

@@ -1,5 +1,5 @@
 {
-color = 8;
+color = 4;
 glyphname = semicolon;
 kernLeft = colon;
 kernRight = colon;
@@ -8,11 +8,11 @@ layers = (
 background = {
 shapes = (
 {
-pos = (11,0);
+pos = (-2,0);
 ref = comma;
 },
 {
-pos = (66,250);
+pos = (53,250);
 ref = period;
 }
 );
@@ -20,11 +20,11 @@ ref = period;
 layerId = master01;
 shapes = (
 {
-pos = (11,0);
+pos = (-2,0);
 ref = comma;
 },
 {
-pos = (66,250);
+pos = (53,250);
 ref = period;
 }
 );
@@ -44,17 +44,17 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 230;
+width = 216;
 },
 {
 background = {
 shapes = (
 {
-pos = (23,0);
+pos = (12,0);
 ref = comma;
 },
 {
-pos = (69,250);
+pos = (58,250);
 ref = period;
 }
 );
@@ -62,11 +62,11 @@ ref = period;
 layerId = "46DCCA9C-8ACC-4B7E-AA11-BF84ACA4CBBA";
 shapes = (
 {
-pos = (23,0);
+pos = (12,0);
 ref = comma;
 },
 {
-pos = (69,250);
+pos = (58,250);
 ref = period;
 }
 );
@@ -76,7 +76,7 @@ com.hugojourdan.ColorFlow = {
 "1" = 0;
 "10" = 0;
 "11" = 0;
-"2" = 0;
+"2" = 1;
 "3" = 0;
 "4" = 0;
 "5" = 0;
@@ -85,8 +85,9 @@ com.hugojourdan.ColorFlow = {
 "8" = 0;
 "9" = 0;
 };
+com.hugojourdan.ColorFlow_Color_2 = "2";
 };
-width = 209;
+width = 187;
 },
 {
 background = {
@@ -134,11 +135,11 @@ width = 234;
 background = {
 shapes = (
 {
-pos = (23,0);
+pos = (14,0);
 ref = comma;
 },
 {
-pos = (69,250);
+pos = (60,250);
 ref = period;
 }
 );
@@ -146,11 +147,11 @@ ref = period;
 layerId = m004;
 shapes = (
 {
-pos = (23,0);
+pos = (14,0);
 ref = comma;
 },
 {
-pos = (69,250);
+pos = (60,250);
 ref = period;
 }
 );
@@ -170,17 +171,17 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 209;
+width = 196;
 },
 {
 background = {
 shapes = (
 {
-pos = (11,0);
+pos = (2,0);
 ref = comma;
 },
 {
-pos = (66,250);
+pos = (57,250);
 ref = period;
 }
 );
@@ -188,11 +189,11 @@ ref = period;
 layerId = m005;
 shapes = (
 {
-pos = (11,0);
+pos = (2,0);
 ref = comma;
 },
 {
-pos = (66,250);
+pos = (57,250);
 ref = period;
 }
 );
@@ -212,7 +213,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 230;
+width = 220;
 },
 {
 background = {
@@ -254,7 +255,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 234;
+width = 230;
 }
 );
 metricLeft = "=period-4";

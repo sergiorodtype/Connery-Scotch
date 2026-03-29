@@ -1,5 +1,5 @@
 {
-color = 8;
+color = 4;
 glyphname = colon;
 kernLeft = colon;
 kernRight = colon;
@@ -44,7 +44,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 213;
+width = 214;
 },
 {
 background = {
@@ -76,7 +76,7 @@ com.hugojourdan.ColorFlow = {
 "1" = 0;
 "10" = 0;
 "11" = 0;
-"2" = 0;
+"2" = 1;
 "3" = 0;
 "4" = 0;
 "5" = 0;
@@ -85,8 +85,9 @@ com.hugojourdan.ColorFlow = {
 "8" = 0;
 "9" = 0;
 };
+com.hugojourdan.ColorFlow_Color_2 = "2";
 };
-width = 187;
+width = 180;
 },
 {
 background = {
@@ -128,7 +129,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 235;
+width = 234;
 },
 {
 background = {
@@ -212,7 +213,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 213;
+width = 214;
 },
 {
 background = {
@@ -254,7 +255,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 235;
+width = 234;
 }
 );
 metricLeft = period;

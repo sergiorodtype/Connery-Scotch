@@ -43,7 +43,7 @@ background = {
 shapes = (
 {
 alignment = -1;
-pos = (32,100);
+pos = (58,100);
 ref = five;
 }
 );
@@ -62,15 +62,17 @@ com.hugojourdan.ColorFlow = {
 "1" = 0;
 "10" = 0;
 "11" = 0;
-"2" = 0;
+"2" = 1;
 "3" = 0;
-"4" = 0;
+"4" = 1;
 "5" = 0;
 "6" = 0;
 "7" = 0;
 "8" = 0;
 "9" = 0;
 };
+com.hugojourdan.ColorFlow_Color_2 = "2";
+com.hugojourdan.ColorFlow_Color_4 = "4";
 };
 width = 473;
 },
