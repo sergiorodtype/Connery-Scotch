@@ -1,5 +1,5 @@
 {
-color = 8;
+color = 4;
 glyphname = approxequal;
 kernLeft = approxequal;
 kernRight = approxequal;
@@ -20,11 +20,11 @@ ref = tildecomb;
 layerId = master01;
 shapes = (
 {
-pos = (-17,-280);
+pos = (-14,-280);
 ref = tildecomb;
 },
 {
-pos = (-51,-434);
+pos = (-48,-434);
 ref = tildecomb;
 }
 );
@@ -62,11 +62,11 @@ ref = tildecomb;
 layerId = "46DCCA9C-8ACC-4B7E-AA11-BF84ACA4CBBA";
 shapes = (
 {
-pos = (7,-275);
+pos = (-4,-275);
 ref = tildecomb;
 },
 {
-pos = (-29,-429);
+pos = (-40,-429);
 ref = tildecomb;
 }
 );
@@ -105,11 +105,11 @@ ref = tildecomb;
 layerId = "59504889-CB00-402A-85FD-B384B1F06D0E";
 shapes = (
 {
-pos = (-25,-280);
+pos = (-33,-280);
 ref = tildecomb;
 },
 {
-pos = (-57,-434);
+pos = (-65,-434);
 ref = tildecomb;
 }
 );
@@ -147,11 +147,11 @@ ref = tildecomb;
 layerId = m004;
 shapes = (
 {
-pos = (7,-275);
+pos = (-4,-275);
 ref = tildecomb;
 },
 {
-pos = (-29,-429);
+pos = (-40,-429);
 ref = tildecomb;
 }
 );
@@ -189,11 +189,11 @@ ref = tildecomb;
 layerId = m005;
 shapes = (
 {
-pos = (-17,-280);
+pos = (-13,-280);
 ref = tildecomb;
 },
 {
-pos = (-51,-434);
+pos = (-47,-434);
 ref = tildecomb;
 }
 );
@@ -231,11 +231,11 @@ ref = tildecomb;
 layerId = m006;
 shapes = (
 {
-pos = (-25,-280);
+pos = (-33,-280);
 ref = tildecomb;
 },
 {
-pos = (-57,-434);
+pos = (-65,-434);
 ref = tildecomb;
 }
 );
