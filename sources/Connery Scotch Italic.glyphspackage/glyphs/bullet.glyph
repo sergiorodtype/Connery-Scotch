@@ -1,5 +1,5 @@
 {
-color = 8;
+color = 4;
 glyphname = bullet;
 kernLeft = b;
 kernRight = b;
