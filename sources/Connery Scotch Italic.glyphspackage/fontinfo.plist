@@ -1,5 +1,5 @@
 {
-.appVersion = "3525";
+.appVersion = "3436";
 .formatVersion = 3;
 axes = (
 {
@@ -3539,6 +3539,8 @@ a.smcp = -10;
 };
 "@MMK_L_slash" = {
 "@MMK_R_b" = 10;
+"@MMK_R_slash" = -40;
+"@MMK_R_v" = 0;
 };
 "@MMK_L_t" = {
 "@MMK_R_a" = -10;
@@ -4506,6 +4508,7 @@ braceright = 0;
 };
 "@MMK_L_slash" = {
 "@MMK_R_b" = 10;
+"@MMK_R_slash" = -21;
 };
 "@MMK_L_space" = {
 "@MMK_R_three.numr" = 0;
