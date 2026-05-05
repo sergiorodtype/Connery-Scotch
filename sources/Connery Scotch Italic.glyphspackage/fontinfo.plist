@@ -3124,7 +3124,6 @@ b.smcp = -11;
 "@MMK_R_t" = -30;
 "@MMK_R_v" = -10;
 "@MMK_R_z" = -28;
-braceright = 70;
 };
 "@MMK_L_c" = {
 "@MMK_R_a" = -32;
@@ -3151,7 +3150,6 @@ b.smcp = -10;
 "@MMK_R_h" = 11;
 "@MMK_R_i" = -5;
 "@MMK_R_parenright" = 0;
-braceright = 20;
 };
 "@MMK_L_e" = {
 "@MMK_R_a" = -11;
@@ -3703,12 +3701,10 @@ a.smcp = -30;
 };
 caroncomb.alt = {
 "@MMK_R_parenright" = 50;
-braceright = 20;
 };
 ecircumflexacute = {
 "@MMK_R_b" = 40;
 "@MMK_R_parenright" = 60;
-braceright = 40;
 };
 f = {
 "@MMK_R_l" = 24;
@@ -4072,7 +4068,6 @@ b.smcp = -10;
 "@MMK_R_period" = -16;
 "@MMK_R_t" = -19;
 "@MMK_R_z" = -25;
-braceright = 70;
 };
 "@MMK_L_c" = {
 "@MMK_R_O" = 9;
@@ -4100,7 +4095,6 @@ b.smcp = -10;
 "@MMK_R_o" = -3;
 "@MMK_R_parenright" = 0;
 "@MMK_R_x" = 11;
-braceright = 20;
 };
 "@MMK_L_e" = {
 "@MMK_R_a" = -7;
@@ -4151,8 +4145,6 @@ a.smcp = 4;
 "@MMK_R_x" = -29;
 "@MMK_R_y" = 8;
 "@MMK_R_z" = -8;
-braceright = 60;
-bracketright = 50;
 };
 "@MMK_L_f.smcp" = {
 "@MMK_R_a.smcp" = -69;
@@ -4471,7 +4463,6 @@ a.smcp = 17;
 "@MMK_R_o" = -13;
 "@MMK_R_s" = -5;
 "@MMK_R_t" = -12;
-braceright = 0;
 };
 "@MMK_L_s.smcp" = {
 "@MMK_R_a.smcp" = -21;
@@ -4671,17 +4662,12 @@ b.smcp = {
 "@MMK_R_y.smcp" = -42;
 a.smcp = -32;
 };
-bracketright = {
-"@MMK_R_b" = 0;
-};
 caroncomb.alt = {
 "@MMK_R_parenright" = 50;
-braceright = 20;
 };
 ecircumflexacute = {
 "@MMK_R_b" = 40;
 "@MMK_R_parenright" = 60;
-braceright = 40;
 };
 ocircumflexacute = {
 "@MMK_R_parenright" = 20;
@@ -5033,7 +5019,6 @@ b.smcp = -5;
 "@MMK_R_period" = -20;
 "@MMK_R_t" = -2;
 "@MMK_R_z" = -17;
-braceright = 70;
 };
 "@MMK_L_c" = {
 "@MMK_R_a" = -2;
@@ -5064,7 +5049,6 @@ b.smcp = -10;
 "@MMK_R_l" = 60;
 "@MMK_R_p" = 30;
 "@MMK_R_parenright" = 51;
-braceright = 20;
 itilde = 10;
 };
 "@MMK_L_e" = {
@@ -5266,8 +5250,6 @@ a.smcp = 10;
 "@MMK_R_l" = 60;
 "@MMK_R_lslash" = 90;
 "@MMK_R_parenright" = 90;
-braceright = 90;
-bracketright = 60;
 itilde = 10;
 };
 "@MMK_L_m.smcp" = {
@@ -5615,12 +5597,10 @@ a.smcp = -20;
 };
 caroncomb.alt = {
 "@MMK_R_parenright" = 50;
-braceright = 20;
 };
 ecircumflexacute = {
 "@MMK_R_b" = 40;
 "@MMK_R_parenright" = 60;
-braceright = 40;
 };
 ocircumflexacute = {
 "@MMK_R_parenright" = 20;
@@ -5976,7 +5956,6 @@ b.smcp = -11;
 "@MMK_R_t" = -30;
 "@MMK_R_v" = -10;
 "@MMK_R_z" = -28;
-braceright = 70;
 };
 "@MMK_L_c" = {
 "@MMK_R_a" = -32;
@@ -6003,7 +5982,6 @@ b.smcp = -10;
 "@MMK_R_h" = 11;
 "@MMK_R_i" = -5;
 "@MMK_R_parenright" = 0;
-braceright = 20;
 };
 "@MMK_L_e" = {
 "@MMK_R_a" = -11;
@@ -6554,12 +6532,10 @@ a.smcp = -30;
 };
 caroncomb.alt = {
 "@MMK_R_parenright" = 50;
-braceright = 20;
 };
 ecircumflexacute = {
 "@MMK_R_b" = 40;
 "@MMK_R_parenright" = 60;
-braceright = 40;
 };
 f = {
 "@MMK_R_l" = 24;
@@ -6917,7 +6893,6 @@ b.smcp = -10;
 "@MMK_R_period" = -16;
 "@MMK_R_t" = -19;
 "@MMK_R_z" = -25;
-braceright = 70;
 };
 "@MMK_L_c" = {
 "@MMK_R_O" = 9;
@@ -6945,7 +6920,6 @@ b.smcp = -10;
 "@MMK_R_o" = -3;
 "@MMK_R_parenright" = 0;
 "@MMK_R_x" = 11;
-braceright = 20;
 };
 "@MMK_L_e" = {
 "@MMK_R_a" = -7;
@@ -6996,8 +6970,6 @@ a.smcp = 4;
 "@MMK_R_x" = -29;
 "@MMK_R_y" = 8;
 "@MMK_R_z" = -8;
-braceright = 60;
-bracketright = 50;
 };
 "@MMK_L_f.smcp" = {
 "@MMK_R_a.smcp" = -69;
@@ -7316,7 +7288,6 @@ a.smcp = 17;
 "@MMK_R_o" = -13;
 "@MMK_R_s" = -5;
 "@MMK_R_t" = -12;
-braceright = 0;
 };
 "@MMK_L_s.smcp" = {
 "@MMK_R_a.smcp" = -21;
@@ -7517,17 +7488,12 @@ b.smcp = {
 "@MMK_R_y.smcp" = -42;
 a.smcp = -32;
 };
-bracketright = {
-"@MMK_R_b" = 0;
-};
 caroncomb.alt = {
 "@MMK_R_parenright" = 50;
-braceright = 20;
 };
 ecircumflexacute = {
 "@MMK_R_b" = 40;
 "@MMK_R_parenright" = 60;
-braceright = 40;
 };
 ocircumflexacute = {
 "@MMK_R_parenright" = 20;
@@ -7879,7 +7845,6 @@ b.smcp = -5;
 "@MMK_R_period" = -20;
 "@MMK_R_t" = -2;
 "@MMK_R_z" = -17;
-braceright = 70;
 };
 "@MMK_L_c" = {
 "@MMK_R_a" = -2;
@@ -7910,7 +7875,6 @@ b.smcp = -10;
 "@MMK_R_l" = 60;
 "@MMK_R_p" = 30;
 "@MMK_R_parenright" = 51;
-braceright = 20;
 itilde = 10;
 };
 "@MMK_L_e" = {
@@ -8112,8 +8076,6 @@ a.smcp = 10;
 "@MMK_R_l" = 60;
 "@MMK_R_lslash" = 90;
 "@MMK_R_parenright" = 90;
-braceright = 90;
-bracketright = 60;
 itilde = 10;
 };
 "@MMK_L_m.smcp" = {
@@ -8460,12 +8422,10 @@ a.smcp = -20;
 };
 caroncomb.alt = {
 "@MMK_R_parenright" = 50;
-braceright = 20;
 };
 ecircumflexacute = {
 "@MMK_R_b" = 40;
 "@MMK_R_parenright" = 60;
-braceright = 40;
 };
 ocircumflexacute = {
 "@MMK_R_parenright" = 20;
