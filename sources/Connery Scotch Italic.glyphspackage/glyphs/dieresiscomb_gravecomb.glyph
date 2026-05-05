@@ -119,7 +119,7 @@ ref = dieresiscomb;
 {
 alignment = -1;
 angle = 10;
-pos = (167,137);
+pos = (183,161);
 ref = gravecomb;
 }
 );
@@ -165,7 +165,7 @@ ref = dieresiscomb;
 {
 alignment = -1;
 angle = 10;
-pos = (149,93);
+pos = (149,102);
 ref = gravecomb;
 }
 );
@@ -211,7 +211,7 @@ ref = dieresiscomb;
 {
 alignment = -1;
 angle = 10;
-pos = (136,101);
+pos = (136,111);
 ref = gravecomb;
 }
 );
@@ -257,7 +257,7 @@ ref = dieresiscomb;
 {
 alignment = -1;
 angle = 10;
-pos = (169,131);
+pos = (180,149);
 ref = gravecomb;
 }
 );
