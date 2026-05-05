@@ -3724,6 +3724,9 @@ ytilde = {
 "@MMK_R_y" = 20;
 ytilde = 20;
 };
+"@MMK_L_yen" = {
+"@MMK_R_yen" = 25;
+};
 };
 m005 = {
 "@MMK_L_A" = {
@@ -4681,6 +4684,9 @@ ytilde = {
 "@MMK_R_y" = 20;
 ytilde = 20;
 };
+"@MMK_L_yen" = {
+"@MMK_R_yen" = 27;
+};
 };
 "59504889-CB00-402A-85FD-B384B1F06D0E" = {
 "@MMK_L_A" = {
@@ -5613,6 +5619,9 @@ ytilde = {
 "@MMK_R_x" = 15;
 "@MMK_R_y" = 20;
 ytilde = 20;
+};
+"@MMK_L_yen" = {
+"@MMK_R_yen" = 33;
 };
 };
 m004 = {
@@ -6551,6 +6560,9 @@ ytilde = {
 "@MMK_R_x" = 15;
 "@MMK_R_y" = 20;
 ytilde = 20;
+};
+"@MMK_L_yen" = {
+"@MMK_R_yen" = 25;
 };
 };
 master01 = {
@@ -7507,6 +7519,9 @@ ytilde = {
 "@MMK_R_y" = 20;
 ytilde = 20;
 };
+"@MMK_L_yen" = {
+"@MMK_R_yen" = 27;
+};
 };
 m006 = {
 "@MMK_L_A" = {
@@ -8438,6 +8453,9 @@ ytilde = {
 "@MMK_R_x" = 15;
 "@MMK_R_y" = 20;
 ytilde = 20;
+};
+"@MMK_L_yen" = {
+"@MMK_R_yen" = 33;
 };
 };
 };
