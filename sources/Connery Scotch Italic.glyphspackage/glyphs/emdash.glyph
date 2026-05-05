@@ -1,5 +1,5 @@
 {
-color = 4;
+color = 8;
 glyphname = emdash;
 kernLeft = hyphen;
 kernRight = hyphen;

@@ -1,5 +1,5 @@
 {
-color = 8;
+color = 4;
 glyphname = radical;
 kernLeft = radical;
 kernRight = radical;
@@ -49,6 +49,19 @@ name = hr02;
 }
 );
 };
+hints = (
+{
+name = _corner.left.right.v.uppercase;
+origin = (0,14);
+type = Corner;
+},
+{
+name = _corner.left.left.v.uppercase;
+options = 1;
+origin = (0,15);
+type = Corner;
+}
+);
 layerId = master01;
 shapes = (
 {
@@ -70,25 +83,9 @@ name = hr01;
 (343,184,o),
 (257,22,c),
 (252,22,l),
-(235,117,o),
-(226,199,o),
-(214,298,cs),
-(210,331,o),
-(223,351,o),
-(252,351,cs),
-(276,351,l),
-(285,391,l),
-(63,391,l,{
-name = hr02;
-}),
-(55,351,l),
-(80,351,ls),
-(102,351,o),
-(113,340,o),
-(119,309,cs),
-(135,225,o),
-(183,-39,o),
-(191,-98,c)
+(198,391,l),
+(105,391,l),
+(191,-98,l)
 );
 }
 );
@@ -155,6 +152,19 @@ name = hr02;
 }
 );
 };
+hints = (
+{
+name = _corner.left.right.v.uppercase;
+origin = (0,14);
+type = Corner;
+},
+{
+name = _corner.left.left.v.uppercase;
+options = 1;
+origin = (0,15);
+type = Corner;
+}
+);
 layerId = "46DCCA9C-8ACC-4B7E-AA11-BF84ACA4CBBA";
 shapes = (
 {
@@ -176,25 +186,9 @@ name = hr01;
 (319,186,o),
 (232,24,c),
 (228,24,l),
-(211,121,o),
-(200,205,o),
-(188,307,cs),
-(184,341,o),
-(196,360,o),
-(229,360,cs),
-(249,360,l),
-(256,391,l),
-(65,391,l,{
-name = hr02;
-}),
-(59,360,l),
-(80,360,ls),
-(103,360,o),
-(113,349,o),
-(119,318,cs),
-(136,232,o),
-(182,-38,o),
-(190,-98,c)
+(175,389,l),
+(106,389,l),
+(190,-98,l)
 );
 }
 );
@@ -262,6 +256,21 @@ name = hr02;
 }
 );
 };
+hints = (
+{
+name = _corner.left.right.v.uppercase;
+origin = (0,14);
+scale = (0.9,1);
+type = Corner;
+},
+{
+name = _corner.left.left.v.uppercase;
+options = 1;
+origin = (0,15);
+scale = (0.9,1);
+type = Corner;
+}
+);
 layerId = "59504889-CB00-402A-85FD-B384B1F06D0E";
 shapes = (
 {
@@ -283,25 +292,9 @@ name = hr01;
 (430,183,o),
 (343,21,c),
 (335,21,l),
-(317,109,o),
-(314,183,o),
-(303,276,cs),
-(299,309,o),
-(312,329,o),
-(340,329,cs),
-(365,329,l),
-(378,390,l),
-(60,390,l,{
-name = hr02;
-}),
-(47,329,l),
-(72,329,ls),
-(95,329,o),
-(105,318,o),
-(111,287,cs),
-(127,206,o),
-(179,-43,o),
-(188,-99,c)
+(284,390,l),
+(95,390,l),
+(188,-99,l)
 );
 }
 );
@@ -368,6 +361,19 @@ name = hr02;
 }
 );
 };
+hints = (
+{
+name = _corner.left.right.v.uppercase;
+origin = (0,14);
+type = Corner;
+},
+{
+name = _corner.left.left.v.uppercase;
+options = 1;
+origin = (0,15);
+type = Corner;
+}
+);
 layerId = m004;
 shapes = (
 {
@@ -389,25 +395,9 @@ name = hr01;
 (319,186,o),
 (232,24,c),
 (228,24,l),
-(211,121,o),
-(200,205,o),
-(188,307,cs),
-(184,341,o),
-(196,360,o),
-(229,360,cs),
-(249,360,l),
-(256,391,l),
-(65,391,l,{
-name = hr02;
-}),
-(59,360,l),
-(80,360,ls),
-(103,360,o),
-(113,349,o),
-(119,318,cs),
-(136,232,o),
-(182,-38,o),
-(190,-98,c)
+(174,391,l),
+(107,391,l),
+(190,-98,l)
 );
 }
 );
@@ -474,6 +464,19 @@ name = hr02;
 }
 );
 };
+hints = (
+{
+name = _corner.left.right.v.uppercase;
+origin = (0,14);
+type = Corner;
+},
+{
+name = _corner.left.left.v.uppercase;
+options = 1;
+origin = (0,15);
+type = Corner;
+}
+);
 layerId = m005;
 shapes = (
 {
@@ -495,25 +498,9 @@ name = hr01;
 (343,184,o),
 (257,22,c),
 (252,22,l),
-(235,117,o),
-(226,199,o),
-(214,298,cs),
-(210,331,o),
-(223,351,o),
-(252,351,cs),
-(276,351,l),
-(285,391,l),
-(63,391,l,{
-name = hr02;
-}),
-(55,351,l),
-(80,351,ls),
-(102,351,o),
-(113,340,o),
-(119,309,cs),
-(135,225,o),
-(183,-39,o),
-(191,-98,c)
+(200,392,l),
+(105,392,l),
+(191,-98,l)
 );
 }
 );
@@ -580,6 +567,19 @@ name = hr02;
 }
 );
 };
+hints = (
+{
+name = _corner.left.right.v.uppercase;
+origin = (0,14);
+type = Corner;
+},
+{
+name = _corner.left.left.v.uppercase;
+options = 1;
+origin = (0,15);
+type = Corner;
+}
+);
 layerId = m006;
 shapes = (
 {
@@ -601,25 +601,9 @@ name = hr01;
 (430,183,o),
 (343,21,c),
 (335,21,l),
-(317,109,o),
-(314,183,o),
-(303,276,cs),
-(299,309,o),
-(312,329,o),
-(340,329,cs),
-(365,329,l),
-(378,390,l),
-(60,390,l,{
-name = hr02;
-}),
-(47,329,l),
-(72,329,ls),
-(95,329,o),
-(105,318,o),
-(111,287,cs),
-(127,206,o),
-(179,-43,o),
-(188,-99,c)
+(285,389,l),
+(93,389,l),
+(188,-99,l)
 );
 }
 );

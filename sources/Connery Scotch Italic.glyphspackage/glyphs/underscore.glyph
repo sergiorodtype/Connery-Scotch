@@ -1,5 +1,5 @@
 {
-color = 4;
+color = 8;
 glyphname = underscore;
 kernLeft = underscore;
 kernRight = underscore;
