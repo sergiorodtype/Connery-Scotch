@@ -1,5 +1,5 @@
 {
-color = 8;
+color = 4;
 glyphname = guillemetright;
 kernLeft = guilsinglright;
 kernRight = guilsinglright;
@@ -42,7 +42,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 373;
+width = 372;
 },
 {
 background = {
@@ -143,7 +143,7 @@ shapes = (
 ref = guilsinglright;
 },
 {
-pos = (171,0);
+pos = (151,0);
 ref = guilsinglright;
 }
 );
@@ -163,7 +163,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 362;
+width = 342;
 },
 {
 background = {
@@ -243,7 +243,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 409;
+width = 410;
 }
 );
 metricLeft = guilsinglright;
