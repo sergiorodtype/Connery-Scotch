@@ -1,5 +1,5 @@
 {
-color = 8;
+color = 4;
 glyphname = dieresiscomb.smcp;
 kernLeft = dotaccentcomb;
 kernRight = dotaccentcomb;
@@ -8,31 +8,31 @@ layers = (
 anchors = (
 {
 name = _topsmcp;
-pos = (186,481);
+pos = (170,481);
 },
 {
 name = topsmcp;
-pos = (203,576);
+pos = (187,576);
 }
 );
 background = {
 anchors = (
 {
 name = _topsmcp;
-pos = (186,481);
+pos = (176,481);
 },
 {
 name = topsmcp;
-pos = (203,576);
+pos = (193,576);
 }
 );
 shapes = (
 {
-pos = (2,10);
+pos = (-8,10);
 ref = dotaccentcomb.smcp;
 },
 {
-pos = (174,10);
+pos = (164,10);
 ref = dotaccentcomb.smcp;
 }
 );
@@ -44,7 +44,7 @@ pos = (2,10);
 ref = dotaccentcomb.smcp;
 },
 {
-pos = (174,10);
+pos = (154,10);
 ref = dotaccentcomb.smcp;
 }
 );
@@ -64,37 +64,37 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 259;
+width = 239;
 },
 {
 anchors = (
 {
 name = _topsmcp;
-pos = (167,481);
+pos = (153,481);
 },
 {
 name = topsmcp;
-pos = (187,586);
+pos = (173,586);
 }
 );
 background = {
 anchors = (
 {
 name = _topsmcp;
-pos = (167,481);
+pos = (163,481);
 },
 {
 name = topsmcp;
-pos = (187,586);
+pos = (183,586);
 }
 );
 shapes = (
 {
-pos = (-6,0);
+pos = (-10,0);
 ref = dotaccentcomb.smcp;
 },
 {
-pos = (150,0);
+pos = (146,0);
 ref = dotaccentcomb.smcp;
 }
 );
@@ -102,11 +102,10 @@ ref = dotaccentcomb.smcp;
 layerId = "46DCCA9C-8ACC-4B7E-AA11-BF84ACA4CBBA";
 shapes = (
 {
-pos = (-6,0);
 ref = dotaccentcomb.smcp;
 },
 {
-pos = (150,0);
+pos = (136,0);
 ref = dotaccentcomb.smcp;
 }
 );
@@ -127,36 +126,37 @@ com.hugojourdan.ColorFlow = {
 };
 com.hugojourdan.ColorFlow_Color_2 = "2";
 };
-width = 233;
+width = 213;
 },
 {
 anchors = (
 {
 name = _topsmcp;
-pos = (204,481);
+pos = (194,481);
 },
 {
 name = topsmcp;
-pos = (229,600);
+pos = (209,590);
 }
 );
 background = {
 anchors = (
 {
 name = _topsmcp;
-pos = (204,481);
+pos = (194,481);
 },
 {
 name = topsmcp;
-pos = (229,600);
+pos = (219,600);
 }
 );
 shapes = (
 {
+pos = (-10,0);
 ref = dotaccentcomb.smcp;
 },
 {
-pos = (192,0);
+pos = (182,0);
 ref = dotaccentcomb.smcp;
 }
 );
@@ -167,7 +167,7 @@ shapes = (
 ref = dotaccentcomb.smcp;
 },
 {
-pos = (192,0);
+pos = (172,0);
 ref = dotaccentcomb.smcp;
 }
 );
@@ -187,37 +187,37 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 302;
+width = 282;
 },
 {
 anchors = (
 {
 name = _topsmcp;
-pos = (167,481);
+pos = (154,481);
 },
 {
 name = topsmcp;
-pos = (187,586);
+pos = (174,586);
 }
 );
 background = {
 anchors = (
 {
 name = _topsmcp;
-pos = (167,481);
+pos = (163,481);
 },
 {
 name = topsmcp;
-pos = (187,586);
+pos = (183,586);
 }
 );
 shapes = (
 {
-pos = (-6,0);
+pos = (-10,0);
 ref = dotaccentcomb.smcp;
 },
 {
-pos = (150,0);
+pos = (146,0);
 ref = dotaccentcomb.smcp;
 }
 );
@@ -225,11 +225,10 @@ ref = dotaccentcomb.smcp;
 layerId = m004;
 shapes = (
 {
-pos = (-6,0);
 ref = dotaccentcomb.smcp;
 },
 {
-pos = (150,0);
+pos = (136,0);
 ref = dotaccentcomb.smcp;
 }
 );
@@ -249,37 +248,37 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 233;
+width = 213;
 },
 {
 anchors = (
 {
 name = _topsmcp;
-pos = (186,481);
+pos = (176,481);
 },
 {
 name = topsmcp;
-pos = (203,576);
+pos = (193,576);
 }
 );
 background = {
 anchors = (
 {
 name = _topsmcp;
-pos = (186,481);
+pos = (176,481);
 },
 {
 name = topsmcp;
-pos = (203,576);
+pos = (193,576);
 }
 );
 shapes = (
 {
-pos = (2,10);
+pos = (-8,10);
 ref = dotaccentcomb.smcp;
 },
 {
-pos = (174,10);
+pos = (164,10);
 ref = dotaccentcomb.smcp;
 }
 );
@@ -291,7 +290,7 @@ pos = (2,10);
 ref = dotaccentcomb.smcp;
 },
 {
-pos = (174,10);
+pos = (154,10);
 ref = dotaccentcomb.smcp;
 }
 );
@@ -311,36 +310,37 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 259;
+width = 239;
 },
 {
 anchors = (
 {
 name = _topsmcp;
-pos = (204,481);
+pos = (194,481);
 },
 {
 name = topsmcp;
-pos = (229,600);
+pos = (209,600);
 }
 );
 background = {
 anchors = (
 {
 name = _topsmcp;
-pos = (204,481);
+pos = (194,481);
 },
 {
 name = topsmcp;
-pos = (229,600);
+pos = (219,600);
 }
 );
 shapes = (
 {
+pos = (-10,0);
 ref = dotaccentcomb.smcp;
 },
 {
-pos = (192,0);
+pos = (182,0);
 ref = dotaccentcomb.smcp;
 }
 );
@@ -351,7 +351,7 @@ shapes = (
 ref = dotaccentcomb.smcp;
 },
 {
-pos = (192,0);
+pos = (172,0);
 ref = dotaccentcomb.smcp;
 }
 );
@@ -371,7 +371,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 302;
+width = 282;
 }
 );
 }

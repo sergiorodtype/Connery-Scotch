@@ -1,5 +1,5 @@
 {
-color = 8;
+color = 4;
 glyphname = dieresiscomb_gravecomb;
 layers = (
 {
@@ -47,7 +47,7 @@ com.hugojourdan.ColorFlow = {
 };
 com.hugojourdan.ColorFlow_Color_2 = "2";
 };
-width = 256;
+width = 236;
 },
 {
 background = {
@@ -93,7 +93,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 289;
+width = 253;
 },
 {
 background = {
@@ -139,7 +139,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 414;
+width = 366;
 },
 {
 background = {
@@ -185,7 +185,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 262;
+width = 242;
 },
 {
 background = {
@@ -231,7 +231,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 289;
+width = 253;
 },
 {
 background = {
@@ -277,7 +277,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 414;
+width = 366;
 }
 );
 }

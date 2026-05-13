@@ -78,7 +78,7 @@ pos = (288,194);
 ref = brevecomb;
 },
 {
-pos = (318,353);
+pos = (320,353);
 ref = gravecomb;
 }
 );
@@ -182,7 +182,7 @@ pos = (295,194);
 ref = brevecomb;
 },
 {
-pos = (327,353);
+pos = (328,353);
 ref = gravecomb;
 }
 );
@@ -230,7 +230,7 @@ pos = (310,194);
 ref = brevecomb;
 },
 {
-pos = (328,357);
+pos = (329,357);
 ref = gravecomb;
 }
 );
@@ -278,7 +278,7 @@ pos = (357,194);
 ref = brevecomb;
 },
 {
-pos = (378,378);
+pos = (370,378);
 ref = gravecomb;
 }
 );

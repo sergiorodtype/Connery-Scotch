@@ -1,5 +1,5 @@
 {
-color = 8;
+color = 4;
 glyphname = dotaccentcomb.smcp;
 kernLeft = dotaccentcomb.smcp;
 kernRight = dotaccentcomb.smcp;

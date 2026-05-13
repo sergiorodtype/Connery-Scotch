@@ -1,5 +1,5 @@
 {
-color = 8;
+color = 4;
 glyphname = dieresiscombsmcp_gravecombsmcp.smcp;
 layers = (
 {
@@ -7,12 +7,13 @@ background = {
 shapes = (
 {
 alignment = 1;
+pos = (36,0);
 ref = dieresiscomb.smcp;
 },
 {
 alignment = -1;
 angle = 10;
-pos = (163,91);
+pos = (199,91);
 ref = gravecomb.smcp;
 }
 );
@@ -26,7 +27,7 @@ ref = dieresiscomb.smcp;
 {
 alignment = -1;
 angle = 10;
-pos = (163,91);
+pos = (129,81);
 ref = gravecomb.smcp;
 }
 );
@@ -47,7 +48,7 @@ com.hugojourdan.ColorFlow = {
 };
 com.hugojourdan.ColorFlow_Color_2 = "2";
 };
-width = 233;
+width = 227;
 },
 {
 background = {
@@ -73,7 +74,7 @@ ref = dieresiscomb.smcp;
 {
 alignment = -1;
 angle = 10;
-pos = (166,89);
+pos = (126,79);
 ref = gravecomb.smcp;
 }
 );
@@ -100,12 +101,13 @@ background = {
 shapes = (
 {
 alignment = 1;
+pos = (3,0);
 ref = dieresiscomb.smcp;
 },
 {
 alignment = -1;
 angle = 10;
-pos = (177,100);
+pos = (180,100);
 ref = gravecomb.smcp;
 }
 );
@@ -119,7 +121,7 @@ ref = dieresiscomb.smcp;
 {
 alignment = -1;
 angle = 10;
-pos = (177,100);
+pos = (132,83);
 ref = gravecomb.smcp;
 }
 );
@@ -139,19 +141,20 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 302;
+width = 282;
 },
 {
 background = {
 shapes = (
 {
 alignment = 1;
+pos = (6,0);
 ref = dieresiscomb.smcp;
 },
 {
 alignment = -1;
 angle = 10;
-pos = (160,101);
+pos = (166,101);
 ref = gravecomb.smcp;
 }
 );
@@ -165,7 +168,7 @@ ref = dieresiscomb.smcp;
 {
 alignment = -1;
 angle = 10;
-pos = (160,101);
+pos = (125,93);
 ref = gravecomb.smcp;
 }
 );
@@ -185,7 +188,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 233;
+width = 213;
 },
 {
 background = {
@@ -211,7 +214,7 @@ ref = dieresiscomb.smcp;
 {
 alignment = -1;
 angle = 10;
-pos = (158,89);
+pos = (128,79);
 ref = gravecomb.smcp;
 }
 );
@@ -231,19 +234,20 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 259;
+width = 239;
 },
 {
 background = {
 shapes = (
 {
 alignment = 1;
+pos = (2,0);
 ref = dieresiscomb.smcp;
 },
 {
 alignment = -1;
 angle = 10;
-pos = (169,93);
+pos = (171,93);
 ref = gravecomb.smcp;
 }
 );
@@ -257,7 +261,7 @@ ref = dieresiscomb.smcp;
 {
 alignment = -1;
 angle = 10;
-pos = (169,93);
+pos = (132,88);
 ref = gravecomb.smcp;
 }
 );
@@ -277,7 +281,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 302;
+width = 282;
 }
 );
 }

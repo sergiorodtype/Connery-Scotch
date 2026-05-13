@@ -20,7 +20,7 @@ shapes = (
 ref = Ohorn;
 },
 {
-pos = (322,194);
+pos = (324,194);
 ref = gravecomb;
 }
 );
@@ -146,7 +146,7 @@ shapes = (
 ref = Ohorn;
 },
 {
-pos = (322,194);
+pos = (323,194);
 ref = gravecomb;
 }
 );
@@ -186,7 +186,7 @@ shapes = (
 ref = Ohorn;
 },
 {
-pos = (311,193);
+pos = (312,193);
 ref = gravecomb;
 }
 );

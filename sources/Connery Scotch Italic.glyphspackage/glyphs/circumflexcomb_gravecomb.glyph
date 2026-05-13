@@ -1,5 +1,5 @@
 {
-color = 8;
+color = 4;
 glyphname = circumflexcomb_gravecomb;
 layers = (
 {
@@ -68,7 +68,7 @@ ref = circumflexcomb;
 },
 {
 anchor = topright;
-pos = (135,63);
+pos = (127,83);
 ref = gravecomb;
 }
 );
@@ -115,7 +115,7 @@ ref = circumflexcomb;
 {
 anchor = topright;
 angle = -8.56956;
-pos = (53,91);
+pos = (44,111);
 ref = gravecomb;
 }
 );
@@ -159,7 +159,7 @@ ref = circumflexcomb;
 },
 {
 anchor = topright;
-pos = (131,74);
+pos = (132,74);
 ref = gravecomb;
 }
 );
@@ -203,7 +203,7 @@ ref = circumflexcomb;
 },
 {
 anchor = topright;
-pos = (122,71);
+pos = (123,71);
 ref = gravecomb;
 }
 );
@@ -249,7 +249,7 @@ ref = circumflexcomb;
 {
 anchor = topright;
 angle = -14.81722;
-pos = (0,117);
+pos = (-17,119);
 ref = gravecomb;
 }
 );

@@ -1,5 +1,5 @@
 {
-color = 8;
+color = 4;
 glyphname = cedilla;
 kernLeft = cedilla;
 kernRight = cedilla;

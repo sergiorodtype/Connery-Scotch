@@ -128,7 +128,7 @@ pos = (318,194);
 ref = circumflexcomb;
 },
 {
-pos = (518,283);
+pos = (508,283);
 ref = acutecomb;
 }
 );

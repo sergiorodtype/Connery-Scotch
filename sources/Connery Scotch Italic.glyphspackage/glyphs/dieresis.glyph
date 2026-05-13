@@ -1,5 +1,5 @@
 {
-color = 8;
+color = 4;
 glyphname = dieresis;
 kernLeft = dieresiscomb;
 kernRight = dotaccentcomb;
@@ -91,7 +91,7 @@ com.hugojourdan.ColorFlow = {
 };
 com.hugojourdan.ColorFlow_Color_2 = "2";
 };
-width = 226;
+width = 256;
 },
 {
 anchors = (
@@ -135,7 +135,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 314;
+width = 414;
 },
 {
 anchors = (

@@ -22,7 +22,7 @@ shapes = (
 ref = y.smcp;
 },
 {
-pos = (132,46);
+pos = (146,46);
 ref = dieresiscomb.smcp;
 }
 );
@@ -64,7 +64,7 @@ shapes = (
 ref = y.smcp;
 },
 {
-pos = (145,46);
+pos = (161,46);
 ref = dieresiscomb.smcp;
 }
 );
@@ -104,7 +104,7 @@ shapes = (
 ref = y.smcp;
 },
 {
-pos = (229,46);
+pos = (239,46);
 ref = dieresiscomb.smcp;
 }
 );
@@ -144,7 +144,7 @@ shapes = (
 ref = y.smcp;
 },
 {
-pos = (150,46);
+pos = (163,46);
 ref = dieresiscomb.smcp;
 }
 );
@@ -184,7 +184,7 @@ shapes = (
 ref = y.smcp;
 },
 {
-pos = (149,46);
+pos = (159,46);
 ref = dieresiscomb.smcp;
 }
 );
@@ -224,7 +224,7 @@ shapes = (
 ref = y.smcp;
 },
 {
-pos = (244,46);
+pos = (254,46);
 ref = dieresiscomb.smcp;
 }
 );

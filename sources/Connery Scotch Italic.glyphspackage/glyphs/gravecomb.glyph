@@ -1,5 +1,5 @@
 {
-color = 8;
+color = 4;
 glyphname = gravecomb;
 kernLeft = gravecomb;
 kernRight = gravecomb;
@@ -39,7 +39,7 @@ layerId = master01;
 shapes = (
 {
 angle = -8.37701;
-pos = (202,-16);
+pos = (202,-8);
 ref = acutecomb;
 scale = (-1,1);
 }
@@ -60,34 +60,34 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 168;
+width = 164;
 },
 {
 anchors = (
 {
 name = _top;
-pos = (120,481);
+pos = (118,481);
 },
 {
 name = _topright;
-pos = (98,481);
+pos = (96,481);
 }
 );
 background = {
 anchors = (
 {
 name = _top;
-pos = (120,481);
+pos = (118,481);
 },
 {
 name = _topright;
-pos = (98,481);
+pos = (96,481);
 }
 );
 shapes = (
 {
 angle = -6.62982;
-pos = (196,0);
+pos = (194,0);
 ref = acutecomb;
 scale = (-1,1);
 }
@@ -97,7 +97,7 @@ layerId = "46DCCA9C-8ACC-4B7E-AA11-BF84ACA4CBBA";
 shapes = (
 {
 angle = -6.62982;
-pos = (196,0);
+pos = (194,-5);
 ref = acutecomb;
 scale = (-1,1);
 }
@@ -119,34 +119,34 @@ com.hugojourdan.ColorFlow = {
 };
 com.hugojourdan.ColorFlow_Color_2 = "2";
 };
-width = 144;
+width = 147;
 },
 {
 anchors = (
 {
 name = _top;
-pos = (160,481);
+pos = (170,481);
 },
 {
 name = _topright;
-pos = (130,481);
+pos = (140,481);
 }
 );
 background = {
 anchors = (
 {
 name = _top;
-pos = (160,481);
+pos = (170,481);
 },
 {
 name = _topright;
-pos = (130,481);
+pos = (140,481);
 }
 );
 shapes = (
 {
 angle = -12.38419;
-pos = (204,-23);
+pos = (214,-23);
 ref = acutecomb;
 scale = (-1,1);
 }
@@ -156,7 +156,7 @@ layerId = "59504889-CB00-402A-85FD-B384B1F06D0E";
 shapes = (
 {
 angle = -12.38419;
-pos = (204,-23);
+pos = (214,-10);
 ref = acutecomb;
 scale = (-1,1);
 }
@@ -177,34 +177,34 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 206;
+width = 213;
 },
 {
 anchors = (
 {
 name = _top;
-pos = (118,481);
+pos = (117,481);
 },
 {
 name = _topright;
-pos = (104,481);
+pos = (103,481);
 }
 );
 background = {
 anchors = (
 {
 name = _top;
-pos = (118,481);
+pos = (117,481);
 },
 {
 name = _topright;
-pos = (104,481);
+pos = (103,481);
 }
 );
 shapes = (
 {
 angle = -9.67842;
-pos = (158,-7);
+pos = (157,-7);
 ref = acutecomb;
 scale = (-1,1);
 }
@@ -214,7 +214,7 @@ layerId = m004;
 shapes = (
 {
 angle = -9.67842;
-pos = (158,-7);
+pos = (157,-7);
 ref = acutecomb;
 scale = (-1,1);
 }
@@ -235,34 +235,34 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 137;
+width = 136;
 },
 {
 anchors = (
 {
 name = _top;
-pos = (134,481);
+pos = (133,481);
 },
 {
 name = _topright;
-pos = (110,481);
+pos = (109,481);
 }
 );
 background = {
 anchors = (
 {
 name = _top;
-pos = (134,481);
+pos = (133,481);
 },
 {
 name = _topright;
-pos = (110,481);
+pos = (109,481);
 }
 );
 shapes = (
 {
 angle = -12.46576;
-pos = (164,-18);
+pos = (163,-18);
 ref = acutecomb;
 scale = (-1,1);
 }
@@ -272,7 +272,7 @@ layerId = m005;
 shapes = (
 {
 angle = -12.46576;
-pos = (164,-18);
+pos = (163,-8);
 ref = acutecomb;
 scale = (-1,1);
 }
@@ -293,34 +293,34 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 168;
+width = 169;
 },
 {
 anchors = (
 {
 name = _top;
-pos = (132,481);
+pos = (140,481);
 },
 {
 name = _topright;
-pos = (129,481);
+pos = (137,481);
 }
 );
 background = {
 anchors = (
 {
 name = _top;
-pos = (132,481);
+pos = (140,481);
 },
 {
 name = _topright;
-pos = (129,481);
+pos = (137,481);
 }
 );
 shapes = (
 {
 angle = -15.00838;
-pos = (170,-9);
+pos = (178,-9);
 ref = acutecomb;
 scale = (-1,1);
 }
@@ -330,7 +330,7 @@ layerId = m006;
 shapes = (
 {
 angle = -15.00838;
-pos = (170,-9);
+pos = (178,-4);
 ref = acutecomb;
 scale = (-1,1);
 }
@@ -351,7 +351,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 196;
+width = 205;
 }
 );
 unicode = 768;

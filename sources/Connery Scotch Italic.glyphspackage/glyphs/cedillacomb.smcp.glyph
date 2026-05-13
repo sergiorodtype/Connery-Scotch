@@ -1,5 +1,5 @@
 {
-color = 8;
+color = 4;
 glyphname = cedillacomb.smcp;
 kernLeft = cedillacomb.smcp;
 kernRight = cedillacomb.smcp;

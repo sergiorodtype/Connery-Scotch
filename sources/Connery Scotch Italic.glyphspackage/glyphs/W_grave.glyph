@@ -62,7 +62,7 @@ shapes = (
 ref = W;
 },
 {
-pos = (430,194);
+pos = (432,194);
 ref = gravecomb;
 }
 );
@@ -148,7 +148,7 @@ shapes = (
 ref = W;
 },
 {
-pos = (446,194);
+pos = (447,194);
 ref = gravecomb;
 }
 );
@@ -188,7 +188,7 @@ shapes = (
 ref = W;
 },
 {
-pos = (447,194);
+pos = (448,194);
 ref = gravecomb;
 }
 );

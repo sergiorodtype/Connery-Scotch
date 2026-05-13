@@ -1,5 +1,5 @@
 {
-color = 8;
+color = 4;
 glyphname = circumflexcomb;
 kernLeft = circumflexcomb;
 kernRight = circumflexcomb;
@@ -122,7 +122,7 @@ pos = (180,610);
 },
 {
 name = topright;
-pos = (233,544);
+pos = (223,564);
 }
 );
 background = {
@@ -213,7 +213,7 @@ pos = (173,481);
 },
 {
 name = circumflexbelow;
-pos = (277,570);
+pos = (267,570);
 },
 {
 name = top;
@@ -221,7 +221,7 @@ pos = (207,631);
 },
 {
 name = topright;
-pos = (253,547);
+pos = (254,566);
 }
 );
 background = {
@@ -515,7 +515,7 @@ pos = (202,618);
 },
 {
 name = topright;
-pos = (248,549);
+pos = (238,549);
 }
 );
 background = {
