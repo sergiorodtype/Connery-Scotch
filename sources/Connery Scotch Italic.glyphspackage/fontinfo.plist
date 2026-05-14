@@ -72,6 +72,25 @@ value = 1;
 {
 name = "Disable Subroutines";
 value = 0;
+},
+{
+name = "Axis Mappings";
+value = {
+opsz = {
+10 = 10;
+100 = 100;
+};
+wght = {
+56 = 56;
+70 = 70;
+89 = 89;
+111 = 111;
+136 = 136;
+162 = 162;
+185 = 185;
+205 = 205;
+};
+};
 }
 );
 date = "2026-01-04 19:27:01 +0000";
@@ -1754,6 +1773,40 @@ stemValues = (
 );
 instances = (
 {
+customParameters = (
+{
+name = fileName;
+value = "Connery Scotch Italic VF";
+}
+);
+name = Regular;
+properties = (
+{
+key = familyNames;
+values = (
+{
+language = ENG;
+value = "Connery Scotch Italic VF";
+}
+);
+},
+{
+key = postscriptFullNames;
+values = (
+{
+language = dflt;
+value = "Connery Scotch Italic VF";
+}
+);
+},
+{
+key = variationsPostScriptNamePrefix;
+value = ConneryScotchItalicVF;
+}
+);
+type = variable;
+},
+{
 axesValues = (
 56,
 0
@@ -2009,7 +2062,7 @@ weightClass = 500;
 },
 {
 axesValues = (
-136,
+125,
 0
 );
 customParameters = (
@@ -2019,8 +2072,8 @@ value = "Connery Scotch Text Bold Italic";
 }
 );
 instanceInterpolations = {
-"59504889-CB00-402A-85FD-B384B1F06D0E" = 0.56863;
-m005 = 0.43137;
+"59504889-CB00-402A-85FD-B384B1F06D0E" = 0.46078;
+m005 = 0.53922;
 };
 isBold = 1;
 name = "Bold Italic";
@@ -2138,7 +2191,7 @@ weightClass = 800;
 },
 {
 axesValues = (
-186,
+185,
 0
 );
 customParameters = (
@@ -2148,9 +2201,9 @@ value = "Connery Scotch Text Heavy Italic";
 }
 );
 instanceInterpolations = {
-"46DCCA9C-8ACC-4B7E-AA11-BF84ACA4CBBA" = -0.02419;
-"59504889-CB00-402A-85FD-B384B1F06D0E" = 1.05361;
-m005 = -0.02941;
+"46DCCA9C-8ACC-4B7E-AA11-BF84ACA4CBBA" = -0.02016;
+"59504889-CB00-402A-85FD-B384B1F06D0E" = 1.04467;
+m005 = -0.02451;
 };
 name = "Heavy Italic";
 properties = (
@@ -2522,7 +2575,7 @@ weightClass = 500;
 },
 {
 axesValues = (
-136,
+125,
 100
 );
 customParameters = (
@@ -2532,8 +2585,8 @@ value = "Connery Scotch Display Bold Italic";
 }
 );
 instanceInterpolations = {
-m006 = 0.56863;
-master01 = 0.43137;
+m006 = 0.46078;
+master01 = 0.53922;
 };
 isBold = 1;
 name = "Bold Italic";
@@ -2587,7 +2640,7 @@ weightClass = 700;
 },
 {
 axesValues = (
-162,
+158,
 100
 );
 customParameters = (
@@ -2597,8 +2650,8 @@ value = "Connery Scotch Display Extrabold Italic";
 }
 );
 instanceInterpolations = {
-m006 = 0.82353;
-master01 = 0.17647;
+m006 = 0.78431;
+master01 = 0.21569;
 };
 name = "Extrabold Italic";
 properties = (
@@ -2651,7 +2704,7 @@ weightClass = 800;
 },
 {
 axesValues = (
-186,
+180,
 100
 );
 customParameters = (
@@ -2661,9 +2714,7 @@ value = "Connery Scotch Display Heavy Italic";
 }
 );
 instanceInterpolations = {
-m004 = -0.02419;
-m006 = 1.05361;
-master01 = -0.02941;
+m006 = 1;
 };
 name = "Heavy Italic";
 properties = (

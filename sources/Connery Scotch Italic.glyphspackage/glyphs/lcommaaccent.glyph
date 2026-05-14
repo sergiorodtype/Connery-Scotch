@@ -22,7 +22,7 @@ shapes = (
 ref = l;
 },
 {
-pos = (110,0);
+pos = (113,0);
 ref = commaaccentcomb;
 }
 );
@@ -62,7 +62,7 @@ shapes = (
 ref = l;
 },
 {
-pos = (68,0);
+pos = (83,0);
 ref = commaaccentcomb;
 }
 );
@@ -104,7 +104,7 @@ shapes = (
 ref = l;
 },
 {
-pos = (127,0);
+pos = (150,0);
 ref = commaaccentcomb;
 }
 );
@@ -144,7 +144,7 @@ shapes = (
 ref = l;
 },
 {
-pos = (78,0);
+pos = (97,0);
 ref = commaaccentcomb;
 }
 );
@@ -184,7 +184,7 @@ shapes = (
 ref = l;
 },
 {
-pos = (109,0);
+pos = (115,0);
 ref = commaaccentcomb;
 }
 );
@@ -224,7 +224,7 @@ shapes = (
 ref = l;
 },
 {
-pos = (138,0);
+pos = (158,0);
 ref = commaaccentcomb;
 }
 );
