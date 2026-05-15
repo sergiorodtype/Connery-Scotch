@@ -1,5 +1,5 @@
 {
-color = 4;
+color = 3;
 glyphname = A;
 kernLeft = A;
 kernRight = A;
@@ -437,8 +437,8 @@ nodes = (
 (416,555,l),
 (388,556,l),
 (472,0,l),
-(711,0,l),
-(560,683,l),
+(704,0,l),
+(556,683,l),
 (424,683,l),
 (2,0,l)
 );
@@ -473,7 +473,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 792;
+width = 786;
 },
 {
 anchors = (
@@ -626,7 +626,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 692;
+width = 684;
 },
 {
 anchors = (

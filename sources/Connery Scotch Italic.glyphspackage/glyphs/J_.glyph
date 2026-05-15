@@ -1,5 +1,5 @@
 {
-color = 4;
+color = 3;
 glyphname = J;
 kernLeft = J;
 kernRight = J;
@@ -736,7 +736,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 608;
+width = 609;
 }
 );
 unicode = 74;

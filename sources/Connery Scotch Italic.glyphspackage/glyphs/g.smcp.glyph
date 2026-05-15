@@ -1,5 +1,5 @@
 {
-color = 4;
+color = 3;
 glyphname = g.smcp;
 kernLeft = o.smcp;
 kernRight = g.smcp;
@@ -923,7 +923,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 653;
+width = 654;
 }
 );
 metricLeft = "=o.smcp";

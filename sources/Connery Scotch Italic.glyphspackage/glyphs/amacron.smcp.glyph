@@ -104,7 +104,7 @@ shapes = (
 ref = a.smcp;
 },
 {
-pos = (302,46);
+pos = (293,46);
 ref = macroncomb.smcp;
 }
 );
@@ -124,7 +124,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 734;
+width = 732;
 },
 {
 background = {
@@ -224,7 +224,7 @@ shapes = (
 ref = a.smcp;
 },
 {
-pos = (308,46);
+pos = (292,46);
 ref = macroncomb.smcp;
 }
 );
@@ -244,7 +244,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 750;
+width = 755;
 }
 );
 }

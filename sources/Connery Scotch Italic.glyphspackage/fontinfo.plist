@@ -1397,7 +1397,7 @@ stemValues = (
 },
 {
 axesValues = (
-180,
+205,
 0
 );
 customParameters = (
@@ -1678,7 +1678,7 @@ stemValues = (
 },
 {
 axesValues = (
-180,
+205,
 100
 );
 customParameters = (
@@ -1945,8 +1945,8 @@ value = "Connery Scotch Text Roman Italic";
 }
 );
 instanceInterpolations = {
-"59504889-CB00-402A-85FD-B384B1F06D0E" = 0.10784;
-m005 = 0.89216;
+"59504889-CB00-402A-85FD-B384B1F06D0E" = 0.08661;
+m005 = 0.91339;
 };
 name = Italic;
 properties = (
@@ -2008,8 +2008,8 @@ value = "Connery Scotch Text Semibold Italic";
 }
 );
 instanceInterpolations = {
-"59504889-CB00-402A-85FD-B384B1F06D0E" = 0.32353;
-m005 = 0.67647;
+"59504889-CB00-402A-85FD-B384B1F06D0E" = 0.25984;
+m005 = 0.74016;
 };
 name = "Semibold Italic";
 properties = (
@@ -2072,8 +2072,8 @@ value = "Connery Scotch Text Bold Italic";
 }
 );
 instanceInterpolations = {
-"59504889-CB00-402A-85FD-B384B1F06D0E" = 0.46078;
-m005 = 0.53922;
+"59504889-CB00-402A-85FD-B384B1F06D0E" = 0.37008;
+m005 = 0.62992;
 };
 isBold = 1;
 name = "Bold Italic";
@@ -2137,8 +2137,8 @@ value = "Connery Scotch Text Extrabold Italic";
 }
 );
 instanceInterpolations = {
-"59504889-CB00-402A-85FD-B384B1F06D0E" = 0.82353;
-m005 = 0.17647;
+"59504889-CB00-402A-85FD-B384B1F06D0E" = 0.66142;
+m005 = 0.33858;
 };
 name = "Extrabold Italic";
 properties = (
@@ -2201,9 +2201,8 @@ value = "Connery Scotch Text Heavy Italic";
 }
 );
 instanceInterpolations = {
-"46DCCA9C-8ACC-4B7E-AA11-BF84ACA4CBBA" = -0.02016;
-"59504889-CB00-402A-85FD-B384B1F06D0E" = 1.04467;
-m005 = -0.02451;
+"59504889-CB00-402A-85FD-B384B1F06D0E" = 0.84252;
+m005 = 0.15748;
 };
 name = "Heavy Italic";
 properties = (
@@ -2266,9 +2265,7 @@ value = "Connery Scotch Text Black Italic";
 }
 );
 instanceInterpolations = {
-"46DCCA9C-8ACC-4B7E-AA11-BF84ACA4CBBA" = -0.10081;
-"59504889-CB00-402A-85FD-B384B1F06D0E" = 1.22336;
-m005 = -0.12255;
+"59504889-CB00-402A-85FD-B384B1F06D0E" = 1;
 };
 name = "Black Italic";
 properties = (
@@ -2458,8 +2455,8 @@ value = "Connery Scotch Display Roman Italic";
 }
 );
 instanceInterpolations = {
-m006 = 0.10784;
-master01 = 0.89216;
+m006 = 0.08661;
+master01 = 0.91339;
 };
 name = Italic;
 properties = (
@@ -2521,8 +2518,8 @@ value = "Connery Scotch Display Semibold Italic";
 }
 );
 instanceInterpolations = {
-m006 = 0.32353;
-master01 = 0.67647;
+m006 = 0.25984;
+master01 = 0.74016;
 };
 name = "Semibold Italic";
 properties = (
@@ -2585,8 +2582,8 @@ value = "Connery Scotch Display Bold Italic";
 }
 );
 instanceInterpolations = {
-m006 = 0.46078;
-master01 = 0.53922;
+m006 = 0.37008;
+master01 = 0.62992;
 };
 isBold = 1;
 name = "Bold Italic";
@@ -2650,8 +2647,8 @@ value = "Connery Scotch Display Extrabold Italic";
 }
 );
 instanceInterpolations = {
-m006 = 0.78431;
-master01 = 0.21569;
+m006 = 0.62992;
+master01 = 0.37008;
 };
 name = "Extrabold Italic";
 properties = (
@@ -2714,7 +2711,8 @@ value = "Connery Scotch Display Heavy Italic";
 }
 );
 instanceInterpolations = {
-m006 = 1;
+m006 = 0.80315;
+master01 = 0.19685;
 };
 name = "Heavy Italic";
 properties = (
@@ -2777,9 +2775,7 @@ value = "Connery Scotch Display Black Italic";
 }
 );
 instanceInterpolations = {
-m004 = -0.10081;
-m006 = 1.22336;
-master01 = -0.12255;
+m006 = 1;
 };
 name = "Black Italic";
 properties = (

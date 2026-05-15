@@ -606,7 +606,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 653;
+width = 654;
 }
 );
 metricLeft = "=n.smcp";

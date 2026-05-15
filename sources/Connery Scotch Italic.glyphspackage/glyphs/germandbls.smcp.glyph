@@ -1,5 +1,5 @@
 {
-color = 4;
+color = 3;
 glyphname = germandbls.smcp;
 kernLeft = germandbls.smcp;
 kernRight = germandbls.smcp;

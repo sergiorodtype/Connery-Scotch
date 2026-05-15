@@ -1,5 +1,5 @@
 {
-color = 4;
+color = 3;
 glyphname = i.smcp;
 kernLeft = i.smcp;
 kernRight = i.smcp;

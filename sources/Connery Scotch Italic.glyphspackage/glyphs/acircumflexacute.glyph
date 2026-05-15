@@ -290,11 +290,11 @@ shapes = (
 ref = a;
 },
 {
-pos = (203,0);
+pos = (204,0);
 ref = circumflexcomb;
 },
 {
-pos = (412,67);
+pos = (413,67);
 ref = acutecomb;
 }
 );
@@ -314,7 +314,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 634;
+width = 661;
 }
 );
 unicode = 7845;

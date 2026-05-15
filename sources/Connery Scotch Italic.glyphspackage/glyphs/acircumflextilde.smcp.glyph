@@ -104,7 +104,7 @@ shapes = (
 ref = a.smcp;
 },
 {
-pos = (267,46);
+pos = (258,46);
 ref = circumflexcomb_tildecomb.smcp;
 }
 );
@@ -124,7 +124,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 734;
+width = 732;
 },
 {
 background = {
@@ -224,7 +224,7 @@ shapes = (
 ref = a.smcp;
 },
 {
-pos = (273,46);
+pos = (257,46);
 ref = circumflexcomb_tildecomb.smcp;
 }
 );
@@ -244,7 +244,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 750;
+width = 755;
 }
 );
 }
