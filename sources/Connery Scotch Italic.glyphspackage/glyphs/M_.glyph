@@ -1,5 +1,5 @@
 {
-color = 3;
+color = 4;
 glyphname = M;
 kernLeft = M;
 kernRight = M;
@@ -855,8 +855,8 @@ nodes = (
 (694,549,c),
 (686,566,l),
 (576,0,l),
-(781,0,l),
-(912,675,l),
+(782,0,l),
+(913,675,l),
 (710,675,l),
 (624,523,o),
 (558,409,o),
@@ -886,7 +886,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 944;
+width = 945;
 }
 );
 metricLeft = "=H";

@@ -102,7 +102,7 @@ shapes = (
 ref = O;
 },
 {
-pos = (631,122);
+pos = (630,120);
 ref = horncomb;
 }
 );
