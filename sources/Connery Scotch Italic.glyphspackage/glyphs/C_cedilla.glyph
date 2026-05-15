@@ -104,7 +104,7 @@ shapes = (
 ref = C;
 },
 {
-pos = (281,0);
+pos = (283,0);
 ref = cedillacomb;
 }
 );
@@ -124,7 +124,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 692;
+width = 694;
 },
 {
 background = {

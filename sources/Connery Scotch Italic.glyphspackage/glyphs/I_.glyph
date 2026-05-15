@@ -1,5 +1,5 @@
 {
-color = 3;
+color = 4;
 glyphname = I;
 kernLeft = H;
 kernRight = H;
@@ -702,8 +702,8 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(284,0,l),
-(411,675,l),
+(283,0,l),
+(410,675,l),
 (206,675,l),
 (79,0,l)
 );
@@ -725,7 +725,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 452;
+width = 451;
 }
 );
 unicode = 73;
