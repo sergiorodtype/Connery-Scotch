@@ -1,5 +1,5 @@
 {
-color = 3;
+color = 4;
 glyphname = Cacute;
 kernLeft = O;
 kernRight = C;
@@ -22,7 +22,7 @@ shapes = (
 ref = C;
 },
 {
-pos = (351,194);
+pos = (353,194);
 ref = acutecomb;
 }
 );
@@ -42,7 +42,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 662;
+width = 664;
 },
 {
 background = {
@@ -62,7 +62,7 @@ shapes = (
 ref = C;
 },
 {
-pos = (351,194);
+pos = (352,194);
 ref = acutecomb;
 }
 );
@@ -84,7 +84,7 @@ com.hugojourdan.ColorFlow = {
 com.hugojourdan.ColorFlow_Color_2 = "2";
 com.hugojourdan.ColorFlow_Color_4 = "4";
 };
-width = 646;
+width = 642;
 },
 {
 background = {
@@ -224,7 +224,7 @@ shapes = (
 ref = C;
 },
 {
-pos = (369,194);
+pos = (370,194);
 ref = acutecomb;
 }
 );
@@ -244,7 +244,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 681;
+width = 682;
 }
 );
 unicode = 262;

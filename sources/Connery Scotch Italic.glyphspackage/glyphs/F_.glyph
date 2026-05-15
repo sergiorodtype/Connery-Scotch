@@ -1,5 +1,5 @@
 {
-color = 3;
+color = 4;
 glyphname = F;
 kernLeft = F;
 kernRight = F;
@@ -382,7 +382,7 @@ nodes = (
 (616,432,c),
 (701,432,l),
 (747,675,l),
-(194,675,l),
+(193,675,l),
 (61,0,l)
 );
 }

@@ -224,7 +224,7 @@ shapes = (
 ref = E;
 },
 {
-pos = (315,194);
+pos = (314,194);
 ref = macroncomb;
 }
 );
@@ -244,7 +244,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 702;
+width = 701;
 }
 );
 unicode = 274;

@@ -77,7 +77,7 @@ width = 362;
 background = {
 shapes = (
 {
-pos = (-481,100);
+pos = (-483,100);
 ref = guillemetright;
 }
 );

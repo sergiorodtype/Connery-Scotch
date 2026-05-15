@@ -224,7 +224,7 @@ shapes = (
 ref = E;
 },
 {
-pos = (319,194);
+pos = (318,194);
 ref = gravecomb;
 }
 );
@@ -244,7 +244,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 702;
+width = 701;
 }
 );
 unicode = 200;

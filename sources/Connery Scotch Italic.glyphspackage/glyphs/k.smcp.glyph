@@ -188,7 +188,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 632;
+width = 622;
 },
 {
 anchors = (
@@ -567,7 +567,7 @@ com.hugojourdan.ColorFlow = {
 com.hugojourdan.ColorFlow_Color_2 = "2";
 com.hugojourdan.ColorFlow_Color_4 = "4";
 };
-width = 611;
+width = 599;
 },
 {
 anchors = (
@@ -755,7 +755,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 609;
+width = 599;
 },
 {
 anchors = (

@@ -44,7 +44,7 @@ com.hugojourdan.ColorFlow = {
 com.hugojourdan.ColorFlow_Color_2 = "2";
 com.hugojourdan.ColorFlow_Color_4 = "4";
 };
-width = 635;
+width = 626;
 },
 {
 background = {
@@ -84,7 +84,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 662;
+width = 652;
 },
 {
 background = {
@@ -164,7 +164,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 658;
+width = 650;
 },
 {
 background = {

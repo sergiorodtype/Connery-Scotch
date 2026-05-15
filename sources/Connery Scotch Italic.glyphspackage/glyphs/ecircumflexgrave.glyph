@@ -91,11 +91,11 @@ width = 472;
 background = {
 shapes = (
 {
-pos = (4355,0);
+pos = (4369,0);
 ref = e;
 },
 {
-pos = (4532,0);
+pos = (4546,0);
 ref = circumflexcomb_gravecomb;
 }
 );
