@@ -104,7 +104,7 @@ shapes = (
 ref = o;
 },
 {
-pos = (201,0);
+pos = (198,0);
 ref = macroncomb;
 }
 );
@@ -224,7 +224,7 @@ shapes = (
 ref = o;
 },
 {
-pos = (194,0);
+pos = (188,0);
 ref = macroncomb;
 }
 );

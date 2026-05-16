@@ -124,11 +124,11 @@ shapes = (
 ref = o;
 },
 {
-pos = (172,0);
+pos = (169,0);
 ref = circumflexcomb;
 },
 {
-pos = (187,150);
+pos = (184,150);
 ref = tildecomb;
 }
 );
@@ -268,11 +268,11 @@ shapes = (
 ref = o;
 },
 {
-pos = (163,0);
+pos = (157,0);
 ref = circumflexcomb;
 },
 {
-pos = (173,137);
+pos = (167,137);
 ref = tildecomb;
 }
 );

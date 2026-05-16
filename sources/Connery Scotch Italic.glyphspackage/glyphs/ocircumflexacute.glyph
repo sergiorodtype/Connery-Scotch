@@ -104,7 +104,7 @@ shapes = (
 ref = o;
 },
 {
-pos = (168,0);
+pos = (165,0);
 ref = circumflexcomb_acutecomb;
 }
 );
@@ -224,7 +224,7 @@ shapes = (
 ref = o;
 },
 {
-pos = (161,0);
+pos = (155,0);
 ref = circumflexcomb_acutecomb;
 }
 );

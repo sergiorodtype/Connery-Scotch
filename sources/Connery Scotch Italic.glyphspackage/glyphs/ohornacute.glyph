@@ -104,7 +104,7 @@ shapes = (
 ref = ohorn;
 },
 {
-pos = (218,0);
+pos = (215,0);
 ref = acutecomb;
 }
 );
@@ -224,7 +224,7 @@ shapes = (
 ref = ohorn;
 },
 {
-pos = (219,0);
+pos = (213,0);
 ref = acutecomb;
 }
 );

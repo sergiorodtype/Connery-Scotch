@@ -104,7 +104,7 @@ shapes = (
 ref = o;
 },
 {
-pos = (140,0);
+pos = (137,0);
 ref = tilde;
 }
 );
@@ -224,7 +224,7 @@ shapes = (
 ref = o;
 },
 {
-pos = (133,0);
+pos = (127,0);
 ref = tilde;
 }
 );
