@@ -1777,41 +1777,6 @@ stemValues = (
 );
 instances = (
 {
-customParameters = (
-{
-name = fileName;
-value = "Connery Scotch Italic VF";
-}
-);
-exports = 0;
-name = Regular;
-properties = (
-{
-key = familyNames;
-values = (
-{
-language = ENG;
-value = "Connery Scotch Italic VF";
-}
-);
-},
-{
-key = postscriptFullNames;
-values = (
-{
-language = dflt;
-value = "Connery Scotch Italic VF";
-}
-);
-},
-{
-key = variationsPostScriptNamePrefix;
-value = ConneryScotchItalicVF;
-}
-);
-type = variable;
-},
-{
 axesValues = (
 56,
 10
