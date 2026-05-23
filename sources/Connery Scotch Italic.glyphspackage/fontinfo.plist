@@ -33,6 +33,7 @@ name = blueScale;
 value = 0.12496;
 },
 {
+disabled = 1;
 name = "Family Alignment Zones";
 value = (
 {
@@ -66,14 +67,17 @@ size = -6;
 );
 },
 {
+disabled = 1;
 name = "Use Typo Metrics";
 value = 1;
 },
 {
+disabled = 1;
 name = "Disable Subroutines";
 value = 0;
 },
 {
+disabled = 1;
 name = "Axis Mappings";
 value = {
 opsz = {
@@ -1211,7 +1215,7 @@ fontMaster = (
 {
 axesValues = (
 56,
-0
+10
 );
 customParameters = (
 {
@@ -1305,7 +1309,7 @@ stemValues = (
 {
 axesValues = (
 78,
-0
+10
 );
 customParameters = (
 {
@@ -1398,7 +1402,7 @@ stemValues = (
 {
 axesValues = (
 205,
-0
+10
 );
 customParameters = (
 {
@@ -1779,6 +1783,7 @@ name = fileName;
 value = "Connery Scotch Italic VF";
 }
 );
+exports = 0;
 name = Regular;
 properties = (
 {
@@ -1809,7 +1814,7 @@ type = variable;
 {
 axesValues = (
 56,
-0
+10
 );
 customParameters = (
 {
@@ -1872,7 +1877,7 @@ weightClass = 200;
 {
 axesValues = (
 69,
-0
+10
 );
 customParameters = (
 {
@@ -1936,7 +1941,7 @@ weightClass = 300;
 {
 axesValues = (
 86,
-0
+10
 );
 customParameters = (
 {
@@ -1999,7 +2004,7 @@ value = "Connery Scotch Text Light Italic";
 {
 axesValues = (
 107,
-0
+10
 );
 customParameters = (
 {
@@ -2063,7 +2068,7 @@ weightClass = 500;
 {
 axesValues = (
 130,
-0
+10
 );
 customParameters = (
 {
@@ -2128,7 +2133,7 @@ weightClass = 700;
 {
 axesValues = (
 156,
-0
+10
 );
 customParameters = (
 {
@@ -2192,7 +2197,7 @@ weightClass = 800;
 {
 axesValues = (
 182,
-0
+10
 );
 customParameters = (
 {
@@ -2256,7 +2261,7 @@ weightClass = 850;
 {
 axesValues = (
 205,
-0
+10
 );
 customParameters = (
 {
@@ -3282,7 +3287,7 @@ a.smcp = -70;
 };
 "@MMK_L_g" = {
 "@MMK_R_a" = -19;
-"@MMK_R_f" = 20;
+"@MMK_R_f" = 60;
 "@MMK_R_j" = 7;
 "@MMK_R_m" = -10;
 "@MMK_R_o" = -16;
@@ -3392,7 +3397,6 @@ a.smcp = -19;
 "@MMK_R_i" = -16;
 "@MMK_R_l" = -10;
 "@MMK_R_m" = -10;
-"@MMK_R_o" = -25;
 "@MMK_R_s" = -14;
 "@MMK_R_t" = -21;
 "@MMK_R_u" = -9;
@@ -3422,7 +3426,6 @@ a.smcp = -51;
 "@MMK_R_g" = -21;
 "@MMK_R_j" = -3;
 "@MMK_R_m" = 10;
-"@MMK_R_n" = -7;
 "@MMK_R_o" = -7;
 "@MMK_R_p" = -5;
 "@MMK_R_period" = -20;
@@ -3523,7 +3526,7 @@ a.smcp = -10;
 "@MMK_R_o" = -32;
 "@MMK_R_p" = 21;
 "@MMK_R_period" = -50;
-"@MMK_R_s" = -12;
+"@MMK_R_s" = -2;
 "@MMK_R_t" = 2;
 "@MMK_R_u" = 9;
 "@MMK_R_v" = 19;
@@ -4347,8 +4350,6 @@ a.smcp = -16;
 "@MMK_R_i" = -21;
 "@MMK_R_l" = -10;
 "@MMK_R_m" = -10;
-"@MMK_R_n" = -6;
-"@MMK_R_o" = -23;
 "@MMK_R_s" = -10;
 "@MMK_R_t" = -23;
 "@MMK_R_u" = -23;
@@ -4377,7 +4378,6 @@ a.smcp = -20;
 "@MMK_R_f" = -10;
 "@MMK_R_g" = -8;
 "@MMK_R_l" = 0;
-"@MMK_R_n" = -4;
 "@MMK_R_o" = -6;
 "@MMK_R_period" = -20;
 "@MMK_R_s" = -8;
@@ -6233,7 +6233,6 @@ a.smcp = -19;
 "@MMK_R_i" = -16;
 "@MMK_R_l" = -10;
 "@MMK_R_m" = -10;
-"@MMK_R_o" = -25;
 "@MMK_R_s" = -14;
 "@MMK_R_t" = -21;
 "@MMK_R_u" = -9;
@@ -6263,7 +6262,6 @@ a.smcp = -51;
 "@MMK_R_g" = -21;
 "@MMK_R_j" = -3;
 "@MMK_R_m" = 10;
-"@MMK_R_n" = -7;
 "@MMK_R_o" = -7;
 "@MMK_R_p" = -5;
 "@MMK_R_period" = -20;
@@ -7182,7 +7180,6 @@ a.smcp = -16;
 "@MMK_R_l" = -10;
 "@MMK_R_m" = -10;
 "@MMK_R_n" = -6;
-"@MMK_R_o" = -23;
 "@MMK_R_s" = -10;
 "@MMK_R_t" = -23;
 "@MMK_R_u" = -23;
@@ -7211,7 +7208,6 @@ a.smcp = -20;
 "@MMK_R_f" = -10;
 "@MMK_R_g" = -8;
 "@MMK_R_l" = 0;
-"@MMK_R_n" = -4;
 "@MMK_R_o" = -6;
 "@MMK_R_period" = -20;
 "@MMK_R_s" = -8;
@@ -10261,6 +10257,11 @@ u,
 (
 v,
 0,
+0
+),
+(
+o,
+1,
 0
 )
 );

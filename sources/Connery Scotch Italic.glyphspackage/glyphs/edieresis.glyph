@@ -22,7 +22,7 @@ shapes = (
 ref = e;
 },
 {
-pos = (136,0);
+pos = (133,0);
 ref = dieresiscomb;
 }
 );
@@ -42,7 +42,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 463;
+width = 460;
 },
 {
 background = {
@@ -62,7 +62,7 @@ shapes = (
 ref = e;
 },
 {
-pos = (134,0);
+pos = (127,0);
 ref = dieresiscomb;
 }
 );
@@ -84,7 +84,7 @@ com.hugojourdan.ColorFlow = {
 com.hugojourdan.ColorFlow_Color_2 = "2";
 com.hugojourdan.ColorFlow_Color_4 = "4";
 };
-width = 472;
+width = 463;
 },
 {
 background = {
@@ -104,7 +104,7 @@ shapes = (
 ref = e;
 },
 {
-pos = (109,0);
+pos = (115,0);
 ref = dieresiscomb;
 }
 );
@@ -124,7 +124,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 508;
+width = 531;
 },
 {
 background = {
@@ -139,46 +139,6 @@ ref = dieresiscomb;
 );
 };
 layerId = m004;
-shapes = (
-{
-ref = e;
-},
-{
-pos = (139,0);
-ref = dieresiscomb;
-}
-);
-userData = {
-com.hugojourdan.ColorFlow = {
-"0" = 0;
-"1" = 0;
-"10" = 0;
-"11" = 0;
-"2" = 0;
-"3" = 0;
-"4" = 0;
-"5" = 0;
-"6" = 0;
-"7" = 0;
-"8" = 0;
-"9" = 0;
-};
-};
-width = 466;
-},
-{
-background = {
-shapes = (
-{
-ref = e;
-},
-{
-pos = (117,0);
-ref = dieresiscomb;
-}
-);
-};
-layerId = m005;
 shapes = (
 {
 ref = e;
@@ -204,7 +164,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 467;
+width = 461;
 },
 {
 background = {
@@ -213,18 +173,18 @@ shapes = (
 ref = e;
 },
 {
-pos = (80,0);
+pos = (117,0);
 ref = dieresiscomb;
 }
 );
 };
-layerId = m006;
+layerId = m005;
 shapes = (
 {
 ref = e;
 },
 {
-pos = (104,0);
+pos = (132,0);
 ref = dieresiscomb;
 }
 );
@@ -244,7 +204,47 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 503;
+width = 464;
+},
+{
+background = {
+shapes = (
+{
+ref = e;
+},
+{
+pos = (80,0);
+ref = dieresiscomb;
+}
+);
+};
+layerId = m006;
+shapes = (
+{
+ref = e;
+},
+{
+pos = (106,0);
+ref = dieresiscomb;
+}
+);
+userData = {
+com.hugojourdan.ColorFlow = {
+"0" = 0;
+"1" = 0;
+"10" = 0;
+"11" = 0;
+"2" = 0;
+"3" = 0;
+"4" = 0;
+"5" = 0;
+"6" = 0;
+"7" = 0;
+"8" = 0;
+"9" = 0;
+};
+};
+width = 530;
 }
 );
 unicode = 235;

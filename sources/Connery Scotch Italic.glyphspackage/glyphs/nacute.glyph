@@ -62,7 +62,7 @@ shapes = (
 ref = n;
 },
 {
-pos = (181,0);
+pos = (203,0);
 ref = acutecomb;
 }
 );
@@ -84,7 +84,7 @@ com.hugojourdan.ColorFlow = {
 com.hugojourdan.ColorFlow_Color_2 = "2";
 com.hugojourdan.ColorFlow_Color_4 = "4";
 };
-width = 543;
+width = 553;
 },
 {
 background = {
@@ -104,7 +104,7 @@ shapes = (
 ref = n;
 },
 {
-pos = (280,0);
+pos = (300,0);
 ref = acutecomb;
 }
 );
@@ -124,7 +124,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 707;
+width = 740;
 },
 {
 background = {
@@ -139,46 +139,6 @@ ref = acutecomb;
 );
 };
 layerId = m004;
-shapes = (
-{
-ref = n;
-},
-{
-pos = (190,0);
-ref = acutecomb;
-}
-);
-userData = {
-com.hugojourdan.ColorFlow = {
-"0" = 0;
-"1" = 0;
-"10" = 0;
-"11" = 0;
-"2" = 0;
-"3" = 0;
-"4" = 0;
-"5" = 0;
-"6" = 0;
-"7" = 0;
-"8" = 0;
-"9" = 0;
-};
-};
-width = 551;
-},
-{
-background = {
-shapes = (
-{
-ref = n;
-},
-{
-pos = (205,0);
-ref = acutecomb;
-}
-);
-};
-layerId = m005;
 shapes = (
 {
 ref = n;
@@ -204,7 +164,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 614;
+width = 561;
 },
 {
 background = {
@@ -213,18 +173,18 @@ shapes = (
 ref = n;
 },
 {
-pos = (256,0);
+pos = (205,0);
 ref = acutecomb;
 }
 );
 };
-layerId = m006;
+layerId = m005;
 shapes = (
 {
 ref = n;
 },
 {
-pos = (256,0);
+pos = (206,0);
 ref = acutecomb;
 }
 );
@@ -244,7 +204,47 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 651;
+width = 601;
+},
+{
+background = {
+shapes = (
+{
+ref = n;
+},
+{
+pos = (256,0);
+ref = acutecomb;
+}
+);
+};
+layerId = m006;
+shapes = (
+{
+ref = n;
+},
+{
+pos = (270,0);
+ref = acutecomb;
+}
+);
+userData = {
+com.hugojourdan.ColorFlow = {
+"0" = 0;
+"1" = 0;
+"10" = 0;
+"11" = 0;
+"2" = 0;
+"3" = 0;
+"4" = 0;
+"5" = 0;
+"6" = 0;
+"7" = 0;
+"8" = 0;
+"9" = 0;
+};
+};
+width = 706;
 }
 );
 unicode = 324;
