@@ -1,5 +1,5 @@
 {
-color = 3;
+color = 4;
 glyphname = j;
 kernLeft = j;
 kernRight = j;
@@ -30,6 +30,7 @@ nodes = (
 );
 };
 layerId = "46DCCA9C-8ACC-4B7E-AA11-BF84ACA4CBBA";
+metricRight = "=n+58";
 shapes = (
 {
 ref = jdotless;
@@ -70,7 +71,7 @@ com.hugojourdan.ColorFlow = {
 com.hugojourdan.ColorFlow_Color_2 = "2";
 com.hugojourdan.ColorFlow_Color_4 = "4";
 };
-width = 307;
+width = 288;
 },
 {
 background = {
@@ -164,6 +165,7 @@ nodes = (
 );
 };
 layerId = "59504889-CB00-402A-85FD-B384B1F06D0E";
+metricRight = "=n+50";
 shapes = (
 {
 ref = jdotless;
@@ -171,18 +173,18 @@ ref = jdotless;
 {
 closed = 1;
 nodes = (
-(339,533,o),
-(380,579,o),
-(380,628,cs),
-(380,678,o),
-(334,706,o),
-(287,706,cs),
-(225,706,o),
-(183,663,o),
-(183,615,cs),
-(183,565,o),
-(229,533,o),
-(277,533,cs)
+(349,533,o),
+(390,579,o),
+(390,628,cs),
+(390,678,o),
+(344,706,o),
+(297,706,cs),
+(235,706,o),
+(193,663,o),
+(193,615,cs),
+(193,565,o),
+(239,533,o),
+(287,533,cs)
 );
 }
 );
@@ -202,57 +204,55 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 394;
+width = 433;
 },
 {
 background = {
 shapes = (
 {
-pos = (12,0);
 ref = jdotless;
 },
 {
 closed = 1;
 nodes = (
-(250,549,o),
-(273,574,o),
-(273,601,cs),
-(273,626,o),
-(255,644,o),
-(232,644,cs),
-(206,644,o),
-(181,620,o),
-(181,591,cs),
-(181,566,o),
-(198,549,o),
-(222,549,cs)
+(238,549,o),
+(261,574,o),
+(261,601,cs),
+(261,626,o),
+(243,644,o),
+(220,644,cs),
+(194,644,o),
+(169,620,o),
+(169,591,cs),
+(169,566,o),
+(186,549,o),
+(210,549,cs)
 );
 }
 );
 };
 layerId = m004;
-metricLeft = "=n-40";
-metricRight = "=n+69";
+metricLeft = "=n-52";
+metricRight = "=n+58";
 shapes = (
 {
-pos = (12,0);
 ref = jdotless;
 },
 {
 closed = 1;
 nodes = (
-(250,549,o),
-(273,574,o),
-(273,601,cs),
-(273,626,o),
-(255,644,o),
-(232,644,cs),
-(206,644,o),
-(181,620,o),
-(181,591,cs),
-(181,566,o),
-(198,549,o),
-(222,549,cs)
+(238,549,o),
+(261,574,o),
+(261,601,cs),
+(261,626,o),
+(243,644,o),
+(220,644,cs),
+(194,644,o),
+(169,620,o),
+(169,591,cs),
+(169,566,o),
+(186,549,o),
+(210,549,cs)
 );
 }
 );
@@ -272,7 +272,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 308;
+width = 285;
 },
 {
 background = {
@@ -366,6 +366,7 @@ nodes = (
 );
 };
 layerId = m006;
+metricRight = "=n+50";
 shapes = (
 {
 ref = jdotless;
@@ -373,18 +374,18 @@ ref = jdotless;
 {
 closed = 1;
 nodes = (
-(332,533,o),
-(373,579,o),
-(373,628,cs),
-(373,678,o),
-(327,706,o),
-(280,706,cs),
-(218,706,o),
-(176,663,o),
-(176,615,cs),
-(176,565,o),
-(222,533,o),
-(270,533,cs)
+(342,533,o),
+(383,579,o),
+(383,628,cs),
+(383,678,o),
+(337,706,o),
+(290,706,cs),
+(228,706,o),
+(186,663,o),
+(186,615,cs),
+(186,565,o),
+(232,533,o),
+(280,533,cs)
 );
 }
 );
@@ -404,10 +405,9 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 389;
+width = 427;
 }
 );
 metricLeft = "=jdotless";
-metricRight = "=jdotless";
 unicode = 106;
 }

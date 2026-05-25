@@ -8,11 +8,11 @@ layers = (
 background = {
 shapes = (
 {
-pos = (4880,0);
+pos = (5240,0);
 ref = i.smcp;
 },
 {
-pos = (4980,0);
+pos = (5340,0);
 ref = dotbelowcomb.smcp;
 }
 );
@@ -51,11 +51,11 @@ width = 263;
 background = {
 shapes = (
 {
-pos = (4880,0);
+pos = (5240,0);
 ref = i.smcp;
 },
 {
-pos = (4975,0);
+pos = (5335,0);
 ref = dotbelowcomb.smcp;
 }
 );
@@ -92,11 +92,11 @@ width = 293;
 background = {
 shapes = (
 {
-pos = (4880,0);
+pos = (5240,0);
 ref = i.smcp;
 },
 {
-pos = (5017,0);
+pos = (5377,0);
 ref = dotbelowcomb.smcp;
 }
 );
@@ -133,11 +133,11 @@ width = 383;
 background = {
 shapes = (
 {
-pos = (4880,0);
+pos = (5240,0);
 ref = i.smcp;
 },
 {
-pos = (4980,0);
+pos = (5340,0);
 ref = dotbelowcomb.smcp;
 }
 );
@@ -174,11 +174,11 @@ width = 263;
 background = {
 shapes = (
 {
-pos = (4880,0);
+pos = (5240,0);
 ref = i.smcp;
 },
 {
-pos = (4975,0);
+pos = (5335,0);
 ref = dotbelowcomb.smcp;
 }
 );
@@ -215,11 +215,11 @@ width = 294;
 background = {
 shapes = (
 {
-pos = (4880,0);
+pos = (5240,0);
 ref = i.smcp;
 },
 {
-pos = (5017,0);
+pos = (5377,0);
 ref = dotbelowcomb.smcp;
 }
 );

@@ -104,7 +104,7 @@ shapes = (
 ref = ohorn;
 },
 {
-pos = (150,0);
+pos = (160,0);
 ref = tildecomb;
 }
 );
@@ -224,7 +224,7 @@ shapes = (
 ref = ohorn;
 },
 {
-pos = (140,0);
+pos = (152,0);
 ref = tildecomb;
 }
 );
