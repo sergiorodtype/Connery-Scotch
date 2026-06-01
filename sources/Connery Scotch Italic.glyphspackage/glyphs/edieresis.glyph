@@ -104,7 +104,7 @@ shapes = (
 ref = e;
 },
 {
-pos = (125,0);
+pos = (124,0);
 ref = dieresiscomb;
 }
 );
@@ -124,7 +124,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 551;
+width = 549;
 },
 {
 background = {
@@ -244,7 +244,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 557;
+width = 558;
 }
 );
 unicode = 235;

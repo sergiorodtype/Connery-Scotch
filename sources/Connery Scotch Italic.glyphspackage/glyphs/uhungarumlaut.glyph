@@ -104,7 +104,7 @@ shapes = (
 ref = u;
 },
 {
-pos = (191,0);
+pos = (219,0);
 ref = hungarumlautcomb;
 }
 );
@@ -124,7 +124,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 725;
+width = 757;
 },
 {
 background = {
@@ -224,7 +224,7 @@ shapes = (
 ref = u;
 },
 {
-pos = (200,0);
+pos = (221,0);
 ref = hungarumlautcomb;
 }
 );
@@ -244,7 +244,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 698;
+width = 729;
 }
 );
 unicode = 369;

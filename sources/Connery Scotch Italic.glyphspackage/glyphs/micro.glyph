@@ -170,6 +170,7 @@ width = 603;
 background = {
 shapes = (
 {
+pos = (-6,0);
 ref = mu;
 }
 );
@@ -196,7 +197,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 698;
+width = 692;
 }
 );
 metricLeft = u;

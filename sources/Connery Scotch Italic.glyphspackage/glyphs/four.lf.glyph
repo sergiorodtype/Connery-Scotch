@@ -42,7 +42,7 @@ width = 539;
 background = {
 shapes = (
 {
-pos = (-159,100);
+pos = (-183,100);
 ref = four;
 }
 );
@@ -148,7 +148,7 @@ width = 507;
 background = {
 shapes = (
 {
-pos = (-159,100);
+pos = (-183,100);
 ref = four;
 }
 );

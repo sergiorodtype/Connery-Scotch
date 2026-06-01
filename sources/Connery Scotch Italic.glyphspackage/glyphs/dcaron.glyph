@@ -106,7 +106,7 @@ shapes = (
 ref = d;
 },
 {
-pos = (650,-6);
+pos = (649,-6);
 ref = caroncomb.alt;
 }
 );
@@ -126,7 +126,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 675;
+width = 674;
 },
 {
 background = {
@@ -228,7 +228,7 @@ shapes = (
 ref = d;
 },
 {
-pos = (632,-11);
+pos = (630,-11);
 ref = caroncomb.alt;
 }
 );
@@ -248,7 +248,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 663;
+width = 655;
 }
 );
 metricLeft = "=d";

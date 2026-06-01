@@ -1022,7 +1022,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 668;
+width = 662;
 }
 );
 metricLeft = "=n+6";

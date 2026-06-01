@@ -104,7 +104,7 @@ shapes = (
 ref = u;
 },
 {
-pos = (589,5);
+pos = (617,5);
 ref = horncomb;
 }
 );
@@ -124,7 +124,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 725;
+width = 757;
 },
 {
 background = {
@@ -224,7 +224,7 @@ shapes = (
 ref = u;
 },
 {
-pos = (600,7);
+pos = (621,7);
 ref = horncomb;
 }
 );
@@ -244,7 +244,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 698;
+width = 729;
 }
 );
 unicode = 432;
