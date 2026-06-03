@@ -45,7 +45,7 @@ background = {
 shapes = (
 {
 alignment = -1;
-pos = (-180,107);
+pos = (-188,107);
 ref = seven;
 }
 );
@@ -155,7 +155,7 @@ background = {
 shapes = (
 {
 alignment = -1;
-pos = (-180,107);
+pos = (-188,107);
 ref = seven;
 }
 );
