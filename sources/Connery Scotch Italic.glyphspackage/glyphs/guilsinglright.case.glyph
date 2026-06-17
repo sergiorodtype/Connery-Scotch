@@ -77,7 +77,7 @@ width = 191;
 background = {
 shapes = (
 {
-pos = (-599,100);
+pos = (-601,100);
 ref = guilsinglright;
 }
 );
