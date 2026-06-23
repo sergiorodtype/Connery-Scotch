@@ -43,7 +43,7 @@ background = {
 shapes = (
 {
 alignment = -1;
-pos = (230,100);
+pos = (236,100);
 ref = five;
 }
 );
