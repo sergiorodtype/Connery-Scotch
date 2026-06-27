@@ -230,7 +230,7 @@ shapes = (
 ref = e;
 },
 {
-pos = (174,0);
+pos = (175,0);
 ref = circumflexcomb_gravecomb;
 }
 );
@@ -250,7 +250,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 555;
+width = 557;
 }
 );
 metricRight = e;

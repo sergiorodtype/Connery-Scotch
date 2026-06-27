@@ -1,5 +1,5 @@
 {
-color = 4;
+color = 3;
 glyphname = four.osf;
 kernLeft = four;
 kernRight = four;
@@ -170,6 +170,7 @@ width = 539;
 background = {
 shapes = (
 {
+pos = (-28,0);
 ref = four;
 }
 );
@@ -196,7 +197,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 609;
+width = 641;
 }
 );
 metricLeft = four;

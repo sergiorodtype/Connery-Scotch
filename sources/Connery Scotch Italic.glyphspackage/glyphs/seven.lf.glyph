@@ -1,5 +1,5 @@
 {
-color = 4;
+color = 3;
 glyphname = seven.lf;
 kernLeft = seven;
 kernRight = seven;
@@ -45,7 +45,7 @@ background = {
 shapes = (
 {
 alignment = -1;
-pos = (-196,107);
+pos = (-224,107);
 ref = seven;
 }
 );
@@ -155,7 +155,7 @@ background = {
 shapes = (
 {
 alignment = -1;
-pos = (-196,107);
+pos = (-224,107);
 ref = seven;
 }
 );

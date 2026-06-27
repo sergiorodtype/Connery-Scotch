@@ -1,5 +1,5 @@
 {
-color = 4;
+color = 3;
 glyphname = zero.tosf;
 kernLeft = zero.tosf;
 kernRight = zero.tosf;
