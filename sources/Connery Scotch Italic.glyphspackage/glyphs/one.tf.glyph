@@ -1,5 +1,5 @@
 {
-color = 3;
+color = 4;
 glyphname = one.tf;
 kernLeft = one.tf;
 kernRight = one.tf;
@@ -176,7 +176,7 @@ nodes = (
 layerId = "59504889-CB00-402A-85FD-B384B1F06D0E";
 shapes = (
 {
-pos = (88,0);
+pos = (68,0);
 ref = one.lf;
 }
 );
@@ -368,7 +368,7 @@ nodes = (
 layerId = m006;
 shapes = (
 {
-pos = (86,0);
+pos = (66,0);
 ref = one.lf;
 }
 );

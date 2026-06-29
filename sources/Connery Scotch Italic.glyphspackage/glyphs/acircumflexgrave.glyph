@@ -222,7 +222,7 @@ shapes = (
 ref = a;
 },
 {
-pos = (205,0);
+pos = (210,0);
 ref = circumflexcomb_gravecomb;
 }
 );
@@ -242,7 +242,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 674;
+width = 679;
 }
 );
 unicode = 7847;

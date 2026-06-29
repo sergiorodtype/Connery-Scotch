@@ -8,11 +8,11 @@ layers = (
 background = {
 shapes = (
 {
-pos = (119,0);
+pos = (217,0);
 ref = e;
 },
 {
-pos = (266,0);
+pos = (364,0);
 ref = circumflexcomb_acutecomb;
 }
 );
@@ -49,11 +49,11 @@ width = 460;
 background = {
 shapes = (
 {
-pos = (5328,0);
+pos = (5344,0);
 ref = e;
 },
 {
-pos = (5472,0);
+pos = (5488,0);
 ref = circumflexcomb_acutecomb;
 }
 );
@@ -92,11 +92,11 @@ width = 463;
 background = {
 shapes = (
 {
-pos = (2925,0);
+pos = (2991,0);
 ref = e;
 },
 {
-pos = (3090,0);
+pos = (3156,0);
 ref = circumflexcomb_acutecomb;
 }
 );
@@ -133,11 +133,11 @@ width = 549;
 background = {
 shapes = (
 {
-pos = (9022,0);
+pos = (9048,0);
 ref = e;
 },
 {
-pos = (9173,0);
+pos = (9199,0);
 ref = circumflexcomb_acutecomb;
 }
 );
@@ -174,11 +174,11 @@ width = 461;
 background = {
 shapes = (
 {
-pos = (29158,0);
+pos = (29248,0);
 ref = e;
 },
 {
-pos = (29308,0);
+pos = (29398,0);
 ref = circumflexcomb_acutecomb;
 }
 );
@@ -215,11 +215,11 @@ width = 464;
 background = {
 shapes = (
 {
-pos = (6710,0);
+pos = (6810,0);
 ref = e;
 },
 {
-pos = (6905,0);
+pos = (7005,0);
 ref = circumflexcomb_acutecomb;
 }
 );
@@ -230,7 +230,7 @@ shapes = (
 ref = e;
 },
 {
-pos = (173,0);
+pos = (178,0);
 ref = circumflexcomb_acutecomb;
 }
 );
@@ -250,7 +250,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 557;
+width = 567;
 }
 );
 metricRight = e;

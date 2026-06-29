@@ -1,5 +1,5 @@
 {
-color = 3;
+color = 4;
 glyphname = five.lf;
 kernLeft = five;
 kernRight = five;
@@ -43,7 +43,7 @@ background = {
 shapes = (
 {
 alignment = -1;
-pos = (264,100);
+pos = (266,100);
 ref = five;
 }
 );

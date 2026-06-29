@@ -1449,7 +1449,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 535;
+width = 545;
 },
 {
 associatedMasterId = m006;
@@ -1594,7 +1594,7 @@ com.hugojourdan.ColorFlow = {
 };
 };
 visible = 1;
-width = 533;
+width = 545;
 }
 );
 metricLeft = c;

@@ -1,5 +1,5 @@
 {
-color = 3;
+color = 4;
 glyphname = three.lf;
 kernLeft = three;
 kernRight = three;
@@ -81,7 +81,7 @@ background = {
 shapes = (
 {
 alignment = -1;
-pos = (265,107);
+pos = (267,107);
 ref = three;
 }
 );
@@ -151,7 +151,7 @@ background = {
 shapes = (
 {
 alignment = -1;
-pos = (265,106);
+pos = (267,106);
 ref = three;
 }
 );

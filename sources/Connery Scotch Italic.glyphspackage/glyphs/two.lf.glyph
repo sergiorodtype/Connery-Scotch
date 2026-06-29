@@ -1,5 +1,5 @@
 {
-color = 3;
+color = 4;
 glyphname = two.lf;
 kernLeft = two;
 kernRight = two;
