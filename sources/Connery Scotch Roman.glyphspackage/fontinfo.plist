@@ -1,5 +1,5 @@
 {
-.appVersion = "3529";
+.appVersion = "3530";
 .formatVersion = 3;
 axes = (
 {
@@ -2666,7 +2666,6 @@ name = fileName;
 value = "Connery Scotch VF";
 }
 );
-exports = 0;
 name = Regular;
 properties = (
 {
