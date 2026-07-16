@@ -2666,7 +2666,6 @@ name = fileName;
 value = "Connery Scotch VF";
 }
 );
-exports = 0;
 name = Regular;
 properties = (
 {
