@@ -882,10 +882,12 @@ commaturnedabove.sc,
 dotbelow.sc,
 hookabove.sc,
 horn.sc,
+DEL,
 caroncomb.alt,
 _part.shoulder,
 _corner.left.lowercase,
 _corner.left.uppercase,
 _corner.left.leg.lowercase,
-_corner.left.leg.uppercase
+_corner.left.leg.uppercase,
+newGlyph
 )
