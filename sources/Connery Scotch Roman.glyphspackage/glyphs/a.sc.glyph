@@ -101,7 +101,7 @@ type = Corner;
 name = _corner.left.leg.uppercase;
 options = 1;
 origin = (0,4);
-scale = (-1.61,1);
+scale = (-1.5,1);
 type = Corner;
 },
 {
@@ -717,7 +717,7 @@ type = Corner;
 name = _corner.left.leg.uppercase;
 options = 1;
 origin = (0,4);
-scale = (-1.61,1);
+scale = (-1.4,1);
 type = Corner;
 },
 {

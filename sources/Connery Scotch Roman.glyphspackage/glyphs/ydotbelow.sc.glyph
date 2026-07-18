@@ -102,7 +102,7 @@ shapes = (
 ref = y.sc;
 },
 {
-pos = (286,0);
+pos = (285,0);
 ref = dotbelow.sc;
 }
 );
@@ -242,7 +242,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 652;
+width = 655;
 }
 );
 }

@@ -311,7 +311,7 @@ alignment = 1;
 ref = circumflexcomb;
 },
 {
-pos = (-9,225);
+pos = (-6,225);
 ref = tildecomb;
 scale = (0.9,0.9);
 }
