@@ -128,7 +128,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 744;
+width = 739;
 },
 {
 background = {
@@ -254,7 +254,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 714;
+width = 718;
 }
 );
 unicode = 374;

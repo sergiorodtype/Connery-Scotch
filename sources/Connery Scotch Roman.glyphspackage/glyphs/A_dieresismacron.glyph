@@ -26,11 +26,11 @@ shapes = (
 ref = A;
 },
 {
-pos = (253,194);
+pos = (244,194);
 ref = dieresiscomb;
 },
 {
-pos = (249,298);
+pos = (240,298);
 ref = macroncomb;
 }
 );
@@ -50,7 +50,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 706;
+width = 710;
 },
 {
 background = {
@@ -74,11 +74,11 @@ shapes = (
 ref = A;
 },
 {
-pos = (254,194);
+pos = (237,194);
 ref = dieresiscomb;
 },
 {
-pos = (268,313);
+pos = (251,313);
 ref = macroncomb;
 }
 );
@@ -98,7 +98,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 747;
+width = 736;
 },
 {
 background = {
@@ -122,11 +122,11 @@ shapes = (
 ref = A;
 },
 {
-pos = (231,194);
+pos = (180,194);
 ref = dieresiscomb;
 },
 {
-pos = (285,362);
+pos = (234,362);
 ref = macroncomb;
 }
 );
@@ -146,7 +146,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 826;
+width = 778;
 },
 {
 background = {
@@ -170,11 +170,11 @@ shapes = (
 ref = A;
 },
 {
-pos = (248,194);
+pos = (245,194);
 ref = dieresiscomb;
 },
 {
-pos = (244,298);
+pos = (241,298);
 ref = macroncomb;
 }
 );
@@ -194,7 +194,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 696;
+width = 701;
 },
 {
 background = {
@@ -218,11 +218,11 @@ shapes = (
 ref = A;
 },
 {
-pos = (258,194);
+pos = (235,194);
 ref = dieresiscomb;
 },
 {
-pos = (272,309);
+pos = (249,309);
 ref = macroncomb;
 }
 );
@@ -242,7 +242,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 753;
+width = 736;
 },
 {
 background = {
@@ -266,11 +266,11 @@ shapes = (
 ref = A;
 },
 {
-pos = (229,194);
+pos = (210,194);
 ref = dieresiscomb;
 },
 {
-pos = (283,362);
+pos = (264,362);
 ref = macroncomb;
 }
 );
@@ -290,7 +290,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 803;
+width = 787;
 }
 );
 note = "Hacer versalitas de nuevas letras en Rosa";
