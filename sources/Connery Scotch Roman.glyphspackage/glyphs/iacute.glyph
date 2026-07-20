@@ -222,7 +222,7 @@ shapes = (
 ref = idotless;
 },
 {
-pos = (117,0);
+pos = (107,0);
 ref = acutecomb;
 }
 );
@@ -242,7 +242,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 419;
+width = 400;
 }
 );
 unicode = 237;

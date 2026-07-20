@@ -222,7 +222,7 @@ shapes = (
 ref = y;
 },
 {
-pos = (417,-37);
+pos = (416,-37);
 ref = dotbelowcomb;
 }
 );

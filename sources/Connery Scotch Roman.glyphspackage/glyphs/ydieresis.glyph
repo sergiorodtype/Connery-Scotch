@@ -222,7 +222,7 @@ shapes = (
 ref = y;
 },
 {
-pos = (187,0);
+pos = (186,0);
 ref = dieresiscomb;
 }
 );

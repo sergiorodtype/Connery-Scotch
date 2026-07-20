@@ -994,7 +994,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 602;
+width = 600;
 }
 );
 metricLeft = "=o";

@@ -234,7 +234,7 @@ ref = idotless;
 },
 {
 anchor = top;
-pos = (70,0);
+pos = (60,0);
 ref = circumflexcomb;
 }
 );
@@ -254,7 +254,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 419;
+width = 400;
 }
 );
 unicode = 238;

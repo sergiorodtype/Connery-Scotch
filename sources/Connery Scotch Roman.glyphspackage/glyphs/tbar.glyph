@@ -350,7 +350,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 402;
+width = 383;
 }
 );
 metricLeft = "=t";
