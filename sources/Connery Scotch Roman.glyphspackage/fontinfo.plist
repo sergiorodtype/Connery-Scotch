@@ -2691,6 +2691,15 @@ instanceInterpolations = {
 name = "Text Light";
 properties = (
 {
+key = compatibleFullNames;
+values = (
+{
+language = dflt;
+value = "Connery Scotch Text";
+}
+);
+},
+{
 key = familyNames;
 values = (
 {
@@ -2745,6 +2754,15 @@ master01 = 0.56;
 };
 name = "Text Book";
 properties = (
+{
+key = compatibleFullNames;
+values = (
+{
+language = dflt;
+value = "Connery Scotch Text";
+}
+);
+},
 {
 key = familyNames;
 values = (
@@ -2804,6 +2822,15 @@ master01 = 0.94355;
 name = "Text Roman";
 properties = (
 {
+key = compatibleFullNames;
+values = (
+{
+language = dflt;
+value = "Connery Scotch Text";
+}
+);
+},
+{
 key = familyNames;
 values = (
 {
@@ -2860,6 +2887,15 @@ master01 = 0.75;
 };
 name = "Text Semibold";
 properties = (
+{
+key = compatibleFullNames;
+values = (
+{
+language = dflt;
+value = "Connery Scotch Text";
+}
+);
+},
 {
 key = familyNames;
 values = (
@@ -2921,6 +2957,15 @@ linkStyle = Roman;
 name = "Text Bold";
 properties = (
 {
+key = compatibleFullNames;
+values = (
+{
+language = dflt;
+value = "Connery Scotch Text";
+}
+);
+},
+{
 key = familyNames;
 values = (
 {
@@ -2978,6 +3023,15 @@ master01 = 0.34677;
 };
 name = "Text Extrabold";
 properties = (
+{
+key = compatibleFullNames;
+values = (
+{
+language = dflt;
+value = "Connery Scotch Text";
+}
+);
+},
 {
 key = familyNames;
 values = (
@@ -3037,6 +3091,15 @@ master01 = 0.15323;
 name = "Text Heavy";
 properties = (
 {
+key = compatibleFullNames;
+values = (
+{
+language = dflt;
+value = "Connery Scotch Text";
+}
+);
+},
+{
 key = familyNames;
 values = (
 {
@@ -3093,6 +3156,15 @@ instanceInterpolations = {
 };
 name = "Text Black";
 properties = (
+{
+key = compatibleFullNames;
+values = (
+{
+language = dflt;
+value = "Connery Scotch Text";
+}
+);
+},
 {
 key = familyNames;
 values = (
@@ -3151,6 +3223,15 @@ m004 = 1;
 name = "Display Light";
 properties = (
 {
+key = compatibleFullNames;
+values = (
+{
+language = dflt;
+value = "Connery Scotch Display";
+}
+);
+},
+{
 key = familyNames;
 values = (
 {
@@ -3205,6 +3286,15 @@ m005 = 0.56;
 };
 name = "Display Book";
 properties = (
+{
+key = compatibleFullNames;
+values = (
+{
+language = dflt;
+value = "Connery Scotch Display";
+}
+);
+},
 {
 key = familyNames;
 values = (
@@ -3261,6 +3351,15 @@ m006 = 0.05645;
 name = "Display Roman";
 properties = (
 {
+key = compatibleFullNames;
+values = (
+{
+language = dflt;
+value = "Connery Scotch Display";
+}
+);
+},
+{
 key = familyNames;
 values = (
 {
@@ -3314,6 +3413,15 @@ m006 = 0.25;
 };
 name = "Display Semibold";
 properties = (
+{
+key = compatibleFullNames;
+values = (
+{
+language = dflt;
+value = "Connery Scotch Display";
+}
+);
+},
 {
 key = familyNames;
 values = (
@@ -3372,6 +3480,15 @@ linkStyle = Roman;
 name = "Display Bold";
 properties = (
 {
+key = compatibleFullNames;
+values = (
+{
+language = dflt;
+value = "Connery Scotch Display";
+}
+);
+},
+{
 key = familyNames;
 values = (
 {
@@ -3426,6 +3543,15 @@ m006 = 0.65323;
 };
 name = "Display Extrabold";
 properties = (
+{
+key = compatibleFullNames;
+values = (
+{
+language = dflt;
+value = "Connery Scotch Display";
+}
+);
+},
 {
 key = familyNames;
 values = (
@@ -3482,6 +3608,15 @@ m006 = 0.84677;
 name = "Display Heavy";
 properties = (
 {
+key = compatibleFullNames;
+values = (
+{
+language = dflt;
+value = "Connery Scotch Display";
+}
+);
+},
+{
 key = familyNames;
 values = (
 {
@@ -3535,6 +3670,15 @@ m006 = 1;
 };
 name = "Display Black";
 properties = (
+{
+key = compatibleFullNames;
+values = (
+{
+language = dflt;
+value = "Connery Scotch Display";
+}
+);
+},
 {
 key = familyNames;
 values = (
