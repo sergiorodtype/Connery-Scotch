@@ -2647,6 +2647,7 @@ name = fileName;
 value = "Connery Scotch VF";
 }
 );
+exports = 0;
 name = "Connery Scotch";
 properties = (
 {
