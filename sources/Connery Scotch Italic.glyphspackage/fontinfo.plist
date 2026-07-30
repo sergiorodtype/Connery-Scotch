@@ -33,7 +33,6 @@ name = blueScale;
 value = 0.12496;
 },
 {
-disabled = 1;
 name = "Family Alignment Zones";
 value = (
 {
@@ -71,12 +70,10 @@ name = "Use Typo Metrics";
 value = 1;
 },
 {
-disabled = 1;
 name = "Disable Subroutines";
 value = 0;
 },
 {
-disabled = 1;
 name = "Axis Mappings";
 value = {
 opsz = {
@@ -1788,7 +1785,7 @@ properties = (
 key = familyNames;
 values = (
 {
-language = dflt;
+language = ENG;
 value = "Connery Scotch Italic VF";
 }
 );
@@ -1797,7 +1794,7 @@ value = "Connery Scotch Italic VF";
 key = postscriptFullNames;
 values = (
 {
-language = dflt;
+language = ENG;
 value = "Connery Scotch Italic  VF";
 }
 );
@@ -1823,7 +1820,7 @@ value = "Connery Scotch Text Light Italic";
 instanceInterpolations = {
 "46DCCA9C-8ACC-4B7E-AA11-BF84ACA4CBBA" = 1;
 };
-name = "Text Light Italic";
+name = "Light Italic";
 properties = (
 {
 key = compatibleFullNames;
@@ -1839,7 +1836,7 @@ key = familyNames;
 values = (
 {
 language = dflt;
-value = "Connery Scotch";
+value = "Connery Scotch Text";
 }
 );
 },
@@ -1856,7 +1853,7 @@ key = preferredFamilyNames;
 values = (
 {
 language = dflt;
-value = "Connery Scotch Text";
+value = "Connery Scotch";
 }
 );
 },
@@ -1887,7 +1884,7 @@ instanceInterpolations = {
 "46DCCA9C-8ACC-4B7E-AA11-BF84ACA4CBBA" = 0.40909;
 m005 = 0.59091;
 };
-name = "Text  Book Italic";
+name = "Book Italic";
 properties = (
 {
 key = compatibleFullNames;
@@ -1903,7 +1900,7 @@ key = familyNames;
 values = (
 {
 language = dflt;
-value = "Connery Scotch";
+value = "Connery Scotch Text";
 }
 );
 },
@@ -1920,7 +1917,7 @@ key = preferredFamilyNames;
 values = (
 {
 language = dflt;
-value = "Connery Scotch Text";
+value = "Connery Scotch";
 }
 );
 },
@@ -1951,7 +1948,7 @@ instanceInterpolations = {
 "59504889-CB00-402A-85FD-B384B1F06D0E" = 0.06299;
 m005 = 0.93701;
 };
-name = "Text  Italic";
+name = Italic;
 properties = (
 {
 key = compatibleFullNames;
@@ -1967,7 +1964,7 @@ key = familyNames;
 values = (
 {
 language = dflt;
-value = "Connery Scotch";
+value = "Connery Scotch Text";
 }
 );
 },
@@ -1984,7 +1981,7 @@ key = preferredFamilyNames;
 values = (
 {
 language = dflt;
-value = "Connery Scotch Text";
+value = "Connery Scotch";
 }
 );
 },
@@ -2014,7 +2011,7 @@ instanceInterpolations = {
 "59504889-CB00-402A-85FD-B384B1F06D0E" = 0.22835;
 m005 = 0.77165;
 };
-name = "Text Semibold Italic";
+name = "Semibold Italic";
 properties = (
 {
 key = compatibleFullNames;
@@ -2030,7 +2027,7 @@ key = familyNames;
 values = (
 {
 language = dflt;
-value = "Connery Scotch";
+value = "Connery Scotch Text";
 }
 );
 },
@@ -2047,7 +2044,7 @@ key = preferredFamilyNames;
 values = (
 {
 language = dflt;
-value = "Connery Scotch Text";
+value = "Connery Scotch";
 }
 );
 },
@@ -2061,7 +2058,7 @@ value = "Connery Scotch Text Semibold Italic";
 );
 }
 );
-weightClass = 500;
+weightClass = 600;
 },
 {
 axesValues = (
@@ -2079,7 +2076,7 @@ instanceInterpolations = {
 m005 = 0.59055;
 };
 isBold = 1;
-name = "Text Bold Italic";
+name = "Bold Italic";
 properties = (
 {
 key = compatibleFullNames;
@@ -2095,7 +2092,7 @@ key = familyNames;
 values = (
 {
 language = dflt;
-value = "Connery Scotch";
+value = "Connery Scotch Text";
 }
 );
 },
@@ -2112,7 +2109,7 @@ key = preferredFamilyNames;
 values = (
 {
 language = dflt;
-value = "Connery Scotch Text";
+value = "Connery Scotch";
 }
 );
 },
@@ -2143,7 +2140,7 @@ instanceInterpolations = {
 "59504889-CB00-402A-85FD-B384B1F06D0E" = 0.61417;
 m005 = 0.38583;
 };
-name = "Text Extrabold Italic";
+name = "Extrabold Italic";
 properties = (
 {
 key = compatibleFullNames;
@@ -2159,7 +2156,7 @@ key = familyNames;
 values = (
 {
 language = dflt;
-value = "Connery Scotch";
+value = "Connery Scotch Text";
 }
 );
 },
@@ -2176,7 +2173,7 @@ key = preferredFamilyNames;
 values = (
 {
 language = dflt;
-value = "Connery Scotch Text";
+value = "Connery Scotch";
 }
 );
 },
@@ -2207,7 +2204,7 @@ instanceInterpolations = {
 "59504889-CB00-402A-85FD-B384B1F06D0E" = 0.8189;
 m005 = 0.1811;
 };
-name = "Text Heavy Italic";
+name = "Heavy Italic";
 properties = (
 {
 key = compatibleFullNames;
@@ -2223,7 +2220,7 @@ key = familyNames;
 values = (
 {
 language = dflt;
-value = "Connery Scotch";
+value = "Connery Scotch Text";
 }
 );
 },
@@ -2240,7 +2237,7 @@ key = preferredFamilyNames;
 values = (
 {
 language = dflt;
-value = "Connery Scotch Text";
+value = "Connery Scotch";
 }
 );
 },
@@ -2270,7 +2267,7 @@ value = "Connery Scotch Text Black Italic";
 instanceInterpolations = {
 "59504889-CB00-402A-85FD-B384B1F06D0E" = 1;
 };
-name = "Text Black Italic";
+name = "Black Italic";
 properties = (
 {
 key = compatibleFullNames;
@@ -2286,7 +2283,7 @@ key = familyNames;
 values = (
 {
 language = dflt;
-value = "Connery Scotch";
+value = "Connery Scotch Text";
 }
 );
 },
@@ -2333,7 +2330,7 @@ value = "Connery Scotch Display Light Italic";
 instanceInterpolations = {
 m004 = 1;
 };
-name = "Display Light Italic";
+name = "Light Italic";
 properties = (
 {
 key = compatibleFullNames;
@@ -2349,7 +2346,7 @@ key = familyNames;
 values = (
 {
 language = dflt;
-value = "Connery Scotch";
+value = "Connery Scotch Display";
 }
 );
 },
@@ -2366,7 +2363,7 @@ key = preferredFamilyNames;
 values = (
 {
 language = dflt;
-value = "Connery Scotch Display";
+value = "Connery Scotch";
 }
 );
 },
@@ -2397,7 +2394,7 @@ instanceInterpolations = {
 m004 = 0.40909;
 master01 = 0.59091;
 };
-name = "Display Book Italic";
+name = "Book Italic";
 properties = (
 {
 key = compatibleFullNames;
@@ -2413,7 +2410,7 @@ key = familyNames;
 values = (
 {
 language = dflt;
-value = "Connery Scotch";
+value = "Connery Scotch Display";
 }
 );
 },
@@ -2430,7 +2427,7 @@ key = preferredFamilyNames;
 values = (
 {
 language = dflt;
-value = "Connery Scotch Display";
+value = "Connery Scotch";
 }
 );
 },
@@ -2461,7 +2458,7 @@ instanceInterpolations = {
 m006 = 0.06299;
 master01 = 0.93701;
 };
-name = "Display Italic";
+name = Italic;
 properties = (
 {
 key = compatibleFullNames;
@@ -2477,7 +2474,7 @@ key = familyNames;
 values = (
 {
 language = dflt;
-value = "Connery Scotch";
+value = "Connery Scotch Display";
 }
 );
 },
@@ -2494,7 +2491,7 @@ key = preferredFamilyNames;
 values = (
 {
 language = dflt;
-value = "Connery Scotch Display";
+value = "Connery Scotch";
 }
 );
 },
@@ -2524,7 +2521,7 @@ instanceInterpolations = {
 m006 = 0.22835;
 master01 = 0.77165;
 };
-name = "Display Semibold Italic";
+name = "Semibold Italic";
 properties = (
 {
 key = compatibleFullNames;
@@ -2540,7 +2537,7 @@ key = familyNames;
 values = (
 {
 language = dflt;
-value = "Connery Scotch";
+value = "Connery Scotch Display";
 }
 );
 },
@@ -2557,7 +2554,7 @@ key = preferredFamilyNames;
 values = (
 {
 language = dflt;
-value = "Connery Scotch Display";
+value = "Connery Scotch";
 }
 );
 },
@@ -2571,7 +2568,7 @@ value = "Connery Scotch Display Semibold Italic";
 );
 }
 );
-weightClass = 500;
+weightClass = 600;
 },
 {
 axesValues = (
@@ -2589,7 +2586,7 @@ m006 = 0.41732;
 master01 = 0.58268;
 };
 isBold = 1;
-name = "Display Bold Italic";
+name = "Bold Italic";
 properties = (
 {
 key = compatibleFullNames;
@@ -2605,7 +2602,7 @@ key = familyNames;
 values = (
 {
 language = dflt;
-value = "Connery Scotch";
+value = "Connery Scotch Display";
 }
 );
 },
@@ -2622,7 +2619,7 @@ key = preferredFamilyNames;
 values = (
 {
 language = dflt;
-value = "Connery Scotch Display";
+value = "Connery Scotch";
 }
 );
 },
@@ -2653,7 +2650,7 @@ instanceInterpolations = {
 m006 = 0.61417;
 master01 = 0.38583;
 };
-name = "Display Extrabold Italic";
+name = "Extrabold Italic";
 properties = (
 {
 key = compatibleFullNames;
@@ -2669,7 +2666,7 @@ key = familyNames;
 values = (
 {
 language = dflt;
-value = "Connery Scotch";
+value = "Connery Scotch Display";
 }
 );
 },
@@ -2686,7 +2683,7 @@ key = preferredFamilyNames;
 values = (
 {
 language = dflt;
-value = "Connery Scotch Display";
+value = "Connery Scotch";
 }
 );
 },
@@ -2717,7 +2714,7 @@ instanceInterpolations = {
 m006 = 0.8189;
 master01 = 0.1811;
 };
-name = "Display Heavy Italic";
+name = "Heavy Italic";
 properties = (
 {
 key = compatibleFullNames;
@@ -2733,7 +2730,7 @@ key = familyNames;
 values = (
 {
 language = dflt;
-value = "Connery Scotch";
+value = "Connery Scotch Display";
 }
 );
 },
@@ -2750,7 +2747,7 @@ key = preferredFamilyNames;
 values = (
 {
 language = dflt;
-value = "Connery Scotch Display";
+value = "Connery Scotch";
 }
 );
 },
@@ -2764,7 +2761,7 @@ value = "Connery Scotch Display Heavy Italic";
 );
 }
 );
-weightClass = 900;
+weightClass = 850;
 },
 {
 axesValues = (
@@ -2796,7 +2793,7 @@ key = familyNames;
 values = (
 {
 language = dflt;
-value = "Connery Scotch";
+value = "Connery Scotch Display";
 }
 );
 },
@@ -2813,7 +2810,7 @@ key = preferredFamilyNames;
 values = (
 {
 language = dflt;
-value = "Connery Scotch Display";
+value = "Connery Scotch";
 }
 );
 },
