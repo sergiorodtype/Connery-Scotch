@@ -1,0 +1,265 @@
+{
+color = 4;
+glyphname = Uhorndotbelow;
+kernLeft = U;
+kernRight = U;
+layers = (
+{
+background = {
+shapes = (
+{
+alignment = -1;
+ref = Uhorn;
+},
+{
+pos = (314,0);
+ref = dotbelowcomb;
+}
+);
+};
+layerId = "46DCCA9C-8ACC-4B7E-AA11-BF84ACA4CBBA";
+metricRight = "=U-7";
+shapes = (
+{
+alignment = -1;
+ref = Uhorn;
+},
+{
+pos = (314,0);
+ref = dotbelowcomb;
+}
+);
+userData = {
+com.hugojourdan.ColorFlow = {
+"0" = 0;
+"1" = 0;
+"10" = 0;
+"11" = 0;
+"2" = 0;
+"3" = 0;
+"4" = 0;
+"5" = 0;
+"6" = 0;
+"7" = 0;
+"8" = 0;
+"9" = 0;
+};
+};
+width = 768;
+},
+{
+background = {
+shapes = (
+{
+alignment = -1;
+ref = Uhorn;
+},
+{
+pos = (318,0);
+ref = dotbelowcomb;
+}
+);
+};
+layerId = master01;
+metricRight = "=U-7";
+shapes = (
+{
+alignment = -1;
+ref = Uhorn;
+},
+{
+pos = (318,0);
+ref = dotbelowcomb;
+}
+);
+userData = {
+com.hugojourdan.ColorFlow = {
+"0" = 0;
+"1" = 0;
+"10" = 0;
+"11" = 0;
+"2" = 0;
+"3" = 0;
+"4" = 0;
+"5" = 0;
+"6" = 0;
+"7" = 0;
+"8" = 0;
+"9" = 0;
+};
+};
+width = 806;
+},
+{
+background = {
+shapes = (
+{
+pos = (3224,0);
+ref = Uhorn;
+},
+{
+pos = (3562,0);
+ref = dotbelowcomb;
+}
+);
+};
+layerId = "59504889-CB00-402A-85FD-B384B1F06D0E";
+metricRight = "=U-7";
+shapes = (
+{
+ref = Uhorn;
+},
+{
+pos = (328,0);
+ref = dotbelowcomb;
+}
+);
+userData = {
+com.hugojourdan.ColorFlow = {
+"0" = 0;
+"1" = 0;
+"10" = 0;
+"11" = 0;
+"2" = 0;
+"3" = 0;
+"4" = 0;
+"5" = 0;
+"6" = 0;
+"7" = 0;
+"8" = 0;
+"9" = 0;
+};
+};
+width = 890;
+},
+{
+background = {
+shapes = (
+{
+alignment = -1;
+ref = Uhorn;
+},
+{
+pos = (314,0);
+ref = dotbelowcomb;
+}
+);
+};
+layerId = m004;
+metricRight = "=U-7";
+shapes = (
+{
+alignment = -1;
+ref = Uhorn;
+},
+{
+pos = (314,0);
+ref = dotbelowcomb;
+}
+);
+userData = {
+com.hugojourdan.ColorFlow = {
+"0" = 0;
+"1" = 0;
+"10" = 0;
+"11" = 0;
+"2" = 0;
+"3" = 0;
+"4" = 0;
+"5" = 0;
+"6" = 0;
+"7" = 0;
+"8" = 0;
+"9" = 0;
+};
+};
+width = 767;
+},
+{
+background = {
+shapes = (
+{
+alignment = -1;
+ref = Uhorn;
+},
+{
+pos = (318,0);
+ref = dotbelowcomb;
+}
+);
+};
+layerId = m005;
+metricRight = "=U-7";
+shapes = (
+{
+alignment = -1;
+ref = Uhorn;
+},
+{
+pos = (318,0);
+ref = dotbelowcomb;
+}
+);
+userData = {
+com.hugojourdan.ColorFlow = {
+"0" = 0;
+"1" = 0;
+"10" = 0;
+"11" = 0;
+"2" = 0;
+"3" = 0;
+"4" = 0;
+"5" = 0;
+"6" = 0;
+"7" = 0;
+"8" = 0;
+"9" = 0;
+};
+};
+width = 809;
+},
+{
+background = {
+shapes = (
+{
+pos = (4960,0);
+ref = Uhorn;
+},
+{
+pos = (5296,0);
+ref = dotbelowcomb;
+}
+);
+};
+layerId = m006;
+metricRight = "=U-7";
+shapes = (
+{
+ref = Uhorn;
+},
+{
+pos = (346,0);
+ref = dotbelowcomb;
+}
+);
+userData = {
+com.hugojourdan.ColorFlow = {
+"0" = 0;
+"1" = 0;
+"10" = 0;
+"11" = 0;
+"2" = 0;
+"3" = 0;
+"4" = 0;
+"5" = 0;
+"6" = 0;
+"7" = 0;
+"8" = 0;
+"9" = 0;
+};
+};
+width = 867;
+}
+);
+unicode = 7920;
+}

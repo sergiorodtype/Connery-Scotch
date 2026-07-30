@@ -1,0 +1,248 @@
+{
+color = 4;
+glyphname = imacron.sc;
+kernLeft = i.sc;
+kernRight = i.sc;
+layers = (
+{
+background = {
+shapes = (
+{
+ref = i.sc;
+},
+{
+pos = (50,45);
+ref = macron.sc;
+}
+);
+};
+layerId = "46DCCA9C-8ACC-4B7E-AA11-BF84ACA4CBBA";
+shapes = (
+{
+ref = i.sc;
+},
+{
+pos = (76,46);
+ref = macron.sc;
+}
+);
+userData = {
+com.hugojourdan.ColorFlow = {
+"0" = 0;
+"1" = 0;
+"10" = 0;
+"11" = 0;
+"2" = 0;
+"3" = 0;
+"4" = 0;
+"5" = 0;
+"6" = 0;
+"7" = 0;
+"8" = 0;
+"9" = 0;
+};
+};
+width = 331;
+},
+{
+background = {
+shapes = (
+{
+ref = i.sc;
+},
+{
+pos = (62,46);
+ref = macron.sc;
+}
+);
+};
+layerId = master01;
+shapes = (
+{
+ref = i.sc;
+},
+{
+pos = (85,46);
+ref = macron.sc;
+}
+);
+userData = {
+com.hugojourdan.ColorFlow = {
+"0" = 0;
+"1" = 0;
+"10" = 0;
+"11" = 0;
+"2" = 0;
+"3" = 0;
+"4" = 0;
+"5" = 0;
+"6" = 0;
+"7" = 0;
+"8" = 0;
+"9" = 0;
+};
+};
+width = 349;
+},
+{
+background = {
+shapes = (
+{
+ref = i.sc;
+},
+{
+pos = (94,46);
+ref = macron.sc;
+}
+);
+};
+layerId = "59504889-CB00-402A-85FD-B384B1F06D0E";
+shapes = (
+{
+ref = i.sc;
+},
+{
+pos = (95,46);
+ref = macron.sc;
+}
+);
+userData = {
+com.hugojourdan.ColorFlow = {
+"0" = 0;
+"1" = 0;
+"10" = 0;
+"11" = 0;
+"2" = 0;
+"3" = 0;
+"4" = 0;
+"5" = 0;
+"6" = 0;
+"7" = 0;
+"8" = 0;
+"9" = 0;
+};
+};
+width = 416;
+},
+{
+background = {
+shapes = (
+{
+ref = i.sc;
+},
+{
+pos = (51,46);
+ref = macron.sc;
+}
+);
+};
+layerId = m004;
+shapes = (
+{
+ref = i.sc;
+},
+{
+pos = (75,46);
+ref = macron.sc;
+}
+);
+userData = {
+com.hugojourdan.ColorFlow = {
+"0" = 0;
+"1" = 0;
+"10" = 0;
+"11" = 0;
+"2" = 0;
+"3" = 0;
+"4" = 0;
+"5" = 0;
+"6" = 0;
+"7" = 0;
+"8" = 0;
+"9" = 0;
+};
+};
+width = 330;
+},
+{
+background = {
+shapes = (
+{
+ref = i.sc;
+},
+{
+pos = (65,46);
+ref = macron.sc;
+}
+);
+};
+layerId = m005;
+shapes = (
+{
+ref = i.sc;
+},
+{
+pos = (84,46);
+ref = macron.sc;
+}
+);
+userData = {
+com.hugojourdan.ColorFlow = {
+"0" = 0;
+"1" = 0;
+"10" = 0;
+"11" = 0;
+"2" = 0;
+"3" = 0;
+"4" = 0;
+"5" = 0;
+"6" = 0;
+"7" = 0;
+"8" = 0;
+"9" = 0;
+};
+};
+width = 347;
+},
+{
+background = {
+shapes = (
+{
+ref = i.sc;
+},
+{
+pos = (94,46);
+ref = macron.sc;
+}
+);
+};
+layerId = m006;
+shapes = (
+{
+ref = i.sc;
+},
+{
+pos = (115,46);
+ref = macron.sc;
+}
+);
+userData = {
+com.hugojourdan.ColorFlow = {
+"0" = 0;
+"1" = 0;
+"10" = 0;
+"11" = 0;
+"2" = 0;
+"3" = 0;
+"4" = 0;
+"5" = 0;
+"6" = 0;
+"7" = 0;
+"8" = 0;
+"9" = 0;
+};
+};
+width = 456;
+}
+);
+}

@@ -8,11 +8,11 @@ layers = (
 background = {
 shapes = (
 {
-pos = (413,0);
+pos = (511,0);
 ref = e;
 },
 {
-pos = (560,0);
+pos = (658,0);
 ref = circumflexcomb_acutecomb;
 }
 );
@@ -49,11 +49,11 @@ width = 460;
 background = {
 shapes = (
 {
-pos = (5376,0);
+pos = (5392,0);
 ref = e;
 },
 {
-pos = (5520,0);
+pos = (5536,0);
 ref = circumflexcomb_acutecomb;
 }
 );
@@ -92,11 +92,11 @@ width = 463;
 background = {
 shapes = (
 {
-pos = (3123,0);
+pos = (3209,0);
 ref = e;
 },
 {
-pos = (3288,0);
+pos = (3374,0);
 ref = circumflexcomb_acutecomb;
 }
 );
@@ -127,17 +127,17 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 549;
+width = 539;
 },
 {
 background = {
 shapes = (
 {
-pos = (9100,0);
+pos = (9126,0);
 ref = e;
 },
 {
-pos = (9251,0);
+pos = (9277,0);
 ref = circumflexcomb_acutecomb;
 }
 );
@@ -174,11 +174,11 @@ width = 461;
 background = {
 shapes = (
 {
-pos = (29428,0);
+pos = (29518,0);
 ref = e;
 },
 {
-pos = (29578,0);
+pos = (29668,0);
 ref = circumflexcomb_acutecomb;
 }
 );
@@ -215,11 +215,11 @@ width = 464;
 background = {
 shapes = (
 {
-pos = (7010,0);
+pos = (7132,0);
 ref = e;
 },
 {
-pos = (7205,0);
+pos = (7327,0);
 ref = circumflexcomb_acutecomb;
 }
 );
@@ -250,7 +250,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 567;
+width = 556;
 }
 );
 metricRight = e;
