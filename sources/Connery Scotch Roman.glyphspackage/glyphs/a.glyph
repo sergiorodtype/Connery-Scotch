@@ -1056,7 +1056,7 @@ nodes = (
 };
 layerId = m006;
 metricLeft = "=n";
-metricRight = "=n-10";
+metricRight = "=n+6";
 shapes = (
 {
 closed = 1;
@@ -1142,7 +1142,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 582;
+width = 598;
 }
 );
 metricRight = "=n+11";
