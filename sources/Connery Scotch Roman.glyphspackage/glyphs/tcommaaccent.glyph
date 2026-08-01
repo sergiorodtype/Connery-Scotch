@@ -102,7 +102,7 @@ shapes = (
 ref = t;
 },
 {
-pos = (165,0);
+pos = (169,0);
 ref = commaaccentcomb;
 }
 );
@@ -122,7 +122,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 411;
+width = 418;
 },
 {
 background = {
@@ -222,7 +222,7 @@ shapes = (
 ref = t;
 },
 {
-pos = (155,0);
+pos = (175,0);
 ref = commaaccentcomb;
 }
 );
@@ -242,7 +242,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 383;
+width = 409;
 }
 );
 unicode = 539;

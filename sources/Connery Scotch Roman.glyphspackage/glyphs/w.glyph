@@ -87,7 +87,7 @@ type = Corner;
 name = _corner.left.leg.lowercase;
 options = 1;
 origin = (0,2);
-scale = (-1,1);
+scale = (-0.9,1);
 type = Corner;
 },
 {
@@ -99,7 +99,7 @@ type = Corner;
 name = _corner.left.lowercase;
 options = 1;
 origin = (0,6);
-scale = (-1,1);
+scale = (-0.9,1);
 type = Corner;
 },
 {
@@ -397,7 +397,7 @@ hints = (
 {
 name = _corner.left.leg.lowercase;
 origin = (0,5);
-scale = (0.77,1);
+scale = (0.57,1);
 type = Corner;
 },
 {
@@ -411,13 +411,13 @@ type = Corner;
 name = _corner.left.lowercase;
 options = 1;
 origin = (0,6);
-scale = (-0.58,1);
+scale = (-0.48,1);
 type = Corner;
 },
 {
 name = _corner.left.leg.lowercase;
 origin = (1,5);
-scale = (0.73,1);
+scale = (0.63,1);
 type = Corner;
 },
 {
@@ -430,7 +430,7 @@ type = Corner;
 name = _corner.left.leg.lowercase;
 options = 1;
 origin = (0,2);
-scale = (-0.76,1);
+scale = (-0.65,1);
 type = Corner;
 }
 );
@@ -722,7 +722,7 @@ type = Corner;
 name = _corner.left.leg.lowercase;
 options = 1;
 origin = (0,2);
-scale = (-1,1);
+scale = (-0.9,1);
 type = Corner;
 },
 {
@@ -734,7 +734,7 @@ type = Corner;
 name = _corner.left.lowercase;
 options = 1;
 origin = (0,6);
-scale = (-1,1);
+scale = (-0.9,1);
 type = Corner;
 },
 {
@@ -894,13 +894,13 @@ type = Corner;
 name = _corner.left.lowercase;
 options = 1;
 origin = (0,6);
-scale = (-0.72,1);
+scale = (-0.6,1);
 type = Corner;
 },
 {
 name = _corner.left.leg.lowercase;
 origin = (1,5);
-scale = (0.69,1);
+scale = (0.63,1);
 type = Corner;
 },
 {

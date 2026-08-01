@@ -930,7 +930,7 @@ type = Corner;
 }
 );
 layerId = m006;
-metricRight = "=n-4";
+metricRight = "=n+4";
 shapes = (
 {
 closed = 1;
@@ -994,7 +994,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 600;
+width = 608;
 }
 );
 metricLeft = "=o";
