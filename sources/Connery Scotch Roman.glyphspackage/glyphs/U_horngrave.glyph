@@ -94,11 +94,11 @@ width = 806;
 background = {
 shapes = (
 {
-pos = (2908,0);
+pos = (2920,0);
 ref = Uhorn;
 },
 {
-pos = (3210,194);
+pos = (3222,194);
 ref = gravecomb;
 }
 );
@@ -222,11 +222,11 @@ width = 809;
 background = {
 shapes = (
 {
-pos = (4880,0);
+pos = (4900,0);
 ref = Uhorn;
 },
 {
-pos = (5182,194);
+pos = (5202,194);
 ref = gravecomb;
 }
 );
