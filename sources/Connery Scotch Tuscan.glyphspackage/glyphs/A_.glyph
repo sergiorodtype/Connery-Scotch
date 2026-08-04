@@ -443,14 +443,14 @@ type = Corner;
 {
 name = _corner.left.leg.uppercase;
 origin = (0,3);
-scale = (1.2,1);
+scale = (1.1,1);
 type = Corner;
 },
 {
 name = _corner.left.leg.uppercase;
 options = 1;
 origin = (0,4);
-scale = (-1.61,1);
+scale = (-1.31,1);
 type = Corner;
 },
 {
@@ -464,13 +464,13 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(115,0,l),
+(135,0,l),
 (329,521,l),
 (289,521,l),
 (482,0,l),
 (732,0,l),
 (444,683,l),
-(331,683,l),
+(321,683,l),
 (19,0,l)
 );
 },
@@ -478,8 +478,8 @@ nodes = (
 closed = 1;
 nodes = (
 (443,244,l),
-(443,302,l),
-(196,302,l),
+(443,322,l),
+(196,322,l),
 (180,244,l)
 );
 }

@@ -354,7 +354,7 @@ alignment = -1;
 ref = u;
 },
 {
-pos = (595,0);
+pos = (605,0);
 ref = horncomb;
 }
 );
@@ -374,7 +374,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 747;
+width = 765;
 }
 );
 metricRight = "=u+19";

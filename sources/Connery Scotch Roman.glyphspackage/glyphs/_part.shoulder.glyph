@@ -382,14 +382,14 @@ hints = (
 name = _corner.left.lowercase;
 options = 2;
 origin = (0,0);
-scale = (-0.9,1);
+scale = (-0.94,1);
 type = Corner;
 },
 {
 name = _corner.left.lowercase;
 options = 2;
 origin = (0,17);
-scale = (0.67,1);
+scale = (0.64,1);
 type = Corner;
 }
 );
@@ -438,7 +438,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 433;
+width = 437;
 },
 {
 anchors = (

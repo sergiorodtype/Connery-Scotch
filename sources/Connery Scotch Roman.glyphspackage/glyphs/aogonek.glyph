@@ -222,7 +222,7 @@ shapes = (
 ref = a;
 },
 {
-pos = (315,0);
+pos = (325,0);
 ref = ogonekcomb;
 }
 );
@@ -242,7 +242,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 598;
+width = 616;
 }
 );
 unicode = 261;

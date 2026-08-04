@@ -222,7 +222,7 @@ shapes = (
 ref = a;
 },
 {
-pos = (147,0);
+pos = (157,0);
 ref = circumflexcomb_tildecomb;
 }
 );
@@ -242,7 +242,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 598;
+width = 616;
 }
 );
 unicode = 7851;

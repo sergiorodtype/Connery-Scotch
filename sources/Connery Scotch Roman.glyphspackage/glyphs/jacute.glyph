@@ -6,12 +6,12 @@ layers = (
 background = {
 shapes = (
 {
-pos = (15680,0);
+pos = (16000,0);
 ref = jdotless;
 },
 {
 alignment = 1;
-pos = (15769,0);
+pos = (16089,0);
 ref = acute;
 }
 );
@@ -49,11 +49,11 @@ width = 253;
 background = {
 shapes = (
 {
-pos = (13720,0);
+pos = (14000,0);
 ref = jdotless;
 },
 {
-pos = (13806,0);
+pos = (14086,0);
 ref = acute;
 }
 );
@@ -131,11 +131,11 @@ width = 410;
 background = {
 shapes = (
 {
-pos = (16170,0);
+pos = (16500,0);
 ref = jdotless;
 },
 {
-pos = (16265,0);
+pos = (16595,0);
 ref = acute;
 }
 );
@@ -172,11 +172,11 @@ width = 256;
 background = {
 shapes = (
 {
-pos = (19110,0);
+pos = (19500,0);
 ref = jdotless;
 },
 {
-pos = (19210,0);
+pos = (19600,0);
 ref = acute;
 }
 );
@@ -228,7 +228,7 @@ shapes = (
 ref = jdotless;
 },
 {
-pos = (126,0);
+pos = (136,0);
 ref = acute;
 }
 );
@@ -248,7 +248,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 390;
+width = 408;
 }
 );
 metricLeft = j;
