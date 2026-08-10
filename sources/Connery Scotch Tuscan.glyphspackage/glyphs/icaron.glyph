@@ -1,89 +1,8 @@
 {
-color = 4;
 glyphname = icaron;
 kernLeft = i;
 kernRight = i;
 layers = (
-{
-background = {
-shapes = (
-{
-ref = idotless;
-},
-{
-pos = (12,0);
-ref = caroncomb;
-}
-);
-};
-layerId = master01;
-shapes = (
-{
-ref = idotless;
-},
-{
-pos = (10,0);
-ref = caroncomb;
-}
-);
-userData = {
-com.hugojourdan.ColorFlow = {
-"0" = 0;
-"1" = 0;
-"10" = 0;
-"11" = 0;
-"2" = 0;
-"3" = 0;
-"4" = 0;
-"5" = 0;
-"6" = 0;
-"7" = 0;
-"8" = 0;
-"9" = 0;
-};
-};
-width = 297;
-},
-{
-background = {
-shapes = (
-{
-ref = idotless;
-},
-{
-pos = (27,0);
-ref = caroncomb;
-}
-);
-};
-layerId = "46DCCA9C-8ACC-4B7E-AA11-BF84ACA4CBBA";
-shapes = (
-{
-ref = idotless;
-},
-{
-pos = (31,0);
-ref = caroncomb;
-}
-);
-userData = {
-com.hugojourdan.ColorFlow = {
-"0" = 0;
-"1" = 0;
-"10" = 0;
-"11" = 0;
-"2" = 0;
-"3" = 0;
-"4" = 0;
-"5" = 0;
-"6" = 0;
-"7" = 0;
-"8" = 0;
-"9" = 0;
-};
-};
-width = 277;
-},
 {
 background = {
 shapes = (
@@ -102,7 +21,7 @@ shapes = (
 ref = idotless;
 },
 {
-pos = (45,0);
+pos = (65,0);
 ref = caroncomb;
 }
 );
@@ -122,127 +41,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 379;
-},
-{
-background = {
-shapes = (
-{
-ref = idotless;
-},
-{
-pos = (27,0);
-ref = caroncomb;
-}
-);
-};
-layerId = m004;
-shapes = (
-{
-ref = idotless;
-},
-{
-pos = (32,0);
-ref = caroncomb;
-}
-);
-userData = {
-com.hugojourdan.ColorFlow = {
-"0" = 0;
-"1" = 0;
-"10" = 0;
-"11" = 0;
-"2" = 0;
-"3" = 0;
-"4" = 0;
-"5" = 0;
-"6" = 0;
-"7" = 0;
-"8" = 0;
-"9" = 0;
-};
-};
-width = 271;
-},
-{
-background = {
-shapes = (
-{
-ref = idotless;
-},
-{
-pos = (22,0);
-ref = caroncomb;
-}
-);
-};
-layerId = m005;
-shapes = (
-{
-ref = idotless;
-},
-{
-pos = (20,0);
-ref = caroncomb;
-}
-);
-userData = {
-com.hugojourdan.ColorFlow = {
-"0" = 0;
-"1" = 0;
-"10" = 0;
-"11" = 0;
-"2" = 0;
-"3" = 0;
-"4" = 0;
-"5" = 0;
-"6" = 0;
-"7" = 0;
-"8" = 0;
-"9" = 0;
-};
-};
-width = 297;
-},
-{
-background = {
-shapes = (
-{
-ref = idotless;
-},
-{
-pos = (64,0);
-ref = caroncomb;
-}
-);
-};
-layerId = m006;
-shapes = (
-{
-ref = idotless;
-},
-{
-pos = (60,0);
-ref = caroncomb;
-}
-);
-userData = {
-com.hugojourdan.ColorFlow = {
-"0" = 0;
-"1" = 0;
-"10" = 0;
-"11" = 0;
-"2" = 0;
-"3" = 0;
-"4" = 0;
-"5" = 0;
-"6" = 0;
-"7" = 0;
-"8" = 0;
-"9" = 0;
-};
-};
-width = 400;
+width = 419;
 }
 );
 unicode = 464;

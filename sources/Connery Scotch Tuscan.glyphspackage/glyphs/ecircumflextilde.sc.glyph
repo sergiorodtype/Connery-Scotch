@@ -1,89 +1,8 @@
 {
-color = 4;
 glyphname = ecircumflextilde.sc;
 kernLeft = e.sc;
 kernRight = e.sc;
 layers = (
-{
-background = {
-shapes = (
-{
-ref = e.sc;
-},
-{
-pos = (183,45);
-ref = circumflexc_tilde.sc;
-}
-);
-};
-layerId = "46DCCA9C-8ACC-4B7E-AA11-BF84ACA4CBBA";
-shapes = (
-{
-ref = e.sc;
-},
-{
-pos = (208,46);
-ref = circumflexc_tilde.sc;
-}
-);
-userData = {
-com.hugojourdan.ColorFlow = {
-"0" = 0;
-"1" = 0;
-"10" = 0;
-"11" = 0;
-"2" = 0;
-"3" = 0;
-"4" = 0;
-"5" = 0;
-"6" = 0;
-"7" = 0;
-"8" = 0;
-"9" = 0;
-};
-};
-width = 567;
-},
-{
-background = {
-shapes = (
-{
-ref = e.sc;
-},
-{
-pos = (186,46);
-ref = circumflexc_tilde.sc;
-}
-);
-};
-layerId = master01;
-shapes = (
-{
-ref = e.sc;
-},
-{
-pos = (208,46);
-ref = circumflexc_tilde.sc;
-}
-);
-userData = {
-com.hugojourdan.ColorFlow = {
-"0" = 0;
-"1" = 0;
-"10" = 0;
-"11" = 0;
-"2" = 0;
-"3" = 0;
-"4" = 0;
-"5" = 0;
-"6" = 0;
-"7" = 0;
-"8" = 0;
-"9" = 0;
-};
-};
-width = 578;
-},
 {
 background = {
 shapes = (
@@ -102,7 +21,7 @@ shapes = (
 ref = e.sc;
 },
 {
-pos = (214,45);
+pos = (234,45);
 ref = circumflexc_tilde.sc;
 }
 );
@@ -122,127 +41,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 646;
-},
-{
-background = {
-shapes = (
-{
-ref = e.sc;
-},
-{
-pos = (187,46);
-ref = circumflexc_tilde.sc;
-}
-);
-};
-layerId = m004;
-shapes = (
-{
-ref = e.sc;
-},
-{
-pos = (210,46);
-ref = circumflexc_tilde.sc;
-}
-);
-userData = {
-com.hugojourdan.ColorFlow = {
-"0" = 0;
-"1" = 0;
-"10" = 0;
-"11" = 0;
-"2" = 0;
-"3" = 0;
-"4" = 0;
-"5" = 0;
-"6" = 0;
-"7" = 0;
-"8" = 0;
-"9" = 0;
-};
-};
-width = 570;
-},
-{
-background = {
-shapes = (
-{
-ref = e.sc;
-},
-{
-pos = (191,46);
-ref = circumflexc_tilde.sc;
-}
-);
-};
-layerId = m005;
-shapes = (
-{
-ref = e.sc;
-},
-{
-pos = (208,46);
-ref = circumflexc_tilde.sc;
-}
-);
-userData = {
-com.hugojourdan.ColorFlow = {
-"0" = 0;
-"1" = 0;
-"10" = 0;
-"11" = 0;
-"2" = 0;
-"3" = 0;
-"4" = 0;
-"5" = 0;
-"6" = 0;
-"7" = 0;
-"8" = 0;
-"9" = 0;
-};
-};
-width = 576;
-},
-{
-background = {
-shapes = (
-{
-ref = e.sc;
-},
-{
-pos = (217,46);
-ref = circumflexc_tilde.sc;
-}
-);
-};
-layerId = m006;
-shapes = (
-{
-ref = e.sc;
-},
-{
-pos = (234,46);
-ref = circumflexc_tilde.sc;
-}
-);
-userData = {
-com.hugojourdan.ColorFlow = {
-"0" = 0;
-"1" = 0;
-"10" = 0;
-"11" = 0;
-"2" = 0;
-"3" = 0;
-"4" = 0;
-"5" = 0;
-"6" = 0;
-"7" = 0;
-"8" = 0;
-"9" = 0;
-};
-};
-width = 665;
+width = 666;
 }
 );
 }

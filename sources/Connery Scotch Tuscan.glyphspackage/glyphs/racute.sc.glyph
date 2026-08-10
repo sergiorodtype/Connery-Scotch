@@ -1,89 +1,8 @@
 {
-color = 4;
 glyphname = racute.sc;
 kernLeft = r.sc;
 kernRight = r.sc;
 layers = (
-{
-background = {
-shapes = (
-{
-ref = r.sc;
-},
-{
-pos = (199,45);
-ref = acutecomb.sc;
-}
-);
-};
-layerId = "46DCCA9C-8ACC-4B7E-AA11-BF84ACA4CBBA";
-shapes = (
-{
-ref = r.sc;
-},
-{
-pos = (226,46);
-ref = acutecomb.sc;
-}
-);
-userData = {
-com.hugojourdan.ColorFlow = {
-"0" = 0;
-"1" = 0;
-"10" = 0;
-"11" = 0;
-"2" = 0;
-"3" = 0;
-"4" = 0;
-"5" = 0;
-"6" = 0;
-"7" = 0;
-"8" = 0;
-"9" = 0;
-};
-};
-width = 636;
-},
-{
-background = {
-shapes = (
-{
-ref = r.sc;
-},
-{
-pos = (207,46);
-ref = acutecomb.sc;
-}
-);
-};
-layerId = master01;
-shapes = (
-{
-ref = r.sc;
-},
-{
-pos = (226,46);
-ref = acutecomb.sc;
-}
-);
-userData = {
-com.hugojourdan.ColorFlow = {
-"0" = 0;
-"1" = 0;
-"10" = 0;
-"11" = 0;
-"2" = 0;
-"3" = 0;
-"4" = 0;
-"5" = 0;
-"6" = 0;
-"7" = 0;
-"8" = 0;
-"9" = 0;
-};
-};
-width = 663;
-},
 {
 background = {
 shapes = (
@@ -102,7 +21,7 @@ shapes = (
 ref = r.sc;
 },
 {
-pos = (248,46);
+pos = (268,46);
 ref = acutecomb.sc;
 }
 );
@@ -122,127 +41,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 774;
-},
-{
-background = {
-shapes = (
-{
-ref = r.sc;
-},
-{
-pos = (207,46);
-ref = acutecomb.sc;
-}
-);
-};
-layerId = m004;
-shapes = (
-{
-ref = r.sc;
-},
-{
-pos = (231,46);
-ref = acutecomb.sc;
-}
-);
-userData = {
-com.hugojourdan.ColorFlow = {
-"0" = 0;
-"1" = 0;
-"10" = 0;
-"11" = 0;
-"2" = 0;
-"3" = 0;
-"4" = 0;
-"5" = 0;
-"6" = 0;
-"7" = 0;
-"8" = 0;
-"9" = 0;
-};
-};
-width = 637;
-},
-{
-background = {
-shapes = (
-{
-ref = r.sc;
-},
-{
-pos = (201,46);
-ref = acutecomb.sc;
-}
-);
-};
-layerId = m005;
-shapes = (
-{
-ref = r.sc;
-},
-{
-pos = (224,46);
-ref = acutecomb.sc;
-}
-);
-userData = {
-com.hugojourdan.ColorFlow = {
-"0" = 0;
-"1" = 0;
-"10" = 0;
-"11" = 0;
-"2" = 0;
-"3" = 0;
-"4" = 0;
-"5" = 0;
-"6" = 0;
-"7" = 0;
-"8" = 0;
-"9" = 0;
-};
-};
-width = 656;
-},
-{
-background = {
-shapes = (
-{
-ref = r.sc;
-},
-{
-pos = (246,46);
-ref = acutecomb.sc;
-}
-);
-};
-layerId = m006;
-shapes = (
-{
-ref = r.sc;
-},
-{
-pos = (296,46);
-ref = acutecomb.sc;
-}
-);
-userData = {
-com.hugojourdan.ColorFlow = {
-"0" = 0;
-"1" = 0;
-"10" = 0;
-"11" = 0;
-"2" = 0;
-"3" = 0;
-"4" = 0;
-"5" = 0;
-"6" = 0;
-"7" = 0;
-"8" = 0;
-"9" = 0;
-};
-};
-width = 776;
+width = 794;
 }
 );
 }

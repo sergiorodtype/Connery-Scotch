@@ -1,93 +1,8 @@
 {
-color = 4;
 glyphname = Ocircumflex;
 kernLeft = O;
 kernRight = O;
 layers = (
-{
-background = {
-shapes = (
-{
-ref = O;
-},
-{
-anchor = top;
-pos = (250,194);
-ref = circumflexcomb;
-}
-);
-};
-layerId = master01;
-shapes = (
-{
-ref = O;
-},
-{
-anchor = top;
-pos = (250,194);
-ref = circumflexcomb;
-}
-);
-userData = {
-com.hugojourdan.ColorFlow = {
-"0" = 0;
-"1" = 0;
-"10" = 0;
-"11" = 0;
-"2" = 0;
-"3" = 0;
-"4" = 0;
-"5" = 0;
-"6" = 0;
-"7" = 0;
-"8" = 0;
-"9" = 0;
-};
-};
-width = 710;
-},
-{
-background = {
-shapes = (
-{
-ref = O;
-},
-{
-anchor = top;
-pos = (255,194);
-ref = circumflexcomb;
-}
-);
-};
-layerId = "46DCCA9C-8ACC-4B7E-AA11-BF84ACA4CBBA";
-shapes = (
-{
-ref = O;
-},
-{
-anchor = top;
-pos = (255,194);
-ref = circumflexcomb;
-}
-);
-userData = {
-com.hugojourdan.ColorFlow = {
-"0" = 0;
-"1" = 0;
-"10" = 0;
-"11" = 0;
-"2" = 0;
-"3" = 0;
-"4" = 0;
-"5" = 0;
-"6" = 0;
-"7" = 0;
-"8" = 0;
-"9" = 0;
-};
-};
-width = 714;
-},
 {
 background = {
 shapes = (
@@ -108,7 +23,7 @@ ref = O;
 },
 {
 anchor = top;
-pos = (256,194);
+pos = (216,194);
 ref = circumflexcomb;
 }
 );
@@ -128,133 +43,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 773;
-},
-{
-background = {
-shapes = (
-{
-ref = O;
-},
-{
-anchor = top;
-pos = (255,194);
-ref = circumflexcomb;
-}
-);
-};
-layerId = m004;
-shapes = (
-{
-ref = O;
-},
-{
-anchor = top;
-pos = (255,194);
-ref = circumflexcomb;
-}
-);
-userData = {
-com.hugojourdan.ColorFlow = {
-"0" = 0;
-"1" = 0;
-"10" = 0;
-"11" = 0;
-"2" = 0;
-"3" = 0;
-"4" = 0;
-"5" = 0;
-"6" = 0;
-"7" = 0;
-"8" = 0;
-"9" = 0;
-};
-};
-width = 714;
-},
-{
-background = {
-shapes = (
-{
-ref = O;
-},
-{
-anchor = top;
-pos = (245,194);
-ref = circumflexcomb;
-}
-);
-};
-layerId = m005;
-shapes = (
-{
-ref = O;
-},
-{
-anchor = top;
-pos = (245,194);
-ref = circumflexcomb;
-}
-);
-userData = {
-com.hugojourdan.ColorFlow = {
-"0" = 0;
-"1" = 0;
-"10" = 0;
-"11" = 0;
-"2" = 0;
-"3" = 0;
-"4" = 0;
-"5" = 0;
-"6" = 0;
-"7" = 0;
-"8" = 0;
-"9" = 0;
-};
-};
-width = 710;
-},
-{
-background = {
-shapes = (
-{
-ref = O;
-},
-{
-anchor = top;
-pos = (258,194);
-ref = circumflexcomb;
-}
-);
-};
-layerId = m006;
-shapes = (
-{
-ref = O;
-},
-{
-anchor = top;
-pos = (258,194);
-ref = circumflexcomb;
-}
-);
-userData = {
-com.hugojourdan.ColorFlow = {
-"0" = 0;
-"1" = 0;
-"10" = 0;
-"11" = 0;
-"2" = 0;
-"3" = 0;
-"4" = 0;
-"5" = 0;
-"6" = 0;
-"7" = 0;
-"8" = 0;
-"9" = 0;
-};
-};
-width = 767;
+width = 693;
 }
 );
 unicode = 212;

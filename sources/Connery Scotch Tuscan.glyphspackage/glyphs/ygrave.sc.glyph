@@ -1,89 +1,8 @@
 {
-color = 4;
 glyphname = ygrave.sc;
 kernLeft = y.sc;
 kernRight = y.sc;
 layers = (
-{
-background = {
-shapes = (
-{
-ref = y.sc;
-},
-{
-pos = (208,45);
-ref = grave.sc;
-}
-);
-};
-layerId = "46DCCA9C-8ACC-4B7E-AA11-BF84ACA4CBBA";
-shapes = (
-{
-ref = y.sc;
-},
-{
-pos = (222,46);
-ref = grave.sc;
-}
-);
-userData = {
-com.hugojourdan.ColorFlow = {
-"0" = 0;
-"1" = 0;
-"10" = 0;
-"11" = 0;
-"2" = 0;
-"3" = 0;
-"4" = 0;
-"5" = 0;
-"6" = 0;
-"7" = 0;
-"8" = 0;
-"9" = 0;
-};
-};
-width = 534;
-},
-{
-background = {
-shapes = (
-{
-ref = y.sc;
-},
-{
-pos = (205,46);
-ref = grave.sc;
-}
-);
-};
-layerId = master01;
-shapes = (
-{
-ref = y.sc;
-},
-{
-pos = (227,46);
-ref = grave.sc;
-}
-);
-userData = {
-com.hugojourdan.ColorFlow = {
-"0" = 0;
-"1" = 0;
-"10" = 0;
-"11" = 0;
-"2" = 0;
-"3" = 0;
-"4" = 0;
-"5" = 0;
-"6" = 0;
-"7" = 0;
-"8" = 0;
-"9" = 0;
-};
-};
-width = 559;
-},
 {
 background = {
 shapes = (
@@ -102,7 +21,7 @@ shapes = (
 ref = y.sc;
 },
 {
-pos = (214,46);
+pos = (232,46);
 ref = grave.sc;
 }
 );
@@ -122,127 +41,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 536;
-},
-{
-background = {
-shapes = (
-{
-ref = y.sc;
-},
-{
-pos = (193,46);
-ref = grave.sc;
-}
-);
-};
-layerId = m004;
-shapes = (
-{
-ref = y.sc;
-},
-{
-pos = (219,46);
-ref = grave.sc;
-}
-);
-userData = {
-com.hugojourdan.ColorFlow = {
-"0" = 0;
-"1" = 0;
-"10" = 0;
-"11" = 0;
-"2" = 0;
-"3" = 0;
-"4" = 0;
-"5" = 0;
-"6" = 0;
-"7" = 0;
-"8" = 0;
-"9" = 0;
-};
-};
-width = 552;
-},
-{
-background = {
-shapes = (
-{
-ref = y.sc;
-},
-{
-pos = (202,46);
-ref = grave.sc;
-}
-);
-};
-layerId = m005;
-shapes = (
-{
-ref = y.sc;
-},
-{
-pos = (235,46);
-ref = grave.sc;
-}
-);
-userData = {
-com.hugojourdan.ColorFlow = {
-"0" = 0;
-"1" = 0;
-"10" = 0;
-"11" = 0;
-"2" = 0;
-"3" = 0;
-"4" = 0;
-"5" = 0;
-"6" = 0;
-"7" = 0;
-"8" = 0;
-"9" = 0;
-};
-};
-width = 584;
-},
-{
-background = {
-shapes = (
-{
-ref = y.sc;
-},
-{
-pos = (259,46);
-ref = grave.sc;
-}
-);
-};
-layerId = m006;
-shapes = (
-{
-ref = y.sc;
-},
-{
-pos = (259,46);
-ref = grave.sc;
-}
-);
-userData = {
-com.hugojourdan.ColorFlow = {
-"0" = 0;
-"1" = 0;
-"10" = 0;
-"11" = 0;
-"2" = 0;
-"3" = 0;
-"4" = 0;
-"5" = 0;
-"6" = 0;
-"7" = 0;
-"8" = 0;
-"9" = 0;
-};
-};
-width = 655;
+width = 574;
 }
 );
 }

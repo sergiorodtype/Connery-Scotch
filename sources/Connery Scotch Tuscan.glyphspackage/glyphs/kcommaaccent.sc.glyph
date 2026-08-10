@@ -1,89 +1,8 @@
 {
-color = 4;
 glyphname = kcommaaccent.sc;
 kernLeft = k.sc;
 kernRight = k.sc;
 layers = (
-{
-background = {
-shapes = (
-{
-ref = k.sc;
-},
-{
-pos = (226,0);
-ref = commaaccentcomb;
-}
-);
-};
-layerId = "46DCCA9C-8ACC-4B7E-AA11-BF84ACA4CBBA";
-shapes = (
-{
-ref = k.sc;
-},
-{
-pos = (261,0);
-ref = commaaccentcomb;
-}
-);
-userData = {
-com.hugojourdan.ColorFlow = {
-"0" = 0;
-"1" = 0;
-"10" = 0;
-"11" = 0;
-"2" = 0;
-"3" = 0;
-"4" = 0;
-"5" = 0;
-"6" = 0;
-"7" = 0;
-"8" = 0;
-"9" = 0;
-};
-};
-width = 609;
-},
-{
-background = {
-shapes = (
-{
-ref = k.sc;
-},
-{
-pos = (239,0);
-ref = commaaccentcomb;
-}
-);
-};
-layerId = master01;
-shapes = (
-{
-ref = k.sc;
-},
-{
-pos = (270,0);
-ref = commaaccentcomb;
-}
-);
-userData = {
-com.hugojourdan.ColorFlow = {
-"0" = 0;
-"1" = 0;
-"10" = 0;
-"11" = 0;
-"2" = 0;
-"3" = 0;
-"4" = 0;
-"5" = 0;
-"6" = 0;
-"7" = 0;
-"8" = 0;
-"9" = 0;
-};
-};
-width = 631;
-},
 {
 background = {
 shapes = (
@@ -97,126 +16,6 @@ ref = commaaccentcomb;
 );
 };
 layerId = "59504889-CB00-402A-85FD-B384B1F06D0E";
-shapes = (
-{
-ref = k.sc;
-},
-{
-pos = (316,0);
-ref = commaaccentcomb;
-}
-);
-userData = {
-com.hugojourdan.ColorFlow = {
-"0" = 0;
-"1" = 0;
-"10" = 0;
-"11" = 0;
-"2" = 0;
-"3" = 0;
-"4" = 0;
-"5" = 0;
-"6" = 0;
-"7" = 0;
-"8" = 0;
-"9" = 0;
-};
-};
-width = 701;
-},
-{
-background = {
-shapes = (
-{
-ref = k.sc;
-},
-{
-pos = (227,0);
-ref = commaaccentcomb;
-}
-);
-};
-layerId = m004;
-shapes = (
-{
-ref = k.sc;
-},
-{
-pos = (264,0);
-ref = commaaccentcomb;
-}
-);
-userData = {
-com.hugojourdan.ColorFlow = {
-"0" = 0;
-"1" = 0;
-"10" = 0;
-"11" = 0;
-"2" = 0;
-"3" = 0;
-"4" = 0;
-"5" = 0;
-"6" = 0;
-"7" = 0;
-"8" = 0;
-"9" = 0;
-};
-};
-width = 610;
-},
-{
-background = {
-shapes = (
-{
-ref = k.sc;
-},
-{
-pos = (238,0);
-ref = commaaccentcomb;
-}
-);
-};
-layerId = m005;
-shapes = (
-{
-ref = k.sc;
-},
-{
-pos = (272,0);
-ref = commaaccentcomb;
-}
-);
-userData = {
-com.hugojourdan.ColorFlow = {
-"0" = 0;
-"1" = 0;
-"10" = 0;
-"11" = 0;
-"2" = 0;
-"3" = 0;
-"4" = 0;
-"5" = 0;
-"6" = 0;
-"7" = 0;
-"8" = 0;
-"9" = 0;
-};
-};
-width = 629;
-},
-{
-background = {
-shapes = (
-{
-ref = k.sc;
-},
-{
-pos = (302,0);
-ref = commaaccentcomb;
-}
-);
-};
-layerId = m006;
 shapes = (
 {
 ref = k.sc;
@@ -242,7 +41,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 790;
+width = 741;
 }
 );
 }

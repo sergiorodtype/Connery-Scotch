@@ -1,89 +1,8 @@
 {
-color = 4;
 glyphname = eogonek.sc;
 kernLeft = e.sc;
 kernRight = e.sc;
 layers = (
-{
-background = {
-shapes = (
-{
-ref = e.sc;
-},
-{
-pos = (350,0);
-ref = ogonek.sc;
-}
-);
-};
-layerId = "46DCCA9C-8ACC-4B7E-AA11-BF84ACA4CBBA";
-shapes = (
-{
-ref = e.sc;
-},
-{
-pos = (374,0);
-ref = ogonek.sc;
-}
-);
-userData = {
-com.hugojourdan.ColorFlow = {
-"0" = 0;
-"1" = 0;
-"10" = 0;
-"11" = 0;
-"2" = 0;
-"3" = 0;
-"4" = 0;
-"5" = 0;
-"6" = 0;
-"7" = 0;
-"8" = 0;
-"9" = 0;
-};
-};
-width = 567;
-},
-{
-background = {
-shapes = (
-{
-ref = e.sc;
-},
-{
-pos = (371,0);
-ref = ogonek.sc;
-}
-);
-};
-layerId = master01;
-shapes = (
-{
-ref = e.sc;
-},
-{
-pos = (389,0);
-ref = ogonek.sc;
-}
-);
-userData = {
-com.hugojourdan.ColorFlow = {
-"0" = 0;
-"1" = 0;
-"10" = 0;
-"11" = 0;
-"2" = 0;
-"3" = 0;
-"4" = 0;
-"5" = 0;
-"6" = 0;
-"7" = 0;
-"8" = 0;
-"9" = 0;
-};
-};
-width = 578;
-},
 {
 background = {
 shapes = (
@@ -102,7 +21,7 @@ shapes = (
 ref = e.sc;
 },
 {
-pos = (438,0);
+pos = (458,0);
 ref = ogonek.sc;
 }
 );
@@ -122,127 +41,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 646;
-},
-{
-background = {
-shapes = (
-{
-ref = e.sc;
-},
-{
-pos = (354,0);
-ref = ogonek.sc;
-}
-);
-};
-layerId = m004;
-shapes = (
-{
-ref = e.sc;
-},
-{
-pos = (377,0);
-ref = ogonek.sc;
-}
-);
-userData = {
-com.hugojourdan.ColorFlow = {
-"0" = 0;
-"1" = 0;
-"10" = 0;
-"11" = 0;
-"2" = 0;
-"3" = 0;
-"4" = 0;
-"5" = 0;
-"6" = 0;
-"7" = 0;
-"8" = 0;
-"9" = 0;
-};
-};
-width = 570;
-},
-{
-background = {
-shapes = (
-{
-ref = e.sc;
-},
-{
-pos = (370,0);
-ref = ogonek.sc;
-}
-);
-};
-layerId = m005;
-shapes = (
-{
-ref = e.sc;
-},
-{
-pos = (387,0);
-ref = ogonek.sc;
-}
-);
-userData = {
-com.hugojourdan.ColorFlow = {
-"0" = 0;
-"1" = 0;
-"10" = 0;
-"11" = 0;
-"2" = 0;
-"3" = 0;
-"4" = 0;
-"5" = 0;
-"6" = 0;
-"7" = 0;
-"8" = 0;
-"9" = 0;
-};
-};
-width = 576;
-},
-{
-background = {
-shapes = (
-{
-ref = e.sc;
-},
-{
-pos = (439,0);
-ref = ogonek.sc;
-}
-);
-};
-layerId = m006;
-shapes = (
-{
-ref = e.sc;
-},
-{
-pos = (457,0);
-ref = ogonek.sc;
-}
-);
-userData = {
-com.hugojourdan.ColorFlow = {
-"0" = 0;
-"1" = 0;
-"10" = 0;
-"11" = 0;
-"2" = 0;
-"3" = 0;
-"4" = 0;
-"5" = 0;
-"6" = 0;
-"7" = 0;
-"8" = 0;
-"9" = 0;
-};
-};
-width = 665;
+width = 666;
 }
 );
 }

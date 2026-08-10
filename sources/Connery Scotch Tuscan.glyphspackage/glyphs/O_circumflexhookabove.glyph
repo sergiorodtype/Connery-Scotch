@@ -1,89 +1,8 @@
 {
-color = 4;
 glyphname = Ocircumflexhookabove;
 kernLeft = O;
 kernRight = O;
 layers = (
-{
-background = {
-shapes = (
-{
-ref = O;
-},
-{
-pos = (255,194);
-ref = circumflexcomb_hookabovecomb;
-}
-);
-};
-layerId = "46DCCA9C-8ACC-4B7E-AA11-BF84ACA4CBBA";
-shapes = (
-{
-ref = O;
-},
-{
-pos = (255,194);
-ref = circumflexcomb_hookabovecomb;
-}
-);
-userData = {
-com.hugojourdan.ColorFlow = {
-"0" = 0;
-"1" = 0;
-"10" = 0;
-"11" = 0;
-"2" = 0;
-"3" = 0;
-"4" = 0;
-"5" = 0;
-"6" = 0;
-"7" = 0;
-"8" = 0;
-"9" = 0;
-};
-};
-width = 714;
-},
-{
-background = {
-shapes = (
-{
-ref = O;
-},
-{
-pos = (250,194);
-ref = circumflexcomb_hookabovecomb;
-}
-);
-};
-layerId = master01;
-shapes = (
-{
-ref = O;
-},
-{
-pos = (250,194);
-ref = circumflexcomb_hookabovecomb;
-}
-);
-userData = {
-com.hugojourdan.ColorFlow = {
-"0" = 0;
-"1" = 0;
-"10" = 0;
-"11" = 0;
-"2" = 0;
-"3" = 0;
-"4" = 0;
-"5" = 0;
-"6" = 0;
-"7" = 0;
-"8" = 0;
-"9" = 0;
-};
-};
-width = 710;
-},
 {
 background = {
 shapes = (
@@ -102,7 +21,7 @@ shapes = (
 ref = O;
 },
 {
-pos = (256,194);
+pos = (216,194);
 ref = circumflexcomb_hookabovecomb;
 }
 );
@@ -122,127 +41,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 773;
-},
-{
-background = {
-shapes = (
-{
-ref = O;
-},
-{
-pos = (255,194);
-ref = circumflexcomb_hookabovecomb;
-}
-);
-};
-layerId = m004;
-shapes = (
-{
-ref = O;
-},
-{
-pos = (255,194);
-ref = circumflexcomb_hookabovecomb;
-}
-);
-userData = {
-com.hugojourdan.ColorFlow = {
-"0" = 0;
-"1" = 0;
-"10" = 0;
-"11" = 0;
-"2" = 0;
-"3" = 0;
-"4" = 0;
-"5" = 0;
-"6" = 0;
-"7" = 0;
-"8" = 0;
-"9" = 0;
-};
-};
-width = 714;
-},
-{
-background = {
-shapes = (
-{
-ref = O;
-},
-{
-pos = (245,194);
-ref = circumflexcomb_hookabovecomb;
-}
-);
-};
-layerId = m005;
-shapes = (
-{
-ref = O;
-},
-{
-pos = (245,194);
-ref = circumflexcomb_hookabovecomb;
-}
-);
-userData = {
-com.hugojourdan.ColorFlow = {
-"0" = 0;
-"1" = 0;
-"10" = 0;
-"11" = 0;
-"2" = 0;
-"3" = 0;
-"4" = 0;
-"5" = 0;
-"6" = 0;
-"7" = 0;
-"8" = 0;
-"9" = 0;
-};
-};
-width = 710;
-},
-{
-background = {
-shapes = (
-{
-ref = O;
-},
-{
-pos = (253,194);
-ref = circumflexcomb_hookabovecomb;
-}
-);
-};
-layerId = m006;
-shapes = (
-{
-ref = O;
-},
-{
-pos = (253,194);
-ref = circumflexcomb_hookabovecomb;
-}
-);
-userData = {
-com.hugojourdan.ColorFlow = {
-"0" = 0;
-"1" = 0;
-"10" = 0;
-"11" = 0;
-"2" = 0;
-"3" = 0;
-"4" = 0;
-"5" = 0;
-"6" = 0;
-"7" = 0;
-"8" = 0;
-"9" = 0;
-};
-};
-width = 767;
+width = 693;
 }
 );
 unicode = 7892;

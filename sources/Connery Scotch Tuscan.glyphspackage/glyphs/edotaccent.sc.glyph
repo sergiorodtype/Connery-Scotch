@@ -1,89 +1,8 @@
 {
-color = 4;
 glyphname = edotaccent.sc;
 kernLeft = e.sc;
 kernRight = e.sc;
 layers = (
-{
-background = {
-shapes = (
-{
-ref = e.sc;
-},
-{
-pos = (244,45);
-ref = dotaccent.sc;
-}
-);
-};
-layerId = "46DCCA9C-8ACC-4B7E-AA11-BF84ACA4CBBA";
-shapes = (
-{
-ref = e.sc;
-},
-{
-pos = (269,46);
-ref = dotaccent.sc;
-}
-);
-userData = {
-com.hugojourdan.ColorFlow = {
-"0" = 0;
-"1" = 0;
-"10" = 0;
-"11" = 0;
-"2" = 0;
-"3" = 0;
-"4" = 0;
-"5" = 0;
-"6" = 0;
-"7" = 0;
-"8" = 0;
-"9" = 0;
-};
-};
-width = 567;
-},
-{
-background = {
-shapes = (
-{
-ref = e.sc;
-},
-{
-pos = (247,53);
-ref = dotaccent.sc;
-}
-);
-};
-layerId = master01;
-shapes = (
-{
-ref = e.sc;
-},
-{
-pos = (269,53);
-ref = dotaccent.sc;
-}
-);
-userData = {
-com.hugojourdan.ColorFlow = {
-"0" = 0;
-"1" = 0;
-"10" = 0;
-"11" = 0;
-"2" = 0;
-"3" = 0;
-"4" = 0;
-"5" = 0;
-"6" = 0;
-"7" = 0;
-"8" = 0;
-"9" = 0;
-};
-};
-width = 578;
-},
 {
 background = {
 shapes = (
@@ -102,7 +21,7 @@ shapes = (
 ref = e.sc;
 },
 {
-pos = (267,45);
+pos = (287,45);
 ref = dotaccent.sc;
 }
 );
@@ -122,127 +41,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 646;
-},
-{
-background = {
-shapes = (
-{
-ref = e.sc;
-},
-{
-pos = (248,46);
-ref = dotaccent.sc;
-}
-);
-};
-layerId = m004;
-shapes = (
-{
-ref = e.sc;
-},
-{
-pos = (271,46);
-ref = dotaccent.sc;
-}
-);
-userData = {
-com.hugojourdan.ColorFlow = {
-"0" = 0;
-"1" = 0;
-"10" = 0;
-"11" = 0;
-"2" = 0;
-"3" = 0;
-"4" = 0;
-"5" = 0;
-"6" = 0;
-"7" = 0;
-"8" = 0;
-"9" = 0;
-};
-};
-width = 570;
-},
-{
-background = {
-shapes = (
-{
-ref = e.sc;
-},
-{
-pos = (252,53);
-ref = dotaccent.sc;
-}
-);
-};
-layerId = m005;
-shapes = (
-{
-ref = e.sc;
-},
-{
-pos = (269,53);
-ref = dotaccent.sc;
-}
-);
-userData = {
-com.hugojourdan.ColorFlow = {
-"0" = 0;
-"1" = 0;
-"10" = 0;
-"11" = 0;
-"2" = 0;
-"3" = 0;
-"4" = 0;
-"5" = 0;
-"6" = 0;
-"7" = 0;
-"8" = 0;
-"9" = 0;
-};
-};
-width = 576;
-},
-{
-background = {
-shapes = (
-{
-ref = e.sc;
-},
-{
-pos = (269,46);
-ref = dotaccent.sc;
-}
-);
-};
-layerId = m006;
-shapes = (
-{
-ref = e.sc;
-},
-{
-pos = (286,46);
-ref = dotaccent.sc;
-}
-);
-userData = {
-com.hugojourdan.ColorFlow = {
-"0" = 0;
-"1" = 0;
-"10" = 0;
-"11" = 0;
-"2" = 0;
-"3" = 0;
-"4" = 0;
-"5" = 0;
-"6" = 0;
-"7" = 0;
-"8" = 0;
-"9" = 0;
-};
-};
-width = 665;
+width = 666;
 }
 );
 }

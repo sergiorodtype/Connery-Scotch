@@ -1,89 +1,8 @@
 {
-color = 4;
 glyphname = Ohorn;
 kernLeft = O;
 kernRight = O;
 layers = (
-{
-background = {
-shapes = (
-{
-ref = O;
-},
-{
-pos = (559,122);
-ref = horncomb;
-}
-);
-};
-layerId = master01;
-shapes = (
-{
-ref = O;
-},
-{
-pos = (559,122);
-ref = horncomb;
-}
-);
-userData = {
-com.hugojourdan.ColorFlow = {
-"0" = 0;
-"1" = 0;
-"10" = 0;
-"11" = 0;
-"2" = 0;
-"3" = 0;
-"4" = 0;
-"5" = 0;
-"6" = 0;
-"7" = 0;
-"8" = 0;
-"9" = 0;
-};
-};
-width = 710;
-},
-{
-background = {
-shapes = (
-{
-ref = O;
-},
-{
-pos = (556,122);
-ref = horncomb;
-}
-);
-};
-layerId = "46DCCA9C-8ACC-4B7E-AA11-BF84ACA4CBBA";
-shapes = (
-{
-ref = O;
-},
-{
-pos = (556,122);
-ref = horncomb;
-}
-);
-userData = {
-com.hugojourdan.ColorFlow = {
-"0" = 0;
-"1" = 0;
-"10" = 0;
-"11" = 0;
-"2" = 0;
-"3" = 0;
-"4" = 0;
-"5" = 0;
-"6" = 0;
-"7" = 0;
-"8" = 0;
-"9" = 0;
-};
-};
-width = 714;
-},
 {
 background = {
 shapes = (
@@ -102,7 +21,7 @@ shapes = (
 ref = O;
 },
 {
-pos = (616,122);
+pos = (576,122);
 ref = horncomb;
 }
 );
@@ -122,127 +41,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 773;
-},
-{
-background = {
-shapes = (
-{
-ref = O;
-},
-{
-pos = (556,122);
-ref = horncomb;
-}
-);
-};
-layerId = m004;
-shapes = (
-{
-ref = O;
-},
-{
-pos = (556,122);
-ref = horncomb;
-}
-);
-userData = {
-com.hugojourdan.ColorFlow = {
-"0" = 0;
-"1" = 0;
-"10" = 0;
-"11" = 0;
-"2" = 0;
-"3" = 0;
-"4" = 0;
-"5" = 0;
-"6" = 0;
-"7" = 0;
-"8" = 0;
-"9" = 0;
-};
-};
-width = 714;
-},
-{
-background = {
-shapes = (
-{
-ref = O;
-},
-{
-pos = (559,122);
-ref = horncomb;
-}
-);
-};
-layerId = m005;
-shapes = (
-{
-ref = O;
-},
-{
-pos = (559,122);
-ref = horncomb;
-}
-);
-userData = {
-com.hugojourdan.ColorFlow = {
-"0" = 0;
-"1" = 0;
-"10" = 0;
-"11" = 0;
-"2" = 0;
-"3" = 0;
-"4" = 0;
-"5" = 0;
-"6" = 0;
-"7" = 0;
-"8" = 0;
-"9" = 0;
-};
-};
-width = 710;
-},
-{
-background = {
-shapes = (
-{
-ref = O;
-},
-{
-pos = (613,122);
-ref = horncomb;
-}
-);
-};
-layerId = m006;
-shapes = (
-{
-ref = O;
-},
-{
-pos = (613,122);
-ref = horncomb;
-}
-);
-userData = {
-com.hugojourdan.ColorFlow = {
-"0" = 0;
-"1" = 0;
-"10" = 0;
-"11" = 0;
-"2" = 0;
-"3" = 0;
-"4" = 0;
-"5" = 0;
-"6" = 0;
-"7" = 0;
-"8" = 0;
-"9" = 0;
-};
-};
-width = 767;
+width = 693;
 }
 );
 unicode = 416;

@@ -1,89 +1,8 @@
 {
-color = 4;
 glyphname = Omacron;
 kernLeft = O;
 kernRight = O;
 layers = (
-{
-background = {
-shapes = (
-{
-ref = O;
-},
-{
-pos = (263,194);
-ref = macroncomb;
-}
-);
-};
-layerId = master01;
-shapes = (
-{
-ref = O;
-},
-{
-pos = (263,194);
-ref = macroncomb;
-}
-);
-userData = {
-com.hugojourdan.ColorFlow = {
-"0" = 0;
-"1" = 0;
-"10" = 0;
-"11" = 0;
-"2" = 0;
-"3" = 0;
-"4" = 0;
-"5" = 0;
-"6" = 0;
-"7" = 0;
-"8" = 0;
-"9" = 0;
-};
-};
-width = 710;
-},
-{
-background = {
-shapes = (
-{
-ref = O;
-},
-{
-pos = (259,194);
-ref = macroncomb;
-}
-);
-};
-layerId = "46DCCA9C-8ACC-4B7E-AA11-BF84ACA4CBBA";
-shapes = (
-{
-ref = O;
-},
-{
-pos = (259,194);
-ref = macroncomb;
-}
-);
-userData = {
-com.hugojourdan.ColorFlow = {
-"0" = 0;
-"1" = 0;
-"10" = 0;
-"11" = 0;
-"2" = 0;
-"3" = 0;
-"4" = 0;
-"5" = 0;
-"6" = 0;
-"7" = 0;
-"8" = 0;
-"9" = 0;
-};
-};
-width = 714;
-},
 {
 background = {
 shapes = (
@@ -102,7 +21,7 @@ shapes = (
 ref = O;
 },
 {
-pos = (273,194);
+pos = (233,194);
 ref = macroncomb;
 }
 );
@@ -122,127 +41,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 773;
-},
-{
-background = {
-shapes = (
-{
-ref = O;
-},
-{
-pos = (259,194);
-ref = macroncomb;
-}
-);
-};
-layerId = m004;
-shapes = (
-{
-ref = O;
-},
-{
-pos = (259,194);
-ref = macroncomb;
-}
-);
-userData = {
-com.hugojourdan.ColorFlow = {
-"0" = 0;
-"1" = 0;
-"10" = 0;
-"11" = 0;
-"2" = 0;
-"3" = 0;
-"4" = 0;
-"5" = 0;
-"6" = 0;
-"7" = 0;
-"8" = 0;
-"9" = 0;
-};
-};
-width = 714;
-},
-{
-background = {
-shapes = (
-{
-ref = O;
-},
-{
-pos = (258,194);
-ref = macroncomb;
-}
-);
-};
-layerId = m005;
-shapes = (
-{
-ref = O;
-},
-{
-pos = (258,194);
-ref = macroncomb;
-}
-);
-userData = {
-com.hugojourdan.ColorFlow = {
-"0" = 0;
-"1" = 0;
-"10" = 0;
-"11" = 0;
-"2" = 0;
-"3" = 0;
-"4" = 0;
-"5" = 0;
-"6" = 0;
-"7" = 0;
-"8" = 0;
-"9" = 0;
-};
-};
-width = 710;
-},
-{
-background = {
-shapes = (
-{
-ref = O;
-},
-{
-pos = (270,194);
-ref = macroncomb;
-}
-);
-};
-layerId = m006;
-shapes = (
-{
-ref = O;
-},
-{
-pos = (270,194);
-ref = macroncomb;
-}
-);
-userData = {
-com.hugojourdan.ColorFlow = {
-"0" = 0;
-"1" = 0;
-"10" = 0;
-"11" = 0;
-"2" = 0;
-"3" = 0;
-"4" = 0;
-"5" = 0;
-"6" = 0;
-"7" = 0;
-"8" = 0;
-"9" = 0;
-};
-};
-width = 767;
+width = 693;
 }
 );
 unicode = 332;
