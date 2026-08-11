@@ -1,4 +1,5 @@
 {
+color = 4;
 glyphname = W;
 kernLeft = V;
 kernRight = V;
@@ -148,8 +149,8 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(474,0,l),
-(628,381,l),
+(494,0,l),
+(648,381,l),
 (559,515,l),
 (416,144,l),
 (466,144,l),
@@ -161,8 +162,8 @@ nodes = (
 {
 closed = 1;
 nodes = (
-(918,0,l),
-(1141,675,l),
+(938,0,l),
+(1161,675,l),
 (1017,675,l),
 (854,144,l),
 (891,144,l),
@@ -188,7 +189,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 1181;
+width = 1201;
 }
 );
 metricLeft = "=V";

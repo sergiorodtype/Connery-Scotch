@@ -1,4 +1,5 @@
 {
+color = 4;
 glyphname = K;
 kernLeft = H;
 kernRight = K;
@@ -108,13 +109,13 @@ hints = (
 name = _corner.left.uppercase;
 options = 1;
 origin = (1,0);
-scale = (-0.8,1);
+scale = (-0.63,1);
 type = Corner;
 },
 {
 name = _corner.left.uppercase;
 origin = (1,1);
-scale = (0.88,1);
+scale = (0.68,1);
 type = Corner;
 },
 {
@@ -131,7 +132,7 @@ type = Corner;
 {
 name = _corner.left.leg.uppercase;
 origin = (2,3);
-scale = (0.72,1);
+scale = (0.62,1);
 type = Corner;
 },
 {
@@ -151,7 +152,7 @@ type = Corner;
 {
 name = _corner.left.uppercase;
 origin = (0,2);
-scale = (1.99,1);
+scale = (1.89,1);
 type = Corner;
 }
 );
@@ -203,7 +204,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 800;
+width = 794;
 }
 );
 metricLeft = "=H";

@@ -27,20 +27,16 @@ ref = T;
 layerId = "59504889-CB00-402A-85FD-B384B1F06D0E";
 shapes = (
 {
-closed = 1;
-nodes = (
-(249,270,o),
-(537,270,o),
-(593,266,c),
-(593,364,l),
-(536,359,o),
-(249,359,o),
-(196,364,c),
-(196,266,l)
-);
+ref = T;
 },
 {
-ref = T;
+closed = 1;
+nodes = (
+(576,246,l),
+(576,344,l),
+(179,344,l),
+(179,246,l)
+);
 }
 );
 userData = {
@@ -59,7 +55,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 740;
+width = 749;
 }
 );
 metricLeft = "=T";
