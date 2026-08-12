@@ -21,7 +21,7 @@ shapes = (
 ref = Y;
 },
 {
-pos = (202,194);
+pos = (195,194);
 ref = dieresiscomb;
 }
 );
@@ -41,7 +41,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 669;
+width = 675;
 }
 );
 unicode = 376;

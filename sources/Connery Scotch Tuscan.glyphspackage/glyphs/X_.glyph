@@ -1,4 +1,5 @@
 {
+color = 4;
 glyphname = X;
 kernLeft = X;
 kernRight = X;
@@ -62,28 +63,28 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(700,0,l),
-(199,675,l),
-(-32,675,l),
-(447,0,l)
+(717,0,l),
+(216,675,l),
+(-15,675,l),
+(464,0,l)
 );
 },
 {
 closed = 1;
 nodes = (
-(72,0,l),
-(297,301,l),
-(252,350,l),
-(-26,0,l)
+(89,0,l),
+(314,301,l),
+(269,350,l),
+(-9,0,l)
 );
 },
 {
 closed = 1;
 nodes = (
-(703,675,l),
-(607,675,l),
-(401,366,l),
-(445,320,l)
+(720,675,l),
+(624,675,l),
+(418,366,l),
+(462,320,l)
 );
 }
 );
@@ -93,12 +94,13 @@ hints = (
 name = _corner.left.uppercase;
 options = 1;
 origin = (0,0);
-scale = (-1.08,1);
+scale = (-1,1);
 type = Corner;
 },
 {
 name = _corner.left.leg.uppercase;
 origin = (0,1);
+scale = (0.81,1);
 type = Corner;
 },
 {
@@ -111,14 +113,14 @@ type = Corner;
 {
 name = _corner.left.leg.uppercase;
 origin = (0,3);
-scale = (0.9,1);
+scale = (0.58,1);
 type = Corner;
 },
 {
 name = _corner.left.leg.uppercase;
 options = 1;
 origin = (1,0);
-scale = (-1.1,1);
+scale = (-0.59,1);
 type = Corner;
 },
 {
@@ -130,14 +132,13 @@ type = Corner;
 {
 name = _corner.left.uppercase;
 origin = (2,0);
-scale = (1.04,1);
 type = Corner;
 },
 {
 name = _corner.left.leg.uppercase;
 options = 1;
 origin = (2,1);
-scale = (-1.2,1);
+scale = (-0.74,1);
 type = Corner;
 }
 );
@@ -146,28 +147,28 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(700,0,l),
-(199,675,l),
-(-32,675,l),
-(447,0,l)
+(734,0,l),
+(190,675,l),
+(-45,675,l),
+(484,0,l)
 );
 },
 {
 closed = 1;
 nodes = (
-(72,0,l),
-(297,301,l),
-(252,350,l),
-(-26,0,l)
+(82,0,l),
+(312,301,l),
+(247,350,l),
+(-36,0,l)
 );
 },
 {
 closed = 1;
 nodes = (
-(703,675,l),
-(607,675,l),
-(401,366,l),
-(445,320,l)
+(732,675,l),
+(606,675,l),
+(393,366,l),
+(457,300,l)
 );
 }
 );
@@ -187,7 +188,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 659;
+width = 684;
 }
 );
 metricLeft = "=H-28";

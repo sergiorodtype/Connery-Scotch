@@ -20,12 +20,6 @@ ref = nine.dnom;
 }
 );
 userData = {
-RMXScaler = {
-height = 55;
-verticalShift = 370;
-weight = -90;
-width = 56;
-};
 com.hugojourdan.ColorFlow = {
 "0" = 0;
 "1" = 0;

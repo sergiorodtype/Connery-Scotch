@@ -19,10 +19,6 @@ shapes = (
 {
 alignment = 1;
 ref = brevecomb;
-},
-{
-pos = (-23,160);
-ref = tilde.sc;
 }
 );
 userData = {

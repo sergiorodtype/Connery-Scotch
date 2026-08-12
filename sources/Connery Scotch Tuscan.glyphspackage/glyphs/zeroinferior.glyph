@@ -20,11 +20,6 @@ ref = zerosuperior;
 }
 );
 userData = {
-RMXScaler = {
-height = 63;
-verticalShift = -218;
-width = 60;
-};
 com.hugojourdan.ColorFlow = {
 "0" = 0;
 "1" = 0;

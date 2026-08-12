@@ -6650,7 +6650,13 @@ zerosuperior = None;
 "8" = 0;
 "9" = 0;
 };
-"59504889-CB00-402A-85FD-B384B1F06D0E" = "<null>";
+"59504889-CB00-402A-85FD-B384B1F06D0E" = {
+"<" = 0;
+">" = 0;
+l = 0;
+n = 0;
+u = 0;
+};
 m004 = {
 "0" = 0;
 "1" = 0;
@@ -6712,7 +6718,7 @@ master01 = "<null>";
 };
 "com.hugojourdan.ColorFlow-selectedMaster" = {
 axesValues = (
-0
+205
 );
 customParameters = (
 {
@@ -6737,11 +6743,11 @@ value = 0;
 },
 {
 name = typoDescender;
-value = -280;
+value = -278;
 },
 {
 name = winDescent;
-value = 280;
+value = 278;
 },
 {
 name = hheaLineGap;
@@ -6763,10 +6769,18 @@ pos = -188;
 size = -8;
 }
 );
+},
+{
+name = paramArea;
+value = 400;
+},
+{
+name = paramDepth;
+value = 10;
 }
 );
-iconName = Light;
-id = "46DCCA9C-8ACC-4B7E-AA11-BF84ACA4CBBA";
+iconName = Bold;
+id = "59504889-CB00-402A-85FD-B384B1F06D0E";
 metricValues = (
 {
 over = 8;
@@ -6785,7 +6799,7 @@ over = -8;
 pos = 0;
 },
 {
-over = -16;
+over = -8;
 pos = -270;
 },
 {
@@ -6793,27 +6807,31 @@ over = 8;
 pos = 527;
 },
 {
-over = 0;
-pos = 0;
+over = 8;
+pos = 700;
+},
+{
+over = -8;
+pos = -196;
 }
 );
-name = Light;
-stems = (
+name = "Text Black";
+stemValues = (
 {
-id = "C25C8285-96A4-4D13-B45D-8838A6B4C81F";
-width = 28;
+id = "FCDF12A4-FFC8-4B17-BABC-874D40ABA540";
+width = 44;
 },
 {
-id = "8EBD66C7-DD02-49D8-9F3D-166D520F12F6";
-width = 33;
+id = "0CD1CB29-BAF4-4288-A748-D2FE075CE9C5";
+width = 46;
 },
 {
-id = "64115B1D-A9DE-4AF0-8D6A-0CC0D2E40857";
-width = 56;
+id = "24C55FBA-BCB4-4290-83C5-1263DF307013";
+width = 185;
 },
 {
-id = "0EF00DA7-CD59-4D02-8B51-268B422D887F";
-width = 81;
+id = "72CB0E6D-8E91-404A-9484-E8469720A5B7";
+width = 214;
 }
 );
 };

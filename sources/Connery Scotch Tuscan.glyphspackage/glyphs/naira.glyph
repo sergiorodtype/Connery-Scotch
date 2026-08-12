@@ -210,10 +210,6 @@ nodes = (
 }
 );
 userData = {
-RMXScaler = {
-height = 92;
-width = 90;
-};
 com.hugojourdan.ColorFlow = {
 "0" = 0;
 "1" = 0;
