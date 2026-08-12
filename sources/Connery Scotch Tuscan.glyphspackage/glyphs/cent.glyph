@@ -179,8 +179,6 @@ attr = {
 axisRules = (
 {
 min = 149;
-},
-{
 }
 );
 };
