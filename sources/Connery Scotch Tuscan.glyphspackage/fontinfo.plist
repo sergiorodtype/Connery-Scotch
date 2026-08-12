@@ -1,14 +1,10 @@
 {
-.appVersion = "3530";
+.appVersion = "3531";
 .formatVersion = 3;
 axes = (
 {
 name = Weight;
 tag = wght;
-},
-{
-name = "Optical size";
-tag = opsz;
 }
 );
 classes = (
@@ -21,7 +17,7 @@ name = Uppercase;
 customParameters = (
 {
 name = macintoshFONDName;
-value = "Connery Scotch";
+value = "Connery Scotch Tuscan";
 },
 {
 name = fsType;
@@ -31,927 +27,10 @@ value = (
 {
 name = "Use Typo Metrics";
 value = 1;
-},
-{
-disabled = 1;
-name = "Enforce Compatibility Check";
-value = 1;
-},
-{
-disabled = 1;
-name = "Disable Subroutines";
-value = 1;
-},
-{
-name = "Axis Mappings";
-value = {
-opsz = {
-10 = 10;
-100 = 100;
-};
-wght = {
-56 = 56;
-70 = 70;
-89 = 89;
-111 = 111;
-136 = 136;
-162 = 162;
-185 = 185;
-205 = 205;
-};
-};
-},
-{
-name = glyphOrder;
-value = (
-A,
-Aacute,
-Abreve,
-Abreveacute,
-Abrevedotbelow,
-Abrevegrave,
-Abrevehookabove,
-Abrevetilde,
-Acaron,
-Acircumflex,
-Acircumflexacute,
-Acircumflexdotbelow,
-Acircumflexgrave,
-Acircumflexhookabove,
-Acircumflextilde,
-Adieresis,
-Adieresismacron,
-Adotbelow,
-Agrave,
-Ahookabove,
-Amacron,
-Aogonek,
-Aring,
-Atilde,
-AE,
-B,
-Bdotbelow,
-C,
-Cacute,
-Ccaron,
-Ccedilla,
-Cdotaccent,
-D,
-Dcaron,
-Dcircumflexbelow,
-Dcroat,
-Ddotbelow,
-Eth,
-E,
-Eacute,
-Ecaron,
-Ecedilla,
-Ecircumflex,
-Ecircumflexacute,
-Ecircumflexdotbelow,
-Ecircumflexgrave,
-Ecircumflexhookabove,
-Ecircumflextilde,
-Edieresis,
-Edotaccent,
-Edotbelow,
-Egrave,
-Ehookabove,
-Emacron,
-Eogonek,
-Etilde,
-F,
-G,
-Gbreve,
-Gcommaaccent,
-Gdotaccent,
-H,
-Hbar,
-I,
-IJ,
-Iacute,
-Icaron,
-Icircumflex,
-Idieresis,
-Idotaccent,
-Idotbelow,
-Igrave,
-Ihookabove,
-Imacron,
-Iogonek,
-Itilde,
-J,
-Jacute,
-K,
-Kcommaaccent,
-L,
-Lacute,
-Lcaron,
-Lcommaaccent,
-Ldot,
-Lslash,
-M,
-N,
-Nacute,
-Ncaron,
-Ncommaaccent,
-Ntilde,
-Eng,
-O,
-Oacute,
-Ocaron,
-Ocircumflex,
-Ocircumflexacute,
-Ocircumflexdotbelow,
-Ocircumflexgrave,
-Ocircumflexhookabove,
-Ocircumflextilde,
-Odieresis,
-Odotbelow,
-Ograve,
-Ohookabove,
-Ohorn,
-Ohornacute,
-Ohorndotbelow,
-Ohorngrave,
-Ohornhookabove,
-Ohorntilde,
-Ohungarumlaut,
-Omacron,
-Oslash,
-Otilde,
-OE,
-P,
-Thorn,
-Q,
-R,
-Racute,
-Rcaron,
-Rcommaaccent,
-S,
-Sacute,
-Scaron,
-Scedilla,
-Scommaaccent,
-Germandbls,
-T,
-Tbar,
-Tcaron,
-Tcedilla,
-Tcommaaccent,
-U,
-Uacute,
-Ucaron,
-Ucircumflex,
-Udieresis,
-Udieresisacute,
-Udieresiscaron,
-Udieresisgrave,
-Udieresismacron,
-Udotbelow,
-Ugrave,
-Uhookabove,
-Uhorn,
-Uhornacute,
-Uhorndotbelow,
-Uhorngrave,
-Uhornhookabove,
-Uhorntilde,
-Uhungarumlaut,
-Umacron,
-Uogonek,
-Uring,
-Utilde,
-V,
-W,
-Wacute,
-Wcircumflex,
-Wdieresis,
-Wgrave,
-X,
-Y,
-Yacute,
-Ycircumflex,
-Ydieresis,
-Ydotbelow,
-Ygrave,
-Yhookabove,
-Ytilde,
-Z,
-Zacute,
-Zcaron,
-Zdotaccent,
-Saltillo,
-a,
-aacute,
-abreve,
-abreveacute,
-abrevedotbelow,
-abrevegrave,
-abrevehookabove,
-abrevetilde,
-acaron,
-acircumflex,
-acircumflexacute,
-acircumflexdotbelow,
-acircumflexgrave,
-acircumflexhookabove,
-acircumflextilde,
-adieresis,
-adieresismacron,
-adotbelow,
-agrave,
-ahookabove,
-amacron,
-aogonek,
-aring,
-atilde,
-ae,
-b,
-bdotbelow,
-c,
-cacute,
-ccaron,
-ccedilla,
-cdotaccent,
-d,
-dcaron,
-dcircumflexbelow,
-dcroat,
-ddotbelow,
-eth,
-e,
-eacute,
-ecaron,
-ecedilla,
-ecircumflex,
-ecircumflexacute,
-ecircumflexdotbelow,
-ecircumflexgrave,
-ecircumflexhookabove,
-ecircumflextilde,
-edieresis,
-edotaccent,
-edotbelow,
-egrave,
-ehookabove,
-emacron,
-eogonek,
-etilde,
-f,
-g,
-gbreve,
-gcommaaccent,
-gdotaccent,
-h,
-hbar,
-i,
-idotless,
-iacute,
-icaron,
-icircumflex,
-idieresis,
-idotaccent,
-idotbelow,
-igrave,
-ihookabove,
-imacron,
-iogonek,
-itilde,
-ij,
-j,
-jdotless,
-jacute,
-k,
-kcommaaccent,
-l,
-lacute,
-lcaron,
-lcommaaccent,
-ldot,
-lslash,
-m,
-n,
-nacute,
-ncaron,
-ncommaaccent,
-ntilde,
-eng,
-o,
-oacute,
-ocaron,
-ocircumflex,
-ocircumflexacute,
-ocircumflexdotbelow,
-ocircumflexgrave,
-ocircumflexhookabove,
-ocircumflextilde,
-odieresis,
-odotbelow,
-ograve,
-ohookabove,
-ohorn,
-ohornacute,
-ohorndotbelow,
-ohorngrave,
-ohornhookabove,
-ohorntilde,
-ohungarumlaut,
-omacron,
-oslash,
-otilde,
-oe,
-p,
-thorn,
-q,
-r,
-racute,
-rcaron,
-rcommaaccent,
-s,
-sacute,
-scaron,
-scedilla,
-scommaaccent,
-germandbls,
-t,
-tbar,
-tcaron,
-tcedilla,
-tcommaaccent,
-u,
-uacute,
-ucaron,
-ucircumflex,
-udieresis,
-udieresisacute,
-udieresiscaron,
-udieresisgrave,
-udieresismacron,
-udotbelow,
-ugrave,
-uhookabove,
-uhorn,
-uhornacute,
-uhorndotbelow,
-uhorngrave,
-uhornhookabove,
-uhorntilde,
-uhungarumlaut,
-umacron,
-uogonek,
-uring,
-utilde,
-v,
-w,
-wacute,
-wcircumflex,
-wdieresis,
-wgrave,
-x,
-y,
-yacute,
-ycircumflex,
-ydieresis,
-ydotbelow,
-ygrave,
-yhookabove,
-ytilde,
-z,
-zacute,
-zcaron,
-zdotaccent,
-saltillo,
-a.ornm,
-b.ornm,
-c.ornm,
-d.ornm,
-e.ornm,
-f.ornm,
-g.ornm,
-h.ornm,
-i.ornm,
-j.ornm,
-k.ornm,
-l.ornm,
-m.ornm,
-n.ornm,
-f_f,
-f_f_i,
-f_f_j,
-f_f_l,
-f_j,
-fi,
-fl,
-a.sc,
-aacute.sc,
-abreve.sc,
-abreveacute.sc,
-abrevedotbelow.sc,
-abrevegrave.sc,
-abrevehookabove.sc,
-abrevetilde.sc,
-acaron.sc,
-acircumflex.sc,
-acircumflexacute.sc,
-acircumflexdotbelow.sc,
-acircumflexgrave.sc,
-acircumflexhookabove.sc,
-acircumflextilde.sc,
-adieresis.sc,
-adieresismacron.sc,
-adotbelow.sc,
-agrave.sc,
-ahookabove.sc,
-amacron.sc,
-aogonek.sc,
-aring.sc,
-atilde.sc,
-ae.sc,
-b.sc,
-bdotbelow.sc,
-c.sc,
-cacute.sc,
-ccaron.sc,
-ccedilla.sc,
-cdotaccent.sc,
-d.sc,
-dcaron.sc,
-dcircumflexbelow.sc,
-dcroat.sc,
-ddotbelow.sc,
-eth.sc,
-e.sc,
-eacute.sc,
-ecaron.sc,
-ecedilla.sc,
-ecircumflex.sc,
-ecircumflexacute.sc,
-ecircumflexdotbelow.sc,
-ecircumflexgrave.sc,
-ecircumflexhookabove.sc,
-ecircumflextilde.sc,
-edieresis.sc,
-edotaccent.sc,
-edotbelow.sc,
-egrave.sc,
-ehookabove.sc,
-emacron.sc,
-eogonek.sc,
-etilde.sc,
-f.sc,
-g.sc,
-gbreve.sc,
-gcommaaccent.sc,
-gdotaccent.sc,
-h.sc,
-hbar.sc,
-i.sc,
-iacute.sc,
-icaron.sc,
-icircumflex.sc,
-idieresis.sc,
-idotaccent.sc,
-idotbelow.sc,
-igrave.sc,
-ihookabove.sc,
-imacron.sc,
-iogonek.sc,
-itilde.sc,
-j.sc,
-k.sc,
-kcommaaccent.sc,
-l.sc,
-lacute.sc,
-lcaron.sc,
-lcommaaccent.sc,
-ldot.sc,
-lslash.sc,
-m.sc,
-n.sc,
-nacute.sc,
-ncaron.sc,
-ncommaaccent.sc,
-ntilde.sc,
-eng.sc,
-o.sc,
-oacute.sc,
-ocaron.sc,
-ocircumflex.sc,
-ocircumflexacute.sc,
-ocircumflexdotbelow.sc,
-ocircumflexgrave.sc,
-ocircumflexhookabove.sc,
-ocircumflextilde.sc,
-odieresis.sc,
-odotbelow.sc,
-ograve.sc,
-ohookabove.sc,
-ohorn.sc,
-ohornacute.sc,
-ohorndotbelow.sc,
-ohorngrave.sc,
-ohornhookabove.sc,
-ohorntilde.sc,
-ohungarumlaut.sc,
-omacron.sc,
-oslash.sc,
-otilde.sc,
-oe.sc,
-p.sc,
-thorn.sc,
-q.sc,
-r.sc,
-racute.sc,
-rcaron.sc,
-rcommaaccent.sc,
-s.sc,
-sacute.sc,
-scaron.sc,
-scedilla.sc,
-scommaaccent.sc,
-germandbls.sc,
-t.sc,
-tbar.sc,
-tcaron.sc,
-tcedilla.sc,
-tcommaaccent.sc,
-u.sc,
-uacute.sc,
-ucaron.sc,
-ucircumflex.sc,
-udieresis.sc,
-udieresisacute.sc,
-udieresiscaron.sc,
-udieresisgrave.sc,
-udieresismacron.sc,
-udotbelow.sc,
-ugrave.sc,
-uhookabove.sc,
-uhorn.sc,
-uhornacute.sc,
-uhorndotbelow.sc,
-uhorngrave.sc,
-uhornhookabove.sc,
-uhorntilde.sc,
-uhungarumlaut.sc,
-umacron.sc,
-uogonek.sc,
-uring.sc,
-utilde.sc,
-v.sc,
-w.sc,
-wacute.sc,
-wcircumflex.sc,
-wdieresis.sc,
-wgrave.sc,
-x.sc,
-y.sc,
-yacute.sc,
-ycircumflex.sc,
-ydieresis.sc,
-ydotbelow.sc,
-ygrave.sc,
-yhookabove.sc,
-ytilde.sc,
-z.sc,
-zacute.sc,
-zcaron.sc,
-zdotaccent.sc,
-ordfeminine,
-ordmasculine,
-Delta,
-Omega,
-mu,
-pi,
-zero,
-one,
-two,
-three,
-four,
-five,
-six,
-seven,
-eight,
-nine,
-zero.lf,
-one.lf,
-two.lf,
-three.lf,
-four.lf,
-five.lf,
-six.lf,
-seven.lf,
-eight.lf,
-nine.lf,
-zero.osf,
-one.osf,
-two.osf,
-three.osf,
-four.osf,
-five.osf,
-six.osf,
-seven.osf,
-eight.osf,
-nine.osf,
-zero.sc,
-one.sc,
-two.sc,
-three.sc,
-four.sc,
-five.sc,
-six.sc,
-seven.sc,
-eight.sc,
-nine.sc,
-zero.tf,
-one.tf,
-two.tf,
-three.tf,
-four.tf,
-five.tf,
-six.tf,
-seven.tf,
-eight.tf,
-nine.tf,
-zero.tosf,
-one.tosf,
-two.tosf,
-three.tosf,
-four.tosf,
-five.tosf,
-six.tosf,
-seven.tosf,
-eight.tosf,
-nine.tosf,
-zero.dnom,
-one.dnom,
-two.dnom,
-three.dnom,
-four.dnom,
-five.dnom,
-six.dnom,
-seven.dnom,
-eight.dnom,
-nine.dnom,
-zero.numr,
-one.numr,
-two.numr,
-three.numr,
-four.numr,
-five.numr,
-six.numr,
-seven.numr,
-eight.numr,
-nine.numr,
-fraction,
-onehalf,
-onequarter,
-threequarters,
-oneeighth,
-threeeighths,
-fiveeighths,
-seveneighths,
-zeroinferior,
-oneinferior,
-twoinferior,
-threeinferior,
-fourinferior,
-fiveinferior,
-sixinferior,
-seveninferior,
-eightinferior,
-nineinferior,
-zerosuperior,
-onesuperior,
-twosuperior,
-threesuperior,
-foursuperior,
-fivesuperior,
-sixsuperior,
-sevensuperior,
-eightsuperior,
-ninesuperior,
-space,
-nbspace,
-thinspace,
-.notdef,
-CR,
-space.ornm,
-period,
-comma,
-colon,
-semicolon,
-ellipsis,
-exclam,
-exclamdown,
-question,
-questiondown,
-periodcentered,
-bullet,
-asterisk,
-numbersign,
-slash,
-backslash,
-periodcentered.case,
-bullet.case,
-slash.case,
-backslash.case,
-hyphen,
-softhyphen,
-endash,
-emdash,
-underscore,
-hyphen.case,
-softhyphen.case,
-endash.case,
-emdash.case,
-parenleft,
-parenright,
-braceleft,
-braceright,
-bracketleft,
-bracketright,
-parenleft.case,
-parenright.case,
-braceleft.case,
-braceright.case,
-bracketleft.case,
-bracketright.case,
-quotesinglbase,
-quotedblbase,
-quotedblleft,
-quotedblright,
-quoteleft,
-quoteright,
-guillemetleft,
-guillemetright,
-guilsinglleft,
-guilsinglright,
-quotedbl,
-quotesingle,
-guillemetleft.case,
-guillemetright.case,
-guilsinglleft.case,
-guilsinglright.case,
-florin,
-baht,
-at,
-ampersand,
-paragraph,
-section,
-copyright,
-registered,
-trademark,
-degree,
-bar,
-brokenbar,
-dagger,
-daggerdbl,
-numero,
-ampersand.smcp,
-austral,
-bitcoin,
-cent,
-colonsign,
-cruzeiro,
-currency,
-dollar,
-euro,
-guarani,
-hryvnia,
-naira,
-peseta,
-peso,
-ruble,
-rupee,
-rupeeIndian,
-sheqel,
-sterling,
-won,
-yen,
-plus,
-minus,
-multiply,
-divide,
-equal,
-notequal,
-greater,
-less,
-greaterequal,
-lessequal,
-plusminus,
-approxequal,
-logicalnot,
-asciitilde,
-asciicircum,
-infinity,
-emptyset,
-integral,
-increment,
-product,
-summation,
-radical,
-micro,
-partialdiff,
-percent,
-perthousand,
-upArrow,
-northEastArrow,
-rightArrow,
-southEastArrow,
-downArrow,
-southWestArrow,
-leftArrow,
-northWestArrow,
-leftRightArrow,
-upDownArrow,
-upArrow.002,
-northEastArrow.002,
-rightArrow.002,
-southEastArrow.002,
-downArrow.002,
-southWestArrow.002,
-leftArrow.002,
-northWestArrow.002,
-upArrow.case,
-northEastArrow.case,
-rightArrow.case,
-southEastArrow.case,
-downArrow.case,
-southWestArrow.case,
-leftArrow.case,
-northWestArrow.case,
-lozenge,
-dieresiscomb,
-dotaccentcomb,
-gravecomb,
-acutecomb,
-hungarumlautcomb,
-circumflexcomb,
-caroncomb,
-brevecomb,
-ringcomb,
-tildecomb,
-macroncomb,
-hookabovecomb,
-commaturnedabovecomb,
-horncomb,
-dotbelowcomb,
-commaaccentcomb,
-cedillacomb,
-ogonekcomb,
-brevecomb_acutecomb,
-brevecomb_gravecomb,
-brevecomb_hookabovecomb,
-brevecomb_tildecomb,
-circumflexcomb_acutecomb,
-circumflexcomb_gravecomb,
-circumflexcomb_hookabovecomb,
-circumflexcomb_tildecomb,
-acutecomb.sc,
-dieresis,
-dotaccent,
-grave,
-acute,
-hungarumlaut,
-circumflex,
-caron,
-breve,
-ring,
-tilde,
-macron,
-cedilla,
-ogonek,
-dieresis.sc,
-dotaccent.sc,
-grave.sc,
-hungarumlaut.sc,
-circumflex.sc,
-circumflex_grave.sc,
-circumflex_acute.sc,
-caron.sc,
-breve.sc,
-breve_gravec.sc,
-breve_hookabove.sc,
-breve_tilde.sc,
-ring.sc,
-tilde.sc,
-macron.sc,
-cedilla.sc,
-ogonek.sc,
-caronalt,
-circumflexc_hookabove.sc,
-circumflexc_tilde.sc,
-commaturnedabove.sc,
-dotbelow.sc,
-hookabove.sc,
-horn.sc
-);
 }
 );
 date = "2026-01-02 23:53:47 +0000";
-familyName = "Connery Scotch";
+familyName = "Connery Scotch Tuscan";
 featurePrefixes = (
 {
 automatic = 1;
@@ -966,6 +45,7 @@ languagesystem latn TRK;
 languagesystem latn ROM;
 languagesystem latn MOL;
 languagesystem latn CAT;
+languagesystem latn NLD;
 ";
 name = Languagesystems;
 }
@@ -1027,25 +107,43 @@ tag = ccmp;
 {
 automatic = 1;
 code = "script latn;
-
-language AZE CRT KAZ TAT TRK;
-lookup idotaccent {
+language AZE;
+lookup locl_latn_0 {
 	sub i by idotaccent;
-} idotaccent;
+} locl_latn_0;
+language CRT;
+lookup locl_latn_0;
+language KAZ;
+lookup locl_latn_0;
+language TAT;
+lookup locl_latn_0;
+language TRK;
+lookup locl_latn_0;
 
-language ROM MOL;
-lookup commaaccent {
+script latn;
+language ROM;
+lookup locl_latn_1 {
 	sub Scedilla by Scommaaccent;
 	sub scedilla by scommaaccent;
 	sub Tcedilla by Tcommaaccent;
 	sub tcedilla by tcommaaccent;
-} commaaccent;
+} locl_latn_1;
+language MOL;
+lookup locl_latn_1;
 
+script latn;
 language CAT;
-lookup puntvolatlig {
+lookup locl_latn_2 {
 	sub  l' periodcentered' l by ldot;
 	sub  L' periodcentered' L by Ldot;
-} puntvolatlig;
+} locl_latn_2;
+
+script latn;
+language NLD;
+lookup locl_latn_3 {
+	sub iacute j' by jacute;
+	sub Iacute J' by Jacute;
+} locl_latn_3;
 ";
 tag = locl;
 },
@@ -1529,182 +627,7 @@ tag = onum;
 },
 {
 automatic = 1;
-code = "sub A by a.sc;
-sub Aacute by aacute.sc;
-sub Abreve by abreve.sc;
-sub Abreveacute by abreveacute.sc;
-sub Abrevedotbelow by abrevedotbelow.sc;
-sub Abrevegrave by abrevegrave.sc;
-sub Abrevehookabove by abrevehookabove.sc;
-sub Abrevetilde by abrevetilde.sc;
-sub Acaron by acaron.sc;
-sub Acircumflex by acircumflex.sc;
-sub Acircumflexacute by acircumflexacute.sc;
-sub Acircumflexdotbelow by acircumflexdotbelow.sc;
-sub Acircumflexgrave by acircumflexgrave.sc;
-sub Acircumflexhookabove by acircumflexhookabove.sc;
-sub Acircumflextilde by acircumflextilde.sc;
-sub Adieresis by adieresis.sc;
-sub Adieresismacron by adieresismacron.sc;
-sub Adotbelow by adotbelow.sc;
-sub Agrave by agrave.sc;
-sub Ahookabove by ahookabove.sc;
-sub Amacron by amacron.sc;
-sub Aogonek by aogonek.sc;
-sub Aring by aring.sc;
-sub Atilde by atilde.sc;
-sub AE by ae.sc;
-sub B by b.sc;
-sub Bdotbelow by bdotbelow.sc;
-sub C by c.sc;
-sub Cacute by cacute.sc;
-sub Ccaron by ccaron.sc;
-sub Ccedilla by ccedilla.sc;
-sub Cdotaccent by cdotaccent.sc;
-sub D by d.sc;
-sub Dcaron by dcaron.sc;
-sub Dcircumflexbelow by dcircumflexbelow.sc;
-sub Dcroat by dcroat.sc;
-sub Ddotbelow by ddotbelow.sc;
-sub Eth by eth.sc;
-sub E by e.sc;
-sub Eacute by eacute.sc;
-sub Ecaron by ecaron.sc;
-sub Ecedilla by ecedilla.sc;
-sub Ecircumflex by ecircumflex.sc;
-sub Ecircumflexacute by ecircumflexacute.sc;
-sub Ecircumflexdotbelow by ecircumflexdotbelow.sc;
-sub Ecircumflexgrave by ecircumflexgrave.sc;
-sub Ecircumflexhookabove by ecircumflexhookabove.sc;
-sub Ecircumflextilde by ecircumflextilde.sc;
-sub Edieresis by edieresis.sc;
-sub Edotaccent by edotaccent.sc;
-sub Edotbelow by edotbelow.sc;
-sub Egrave by egrave.sc;
-sub Ehookabove by ehookabove.sc;
-sub Emacron by emacron.sc;
-sub Eogonek by eogonek.sc;
-sub Etilde by etilde.sc;
-sub F by f.sc;
-sub G by g.sc;
-sub Gbreve by gbreve.sc;
-sub Gcommaaccent by gcommaaccent.sc;
-sub Gdotaccent by gdotaccent.sc;
-sub H by h.sc;
-sub Hbar by hbar.sc;
-sub I by i.sc;
-sub Iacute by iacute.sc;
-sub Icaron by icaron.sc;
-sub Icircumflex by icircumflex.sc;
-sub Idieresis by idieresis.sc;
-sub Idotaccent by idotaccent.sc;
-sub Idotbelow by idotbelow.sc;
-sub Igrave by igrave.sc;
-sub Ihookabove by ihookabove.sc;
-sub Imacron by imacron.sc;
-sub Iogonek by iogonek.sc;
-sub Itilde by itilde.sc;
-sub J by j.sc;
-sub K by k.sc;
-sub Kcommaaccent by kcommaaccent.sc;
-sub L by l.sc;
-sub Lacute by lacute.sc;
-sub Lcaron by lcaron.sc;
-sub Lcommaaccent by lcommaaccent.sc;
-sub Ldot by ldot.sc;
-sub Lslash by lslash.sc;
-sub M by m.sc;
-sub N by n.sc;
-sub Nacute by nacute.sc;
-sub Ncaron by ncaron.sc;
-sub Ncommaaccent by ncommaaccent.sc;
-sub Ntilde by ntilde.sc;
-sub Eng by eng.sc;
-sub O by o.sc;
-sub Oacute by oacute.sc;
-sub Ocaron by ocaron.sc;
-sub Ocircumflex by ocircumflex.sc;
-sub Ocircumflexacute by ocircumflexacute.sc;
-sub Ocircumflexdotbelow by ocircumflexdotbelow.sc;
-sub Ocircumflexgrave by ocircumflexgrave.sc;
-sub Ocircumflexhookabove by ocircumflexhookabove.sc;
-sub Ocircumflextilde by ocircumflextilde.sc;
-sub Odieresis by odieresis.sc;
-sub Odotbelow by odotbelow.sc;
-sub Ograve by ograve.sc;
-sub Ohookabove by ohookabove.sc;
-sub Ohorn by ohorn.sc;
-sub Ohornacute by ohornacute.sc;
-sub Ohorndotbelow by ohorndotbelow.sc;
-sub Ohorngrave by ohorngrave.sc;
-sub Ohornhookabove by ohornhookabove.sc;
-sub Ohorntilde by ohorntilde.sc;
-sub Ohungarumlaut by ohungarumlaut.sc;
-sub Omacron by omacron.sc;
-sub Oslash by oslash.sc;
-sub Otilde by otilde.sc;
-sub OE by oe.sc;
-sub P by p.sc;
-sub Thorn by thorn.sc;
-sub Q by q.sc;
-sub R by r.sc;
-sub Racute by racute.sc;
-sub Rcaron by rcaron.sc;
-sub Rcommaaccent by rcommaaccent.sc;
-sub S by s.sc;
-sub Sacute by sacute.sc;
-sub Scaron by scaron.sc;
-sub Scedilla by scedilla.sc;
-sub Scommaaccent by scommaaccent.sc;
-sub Germandbls by germandbls.sc;
-sub T by t.sc;
-sub Tbar by tbar.sc;
-sub Tcaron by tcaron.sc;
-sub Tcedilla by tcedilla.sc;
-sub Tcommaaccent by tcommaaccent.sc;
-sub U by u.sc;
-sub Uacute by uacute.sc;
-sub Ucaron by ucaron.sc;
-sub Ucircumflex by ucircumflex.sc;
-sub Udieresis by udieresis.sc;
-sub Udieresisacute by udieresisacute.sc;
-sub Udieresiscaron by udieresiscaron.sc;
-sub Udieresisgrave by udieresisgrave.sc;
-sub Udieresismacron by udieresismacron.sc;
-sub Udotbelow by udotbelow.sc;
-sub Ugrave by ugrave.sc;
-sub Uhookabove by uhookabove.sc;
-sub Uhorn by uhorn.sc;
-sub Uhornacute by uhornacute.sc;
-sub Uhorndotbelow by uhorndotbelow.sc;
-sub Uhorngrave by uhorngrave.sc;
-sub Uhornhookabove by uhornhookabove.sc;
-sub Uhorntilde by uhorntilde.sc;
-sub Uhungarumlaut by uhungarumlaut.sc;
-sub Umacron by umacron.sc;
-sub Uogonek by uogonek.sc;
-sub Uring by uring.sc;
-sub Utilde by utilde.sc;
-sub V by v.sc;
-sub W by w.sc;
-sub Wacute by wacute.sc;
-sub Wcircumflex by wcircumflex.sc;
-sub Wdieresis by wdieresis.sc;
-sub Wgrave by wgrave.sc;
-sub X by x.sc;
-sub Y by y.sc;
-sub Yacute by yacute.sc;
-sub Ycircumflex by ycircumflex.sc;
-sub Ydieresis by ydieresis.sc;
-sub Ydotbelow by ydotbelow.sc;
-sub Ygrave by ygrave.sc;
-sub Yhookabove by yhookabove.sc;
-sub Ytilde by ytilde.sc;
-sub Z by z.sc;
-sub Zacute by zacute.sc;
-sub Zcaron by zcaron.sc;
-sub Zdotaccent by zdotaccent.sc;
-sub zero by zero.sc;
+code = "sub zero by zero.sc;
 sub one by one.sc;
 sub two by two.sc;
 sub three by three.sc;
@@ -1733,183 +656,7 @@ tag = c2sc;
 },
 {
 automatic = 1;
-code = "sub a by a.sc;
-sub aacute by aacute.sc;
-sub abreve by abreve.sc;
-sub abreveacute by abreveacute.sc;
-sub abrevedotbelow by abrevedotbelow.sc;
-sub abrevegrave by abrevegrave.sc;
-sub abrevehookabove by abrevehookabove.sc;
-sub abrevetilde by abrevetilde.sc;
-sub acaron by acaron.sc;
-sub acircumflex by acircumflex.sc;
-sub acircumflexacute by acircumflexacute.sc;
-sub acircumflexdotbelow by acircumflexdotbelow.sc;
-sub acircumflexgrave by acircumflexgrave.sc;
-sub acircumflexhookabove by acircumflexhookabove.sc;
-sub acircumflextilde by acircumflextilde.sc;
-sub adieresis by adieresis.sc;
-sub adieresismacron by adieresismacron.sc;
-sub adotbelow by adotbelow.sc;
-sub agrave by agrave.sc;
-sub ahookabove by ahookabove.sc;
-sub amacron by amacron.sc;
-sub aogonek by aogonek.sc;
-sub aring by aring.sc;
-sub atilde by atilde.sc;
-sub ae by ae.sc;
-sub b by b.sc;
-sub bdotbelow by bdotbelow.sc;
-sub c by c.sc;
-sub cacute by cacute.sc;
-sub ccaron by ccaron.sc;
-sub ccedilla by ccedilla.sc;
-sub cdotaccent by cdotaccent.sc;
-sub d by d.sc;
-sub dcaron by dcaron.sc;
-sub dcircumflexbelow by dcircumflexbelow.sc;
-sub dcroat by dcroat.sc;
-sub ddotbelow by ddotbelow.sc;
-sub eth by eth.sc;
-sub e by e.sc;
-sub eacute by eacute.sc;
-sub ecaron by ecaron.sc;
-sub ecedilla by ecedilla.sc;
-sub ecircumflex by ecircumflex.sc;
-sub ecircumflexacute by ecircumflexacute.sc;
-sub ecircumflexdotbelow by ecircumflexdotbelow.sc;
-sub ecircumflexgrave by ecircumflexgrave.sc;
-sub ecircumflexhookabove by ecircumflexhookabove.sc;
-sub ecircumflextilde by ecircumflextilde.sc;
-sub edieresis by edieresis.sc;
-sub edotaccent by edotaccent.sc;
-sub edotbelow by edotbelow.sc;
-sub egrave by egrave.sc;
-sub ehookabove by ehookabove.sc;
-sub emacron by emacron.sc;
-sub eogonek by eogonek.sc;
-sub etilde by etilde.sc;
-sub f by f.sc;
-sub g by g.sc;
-sub gbreve by gbreve.sc;
-sub gcommaaccent by gcommaaccent.sc;
-sub gdotaccent by gdotaccent.sc;
-sub h by h.sc;
-sub hbar by hbar.sc;
-sub i by i.sc;
-sub iacute by iacute.sc;
-sub icaron by icaron.sc;
-sub icircumflex by icircumflex.sc;
-sub idieresis by idieresis.sc;
-sub idotaccent by idotaccent.sc;
-sub idotbelow by idotbelow.sc;
-sub igrave by igrave.sc;
-sub ihookabove by ihookabove.sc;
-sub imacron by imacron.sc;
-sub iogonek by iogonek.sc;
-sub itilde by itilde.sc;
-sub j by j.sc;
-sub jdotless by j.sc;
-sub k by k.sc;
-sub kcommaaccent by kcommaaccent.sc;
-sub l by l.sc;
-sub lacute by lacute.sc;
-sub lcaron by lcaron.sc;
-sub lcommaaccent by lcommaaccent.sc;
-sub ldot by ldot.sc;
-sub lslash by lslash.sc;
-sub m by m.sc;
-sub n by n.sc;
-sub nacute by nacute.sc;
-sub ncaron by ncaron.sc;
-sub ncommaaccent by ncommaaccent.sc;
-sub ntilde by ntilde.sc;
-sub eng by eng.sc;
-sub o by o.sc;
-sub oacute by oacute.sc;
-sub ocaron by ocaron.sc;
-sub ocircumflex by ocircumflex.sc;
-sub ocircumflexacute by ocircumflexacute.sc;
-sub ocircumflexdotbelow by ocircumflexdotbelow.sc;
-sub ocircumflexgrave by ocircumflexgrave.sc;
-sub ocircumflexhookabove by ocircumflexhookabove.sc;
-sub ocircumflextilde by ocircumflextilde.sc;
-sub odieresis by odieresis.sc;
-sub odotbelow by odotbelow.sc;
-sub ograve by ograve.sc;
-sub ohookabove by ohookabove.sc;
-sub ohorn by ohorn.sc;
-sub ohornacute by ohornacute.sc;
-sub ohorndotbelow by ohorndotbelow.sc;
-sub ohorngrave by ohorngrave.sc;
-sub ohornhookabove by ohornhookabove.sc;
-sub ohorntilde by ohorntilde.sc;
-sub ohungarumlaut by ohungarumlaut.sc;
-sub omacron by omacron.sc;
-sub oslash by oslash.sc;
-sub otilde by otilde.sc;
-sub oe by oe.sc;
-sub p by p.sc;
-sub thorn by thorn.sc;
-sub q by q.sc;
-sub r by r.sc;
-sub racute by racute.sc;
-sub rcaron by rcaron.sc;
-sub rcommaaccent by rcommaaccent.sc;
-sub s by s.sc;
-sub sacute by sacute.sc;
-sub scaron by scaron.sc;
-sub scedilla by scedilla.sc;
-sub scommaaccent by scommaaccent.sc;
-sub germandbls by germandbls.sc;
-sub t by t.sc;
-sub tbar by tbar.sc;
-sub tcaron by tcaron.sc;
-sub tcedilla by tcedilla.sc;
-sub tcommaaccent by tcommaaccent.sc;
-sub u by u.sc;
-sub uacute by uacute.sc;
-sub ucaron by ucaron.sc;
-sub ucircumflex by ucircumflex.sc;
-sub udieresis by udieresis.sc;
-sub udieresisacute by udieresisacute.sc;
-sub udieresiscaron by udieresiscaron.sc;
-sub udieresisgrave by udieresisgrave.sc;
-sub udieresismacron by udieresismacron.sc;
-sub udotbelow by udotbelow.sc;
-sub ugrave by ugrave.sc;
-sub uhookabove by uhookabove.sc;
-sub uhorn by uhorn.sc;
-sub uhornacute by uhornacute.sc;
-sub uhorndotbelow by uhorndotbelow.sc;
-sub uhorngrave by uhorngrave.sc;
-sub uhornhookabove by uhornhookabove.sc;
-sub uhorntilde by uhorntilde.sc;
-sub uhungarumlaut by uhungarumlaut.sc;
-sub umacron by umacron.sc;
-sub uogonek by uogonek.sc;
-sub uring by uring.sc;
-sub utilde by utilde.sc;
-sub v by v.sc;
-sub w by w.sc;
-sub wacute by wacute.sc;
-sub wcircumflex by wcircumflex.sc;
-sub wdieresis by wdieresis.sc;
-sub wgrave by wgrave.sc;
-sub x by x.sc;
-sub y by y.sc;
-sub yacute by yacute.sc;
-sub ycircumflex by ycircumflex.sc;
-sub ydieresis by ydieresis.sc;
-sub ydotbelow by ydotbelow.sc;
-sub ygrave by ygrave.sc;
-sub yhookabove by yhookabove.sc;
-sub ytilde by ytilde.sc;
-sub z by z.sc;
-sub zacute by zacute.sc;
-sub zcaron by zcaron.sc;
-sub zdotaccent by zdotaccent.sc;
-sub zero by zero.sc;
+code = "sub zero by zero.sc;
 sub one by one.sc;
 sub two by two.sc;
 sub three by three.sc;
@@ -1933,7 +680,6 @@ sub tilde by tilde.sc;
 sub macron by macron.sc;
 sub cedilla by cedilla.sc;
 sub ogonek by ogonek.sc;
-sub idotless by i.sc;
 ";
 tag = smcp;
 },
@@ -2048,8 +794,7 @@ tag = cpsp;
 fontMaster = (
 {
 axesValues = (
-205,
-10
+205
 );
 customParameters = (
 {
@@ -2157,26 +902,25 @@ stemValues = (
 instances = (
 {
 axesValues = (
-205,
-10
+205
 );
 customParameters = (
 {
 name = fileName;
-value = "Connery Scotch Text Black";
+value = "Connery Scotch Tuscan Black";
 }
 );
 instanceInterpolations = {
 "59504889-CB00-402A-85FD-B384B1F06D0E" = 1;
 };
-name = "Text Black";
+name = Black;
 properties = (
 {
 key = compatibleFullNames;
 values = (
 {
 language = dflt;
-value = "Connery Scotch Text";
+value = "Connery Scotch Tuscan";
 }
 );
 },
@@ -2185,7 +929,7 @@ key = familyNames;
 values = (
 {
 language = dflt;
-value = "Connery Scotch";
+value = "Connery Scotch Tuscan";
 }
 );
 },
@@ -2202,7 +946,7 @@ key = preferredFamilyNames;
 values = (
 {
 language = dflt;
-value = "Connery Scotch";
+value = "Connery Scotch Tuscan";
 }
 );
 },
@@ -2211,7 +955,7 @@ key = styleMapFamilyNames;
 values = (
 {
 language = dflt;
-value = "Connery Scotch Text Black";
+value = "Connery Scotch Tuscan Black";
 }
 );
 }
@@ -2405,7 +1149,6 @@ Aring = -30;
 "@MMK_R_y" = -10;
 braceright = 30;
 bracketright = 50;
-yacute.sc = -10;
 };
 "@MMK_L_X" = {
 "@MMK_R_A" = 14;
@@ -3018,7 +1761,7 @@ key = copyrights;
 values = (
 {
 language = ENG;
-value = "Copyright © 2025 by Sergio Rodriguez. All rights reserved.";
+value = "Copyright © 2026 by Sergio Rodriguez. All rights reserved.";
 }
 );
 },
@@ -3027,7 +1770,7 @@ key = descriptions;
 values = (
 {
 language = ENG;
-value = "Copyright (c) 2025 by Sergio Rodriguez. All rights reserved.";
+value = "Copyright (c) 2026 by Sergio Rodriguez. All rights reserved.";
 }
 );
 },
@@ -3055,7 +1798,7 @@ value = "Tintanegra Foundry";
 },
 {
 key = uniqueID;
-value = "Sergio Rodriguez: Connery Scotch: 2025";
+value = "Sergio Rodriguez: Connery Scotch Tuscan: 2026";
 }
 );
 stems = (
@@ -3860,12 +2603,12 @@ F,
 ),
 (
 R,
-0,
+1,
 0
 ),
 (
 H,
-1,
+0,
 0
 )
 );
@@ -8076,6 +6819,6 @@ width = 81;
 };
 hugojourdan.RainbowFontView.labelUsed = Layer;
 };
-versionMajor = 1;
-versionMinor = 14;
+versionMajor = 0;
+versionMinor = 5;
 }
