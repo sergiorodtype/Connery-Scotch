@@ -1,4 +1,5 @@
 {
+color = 4;
 glyphname = H;
 kernLeft = H;
 kernRight = H;
@@ -89,12 +90,13 @@ hints = (
 {
 name = _corner.left.uppercase;
 origin = (0,0);
-scale = (-1,1);
+scale = (-0.8,1);
 type = Corner;
 },
 {
 name = _corner.left.uppercase;
 origin = (0,1);
+scale = (0.8,1);
 type = Corner;
 },
 {
@@ -122,12 +124,13 @@ type = Corner;
 {
 name = _corner.left.uppercase;
 origin = (1,2);
-scale = (-1,1);
+scale = (-0.8,1);
 type = Corner;
 },
 {
 name = _corner.left.uppercase;
 origin = (1,3);
+scale = (0.8,1);
 type = Corner;
 }
 );
