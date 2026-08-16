@@ -1,4 +1,5 @@
 {
+color = 4;
 glyphname = i;
 kernLeft = i;
 kernRight = i;
@@ -61,48 +62,54 @@ nodes = (
 }
 );
 };
+hints = (
+{
+name = _corner.left.uppercase;
+options = 1;
+origin = (1,0);
+scale = (-1,1);
+type = Corner;
+},
+{
+name = _corner.left.uppercase;
+options = 1;
+origin = (1,2);
+scale = (-1,1);
+type = Corner;
+},
+{
+name = _corner.left.uppercase;
+origin = (1,3);
+type = Corner;
+}
+);
 layerId = "59504889-CB00-402A-85FD-B384B1F06D0E";
 metricLeft = "=n+6";
 shapes = (
 {
 closed = 1;
 nodes = (
-(261,528,o),
-(312,571,o),
-(312,630,cs),
-(312,691,o),
-(261,733,o),
+(267,508,o),
+(322,551,o),
+(322,620,cs),
+(322,687,o),
+(267,733,o),
 (196,733,cs),
-(132,733,o),
-(81,691,o),
-(81,630,cs),
-(81,571,o),
-(132,528,o),
-(196,528,cs)
+(126,733,o),
+(71,687,o),
+(71,620,cs),
+(71,551,o),
+(126,508,o),
+(196,508,cs)
 );
 },
 {
 closed = 1;
 nodes = (
-(383,0,l),
-(383,84,l),
-(352,84,ls),
-(315,84,o),
-(307,105,o),
-(307,148,cs),
-(307,481,l),
-(22,481,l),
-(22,397,l),
-(57,397,ls),
-(91,397,o),
-(102,373,o),
-(102,333,cs),
-(102,148,ls),
-(102,105,o),
-(90,84,o),
-(52,84,cs),
-(22,84,l),
-(22,0,l)
+(318,0,l),
+(318,481,l),
+(113,481,l),
+(113,0,l)
 );
 }
 );
@@ -122,7 +129,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 393;
+width = 419;
 }
 );
 metricLeft = "=n-14";

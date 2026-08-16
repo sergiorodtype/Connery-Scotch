@@ -1,4 +1,5 @@
 {
+color = 4;
 glyphname = q;
 kernLeft = o;
 kernRight = q;
@@ -65,12 +66,13 @@ hints = (
 name = _corner.left.lowercase;
 options = 1;
 origin = (1,0);
-scale = (-1,1);
+scale = (-0.8,1);
 type = Corner;
 },
 {
 name = _corner.left.lowercase;
 origin = (1,5);
+scale = (1,0.92);
 type = Corner;
 }
 );
@@ -83,21 +85,21 @@ nodes = (
 (367,21,o),
 (385,138,c),
 (341,168,l),
-(340,121,o),
-(326,89,o),
-(296,89,cs),
-(243,89,o),
-(233,127,o),
+(340,143,o),
+(326,109,o),
+(289,109,cs),
+(243,109,o),
+(233,142,o),
 (233,235,cs),
-(233,329,o),
-(235,404,o),
-(297,404,cs),
-(322,404,o),
-(338,382,o),
+(233,318,o),
+(235,384,o),
+(297,384,cs),
+(322,384,o),
+(338,369,o),
 (338,338,c),
-(393,391,l),
-(369,453,o),
-(319,489,o),
+(402,391,l),
+(377,453,o),
+(324,489,o),
 (240,489,cs),
 (107,489,o),
 (22,399,o),
@@ -135,10 +137,10 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 614;
+width = 607;
 }
 );
 metricLeft = "=o";
-metricRight = "=n-27";
+metricRight = "=n-17";
 unicode = 113;
 }

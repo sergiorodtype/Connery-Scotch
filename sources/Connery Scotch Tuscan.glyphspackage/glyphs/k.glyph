@@ -1,4 +1,5 @@
 {
+color = 4;
 glyphname = k;
 kernLeft = h;
 kernRight = k;
@@ -7,7 +8,7 @@ layers = (
 anchors = (
 {
 name = bottom;
-pos = (347,0);
+pos = (356,0);
 }
 );
 background = {
@@ -97,20 +98,13 @@ type = Corner;
 },
 {
 name = _corner.left.leg.lowercase;
-origin = (1,3);
+origin = (1,9);
 scale = (0.55,1);
 type = Corner;
 },
 {
 name = _corner.left.lowercase;
 origin = (0,17);
-type = Corner;
-},
-{
-name = _corner.left.lowercase;
-options = 1;
-origin = (1,0);
-scale = (-0.93,1);
 type = Corner;
 }
 );
@@ -121,20 +115,20 @@ shapes = (
 closed = 1;
 nodes = (
 (301,0,l),
-(301,210,l),
-(464,277,l),
-(571,257,l),
-(544,299,o),
-(554,308,o),
-(581,308,cs),
-(698,308,l),
-(698,481,l),
-(348,481,l),
-(348,359,l),
-(381,350,o),
-(388,336,o),
-(349,317,cs),
-(298,292,l),
+(301,181,l),
+(464,291,l),
+(529,303,l),
+(511,325,o),
+(523,334,o),
+(541,334,cs),
+(678,334,l),
+(678,481,l),
+(354,481,l),
+(354,359,l),
+(383,359,o),
+(387,343,o),
+(362,324,cs),
+(298,276,l),
 (298,700,l),
 (91,700,l),
 (91,0,l)
@@ -143,10 +137,16 @@ nodes = (
 {
 closed = 1;
 nodes = (
-(773,0,l),
-(511,334,l),
-(362,244,l),
-(548,0,l)
+(591,0,l),
+(705,0,l),
+(705,143,l),
+(695,143,ls),
+(655,143,o),
+(644,156,o),
+(618,190,cs),
+(505,334,l),
+(356,244,l),
+(542,0,l)
 );
 }
 );
@@ -166,7 +166,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 720;
+width = 714;
 }
 );
 metricLeft = "=h-6";

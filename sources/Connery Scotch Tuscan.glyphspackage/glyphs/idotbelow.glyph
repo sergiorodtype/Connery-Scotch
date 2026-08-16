@@ -1,4 +1,5 @@
 {
+color = 4;
 glyphname = idotbelow;
 kernLeft = i;
 kernRight = i;
@@ -41,7 +42,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 393;
+width = 419;
 }
 );
 unicode = 7883;

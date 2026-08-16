@@ -112,13 +112,12 @@ hints = (
 {
 name = _corner.left.uppercase;
 origin = (1,0);
-scale = (-1.2,1);
+scale = (-1,1);
 type = Corner;
 },
 {
 name = _corner.left.uppercase;
 origin = (1,3);
-scale = (1.2,1);
 type = Corner;
 },
 {
@@ -153,10 +152,10 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(436,196,l),
-(647,675,l),
-(526,675,l),
-(379,306,l),
+(432,196,l),
+(653,675,l),
+(536,675,l),
+(369,306,l),
 (421,306,l),
 (234,675,l),
 (-10,675,l),
@@ -189,7 +188,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 675;
+width = 678;
 }
 );
 metricLeft = "=V";

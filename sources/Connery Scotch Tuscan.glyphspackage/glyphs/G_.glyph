@@ -81,14 +81,14 @@ hints = (
 {
 name = _corner.left.lowercase;
 origin = (0,5);
-scale = (0.9,0.8);
+scale = (0.9,0.9);
 type = Corner;
 },
 {
 name = _corner.left.lowercase;
 options = 2;
 origin = (0,6);
-scale = (-0.9,0.64);
+scale = (-0.9,0.77);
 type = Corner;
 }
 );
@@ -97,10 +97,10 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(422,-8,o),
-(486,34,o),
-(522,77,c),
-(534,-8,l),
+(407,-8,o),
+(464,21,o),
+(501,55,c),
+(516,-8,l),
 (635,-8,l),
 (635,345,l),
 (467,345,l),

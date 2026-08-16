@@ -1,4 +1,5 @@
 {
+color = 4;
 glyphname = n;
 kernLeft = n;
 kernRight = n;
