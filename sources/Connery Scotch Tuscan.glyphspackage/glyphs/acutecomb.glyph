@@ -1,4 +1,5 @@
 {
+color = 4;
 glyphname = acutecomb;
 kernLeft = acutecomb;
 kernRight = acutecomb;
@@ -7,11 +8,7 @@ layers = (
 anchors = (
 {
 name = _top;
-pos = (94,481);
-},
-{
-name = _topright;
-pos = (26,481);
+pos = (50,481);
 }
 );
 background = {
@@ -44,12 +41,12 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(183,604,ls),
-(244,636,o),
-(169,746,o),
+(197,588,ls),
+(271,627,o),
+(174,751,o),
 (122,695,cs),
 (0,564,l),
-(27,523,l)
+(41,507,l)
 );
 }
 );
@@ -69,7 +66,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 206;
+width = 224;
 }
 );
 unicode = 769;

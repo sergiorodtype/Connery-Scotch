@@ -1,4 +1,5 @@
 {
+color = 4;
 glyphname = grave;
 kernLeft = grave;
 kernRight = grave;
@@ -30,7 +31,7 @@ layerId = "59504889-CB00-402A-85FD-B384B1F06D0E";
 shapes = (
 {
 alignment = 1;
-pos = (206,0);
+pos = (224,0);
 ref = acutecomb;
 scale = (-1,1);
 }
@@ -51,7 +52,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 206;
+width = 224;
 }
 );
 unicode = 96;

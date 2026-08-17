@@ -1,4 +1,5 @@
 {
+color = 4;
 glyphname = six.tosf;
 kernLeft = six.tf;
 kernRight = six.tf;

@@ -21,7 +21,7 @@ shapes = (
 ref = idotless;
 },
 {
-pos = (109,0);
+pos = (153,0);
 ref = acutecomb;
 }
 );

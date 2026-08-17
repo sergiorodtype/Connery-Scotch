@@ -1,4 +1,5 @@
 {
+color = 4;
 glyphname = circumflexcomb;
 kernLeft = circumflexcomb;
 kernRight = circumflexcomb;
@@ -53,13 +54,13 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(137,598,l),
-(248,533,l),
-(276,570,l),
-(151,701,l),
-(128,701,l),
-(1,570,l),
-(29,533,l)
+(137,586,l),
+(254,527,l),
+(286,570,l),
+(165,700,l),
+(114,700,l),
+(-9,570,l),
+(22,527,l)
 );
 }
 );

@@ -1,4 +1,5 @@
 {
+color = 4;
 glyphname = circumflexcomb_acutecomb;
 layers = (
 {
@@ -34,8 +35,9 @@ alignment = 1;
 ref = circumflexcomb;
 },
 {
+alignment = -1;
 anchor = topright;
-pos = (191,129);
+pos = (199,129);
 ref = acutecomb;
 }
 );

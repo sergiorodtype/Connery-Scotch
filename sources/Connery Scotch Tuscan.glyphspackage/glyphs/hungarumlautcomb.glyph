@@ -1,4 +1,5 @@
 {
+color = 4;
 glyphname = hungarumlautcomb;
 kernLeft = acutecomb;
 kernRight = acutecomb;
@@ -59,7 +60,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 395;
+width = 414;
 }
 );
 unicode = 779;

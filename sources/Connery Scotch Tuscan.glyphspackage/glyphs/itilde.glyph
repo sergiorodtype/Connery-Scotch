@@ -21,7 +21,7 @@ shapes = (
 ref = idotless;
 },
 {
-pos = (45,0);
+pos = (46,0);
 ref = tildecomb;
 }
 );

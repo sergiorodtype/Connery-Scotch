@@ -71,7 +71,7 @@ type = Corner;
 }
 );
 layerId = "59504889-CB00-402A-85FD-B384B1F06D0E";
-metricRight = "=n-6";
+metricRight = "=n-7";
 shapes = (
 {
 closed = 1;
@@ -103,7 +103,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 572;
+width = 571;
 }
 );
 metricLeft = "=n-16";

@@ -23,7 +23,7 @@ ref = e;
 },
 {
 anchor = top;
-pos = (155,-1);
+pos = (149,-1);
 ref = circumflexcomb;
 }
 );
@@ -43,7 +43,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 552;
+width = 549;
 }
 );
 unicode = 234;

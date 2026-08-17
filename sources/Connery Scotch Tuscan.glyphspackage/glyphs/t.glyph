@@ -81,7 +81,7 @@ nodes = (
 );
 };
 layerId = "59504889-CB00-402A-85FD-B384B1F06D0E";
-metricRight = "=n+7";
+metricRight = "=n+0";
 shapes = (
 {
 closed = 1;
@@ -143,7 +143,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 431;
+width = 424;
 }
 );
 metricLeft = "=n-17";

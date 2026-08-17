@@ -19,10 +19,6 @@ layerId = "59504889-CB00-402A-85FD-B384B1F06D0E";
 shapes = (
 {
 ref = a;
-},
-{
-pos = (184,0);
-ref = brevecomb_tildecomb;
 }
 );
 userData = {
@@ -41,7 +37,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 638;
+width = 632;
 }
 );
 unicode = 7861;

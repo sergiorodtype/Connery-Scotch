@@ -21,7 +21,7 @@ alignment = 1;
 ref = brevecomb;
 },
 {
-pos = (-15,160);
+pos = (-1,160);
 ref = gravecomb;
 }
 );
@@ -41,7 +41,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 214;
+width = 242;
 }
 );
 }

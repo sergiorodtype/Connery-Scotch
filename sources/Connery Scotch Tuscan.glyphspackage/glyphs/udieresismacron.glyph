@@ -29,7 +29,7 @@ pos = (151,0);
 ref = dieresiscomb;
 },
 {
-pos = (205,168);
+pos = (198,175);
 ref = macroncomb;
 }
 );

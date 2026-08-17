@@ -1,4 +1,5 @@
 {
+color = 4;
 glyphname = Delta;
 kernLeft = A;
 kernRight = A;

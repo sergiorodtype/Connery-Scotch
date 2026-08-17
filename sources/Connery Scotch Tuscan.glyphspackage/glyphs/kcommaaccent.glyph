@@ -21,7 +21,7 @@ shapes = (
 ref = k;
 },
 {
-pos = (286,0);
+pos = (284,0);
 ref = commaaccentcomb;
 }
 );
@@ -41,7 +41,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 714;
+width = 712;
 }
 );
 unicode = 311;

@@ -6,12 +6,8 @@ layers = (
 {
 anchors = (
 {
-name = _top;
-pos = (175,481);
-},
-{
 name = top;
-pos = (175,649);
+pos = (168,656);
 }
 );
 background = {

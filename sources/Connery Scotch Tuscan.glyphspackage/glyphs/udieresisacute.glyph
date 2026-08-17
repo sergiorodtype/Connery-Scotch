@@ -29,7 +29,7 @@ pos = (151,0);
 ref = dieresiscomb;
 },
 {
-pos = (232,168);
+pos = (269,175);
 ref = acutecomb;
 }
 );

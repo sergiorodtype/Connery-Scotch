@@ -12,7 +12,7 @@ pos = (429,0);
 },
 {
 name = top;
-pos = (439,675);
+pos = (416,675);
 }
 );
 background = {
@@ -121,8 +121,8 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(655,0,l),
-(655,675,l),
+(656,0,l),
+(656,675,l),
 (563,675,l),
 (563,194,l),
 (601,220,l),
@@ -152,7 +152,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 765;
+width = 766;
 }
 );
 metricLeft = "=H";

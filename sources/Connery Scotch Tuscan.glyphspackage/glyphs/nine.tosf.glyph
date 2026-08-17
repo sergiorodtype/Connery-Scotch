@@ -1,4 +1,5 @@
 {
+color = 4;
 glyphname = nine.tosf;
 kernLeft = nine.tf;
 kernRight = nine.tf;

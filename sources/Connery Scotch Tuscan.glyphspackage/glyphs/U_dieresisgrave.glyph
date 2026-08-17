@@ -29,7 +29,7 @@ pos = (239,194);
 ref = dieresiscomb;
 },
 {
-pos = (292,362);
+pos = (285,369);
 ref = gravecomb;
 }
 );
@@ -49,7 +49,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 717;
+width = 718;
 }
 );
 unicode = 475;

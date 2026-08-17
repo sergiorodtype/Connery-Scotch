@@ -19,10 +19,6 @@ layerId = "59504889-CB00-402A-85FD-B384B1F06D0E";
 shapes = (
 {
 ref = A;
-},
-{
-pos = (282,194);
-ref = brevecomb_tildecomb;
 }
 );
 userData = {
