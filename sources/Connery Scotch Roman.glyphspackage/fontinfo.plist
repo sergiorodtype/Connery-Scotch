@@ -965,6 +965,7 @@ languagesystem latn TRK;
 languagesystem latn ROM;
 languagesystem latn MOL;
 languagesystem latn CAT;
+languagesystem latn NLD;
 ";
 name = Languagesystems;
 }
@@ -1026,25 +1027,43 @@ tag = ccmp;
 {
 automatic = 1;
 code = "script latn;
-
-language AZE CRT KAZ TAT TRK;
-lookup idotaccent {
+language AZE;
+lookup locl_latn_0 {
 	sub i by idotaccent;
-} idotaccent;
+} locl_latn_0;
+language CRT;
+lookup locl_latn_0;
+language KAZ;
+lookup locl_latn_0;
+language TAT;
+lookup locl_latn_0;
+language TRK;
+lookup locl_latn_0;
 
-language ROM MOL;
-lookup commaaccent {
+script latn;
+language ROM;
+lookup locl_latn_1 {
 	sub Scedilla by Scommaaccent;
 	sub scedilla by scommaaccent;
 	sub Tcedilla by Tcommaaccent;
 	sub tcedilla by tcommaaccent;
-} commaaccent;
+} locl_latn_1;
+language MOL;
+lookup locl_latn_1;
 
+script latn;
 language CAT;
-lookup puntvolatlig {
+lookup locl_latn_2 {
 	sub  l' periodcentered' l by ldot;
 	sub  L' periodcentered' L by Ldot;
-} puntvolatlig;
+} locl_latn_2;
+
+script latn;
+language NLD;
+lookup locl_latn_3 {
+	sub iacute j' by jacute;
+	sub Iacute J' by Jacute;
+} locl_latn_3;
 ";
 tag = locl;
 },
@@ -2143,6 +2162,7 @@ stemValues = (
 56,
 81
 );
+visible = 1;
 },
 {
 axesValues = (

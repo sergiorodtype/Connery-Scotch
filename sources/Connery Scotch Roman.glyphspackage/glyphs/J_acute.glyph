@@ -20,8 +20,8 @@ shapes = (
 ref = J;
 },
 {
-pos = (273,194);
-ref = acutecomb;
+pos = (263,194);
+ref = acute;
 }
 );
 userData = {
@@ -61,7 +61,7 @@ ref = J;
 },
 {
 pos = (281,194);
-ref = acutecomb;
+ref = acute;
 }
 );
 userData = {
@@ -101,7 +101,7 @@ ref = J;
 },
 {
 pos = (302,194);
-ref = acutecomb;
+ref = acute;
 }
 );
 userData = {
@@ -141,7 +141,7 @@ ref = J;
 },
 {
 pos = (262,194);
-ref = acutecomb;
+ref = acute;
 }
 );
 userData = {
@@ -181,7 +181,7 @@ ref = J;
 },
 {
 pos = (282,194);
-ref = acutecomb;
+ref = acute;
 }
 );
 userData = {
@@ -220,8 +220,8 @@ shapes = (
 ref = J;
 },
 {
-pos = (310,194);
-ref = acutecomb;
+pos = (318,194);
+ref = acute;
 }
 );
 userData = {

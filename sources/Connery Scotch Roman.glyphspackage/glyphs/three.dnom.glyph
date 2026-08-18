@@ -102,6 +102,9 @@ nodes = (
 }
 );
 };
+backgroundImage = {
+imagePath = "../../../../Desktop/Captura de pantalla 2026-08-17 a la(s) 22.08.23.png";
+};
 layerId = "46DCCA9C-8ACC-4B7E-AA11-BF84ACA4CBBA";
 shapes = (
 {
