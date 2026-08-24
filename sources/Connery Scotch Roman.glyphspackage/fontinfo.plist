@@ -1,5 +1,5 @@
 {
-.appVersion = "3531";
+.appVersion = "3532";
 .formatVersion = 3;
 axes = (
 {
@@ -2666,6 +2666,7 @@ name = fileName;
 value = "Connery Scotch VF";
 }
 );
+exports = 0;
 name = "Connery Scotch";
 properties = (
 {
@@ -2707,7 +2708,7 @@ value = "Connery Scotch Text Light";
 instanceInterpolations = {
 "46DCCA9C-8ACC-4B7E-AA11-BF84ACA4CBBA" = 1;
 };
-name = Light;
+name = "Text  Light";
 properties = (
 {
 key = compatibleFullNames;
@@ -2771,7 +2772,7 @@ instanceInterpolations = {
 "46DCCA9C-8ACC-4B7E-AA11-BF84ACA4CBBA" = 0.44;
 master01 = 0.56;
 };
-name = Book;
+name = "Text Book";
 properties = (
 {
 key = compatibleFullNames;
@@ -2838,7 +2839,7 @@ instanceInterpolations = {
 "59504889-CB00-402A-85FD-B384B1F06D0E" = 0.05645;
 master01 = 0.94355;
 };
-name = Roman;
+name = "Text Roman";
 properties = (
 {
 key = compatibleFullNames;
@@ -2904,7 +2905,7 @@ instanceInterpolations = {
 "59504889-CB00-402A-85FD-B384B1F06D0E" = 0.25;
 master01 = 0.75;
 };
-name = Semibold;
+name = "Text Semibold";
 properties = (
 {
 key = compatibleFullNames;
@@ -2973,7 +2974,7 @@ master01 = 0.55645;
 };
 isBold = 1;
 linkStyle = Roman;
-name = Bold;
+name = "Text Bold";
 properties = (
 {
 key = compatibleFullNames;
@@ -3040,7 +3041,7 @@ instanceInterpolations = {
 "59504889-CB00-402A-85FD-B384B1F06D0E" = 0.65323;
 master01 = 0.34677;
 };
-name = Extrabold;
+name = "Text Extrabold";
 properties = (
 {
 key = compatibleFullNames;
@@ -3107,7 +3108,7 @@ instanceInterpolations = {
 "59504889-CB00-402A-85FD-B384B1F06D0E" = 0.84677;
 master01 = 0.15323;
 };
-name = Heavy;
+name = "Text Heavy";
 properties = (
 {
 key = compatibleFullNames;
@@ -3173,7 +3174,7 @@ value = "Connery Scotch Text Black";
 instanceInterpolations = {
 "59504889-CB00-402A-85FD-B384B1F06D0E" = 1;
 };
-name = Black;
+name = "Text Black";
 properties = (
 {
 key = compatibleFullNames;
@@ -3239,7 +3240,7 @@ value = "Connery Scotch Display Light";
 instanceInterpolations = {
 m004 = 1;
 };
-name = Light;
+name = "Display Light";
 properties = (
 {
 key = compatibleFullNames;
@@ -3303,7 +3304,7 @@ instanceInterpolations = {
 m004 = 0.44;
 m005 = 0.56;
 };
-name = Book;
+name = "Display Book";
 properties = (
 {
 key = compatibleFullNames;
@@ -3367,7 +3368,7 @@ instanceInterpolations = {
 m005 = 0.94355;
 m006 = 0.05645;
 };
-name = Roman;
+name = "Display Roman";
 properties = (
 {
 key = compatibleFullNames;
@@ -3430,7 +3431,7 @@ instanceInterpolations = {
 m005 = 0.75;
 m006 = 0.25;
 };
-name = Semibold;
+name = "Display Semibold";
 properties = (
 {
 key = compatibleFullNames;
@@ -3496,7 +3497,7 @@ m006 = 0.44355;
 };
 isBold = 1;
 linkStyle = Roman;
-name = Bold;
+name = "Display Bold";
 properties = (
 {
 key = compatibleFullNames;
@@ -3560,7 +3561,7 @@ instanceInterpolations = {
 m005 = 0.34677;
 m006 = 0.65323;
 };
-name = Extrabold;
+name = "Display Extrabold";
 properties = (
 {
 key = compatibleFullNames;
@@ -3624,7 +3625,7 @@ instanceInterpolations = {
 m005 = 0.15323;
 m006 = 0.84677;
 };
-name = Heavy;
+name = "Display Heavy";
 properties = (
 {
 key = compatibleFullNames;
@@ -3687,7 +3688,7 @@ value = "Connery Scotch Display Black";
 instanceInterpolations = {
 m006 = 1;
 };
-name = Black;
+name = "Display Black";
 properties = (
 {
 key = compatibleFullNames;
@@ -5305,7 +5306,7 @@ Aring = -30;
 "@MMK_L_K" = {
 "@MMK_R_A" = 20;
 "@MMK_R_J" = -14;
-"@MMK_R_a" = -30;
+"@MMK_R_a" = 0;
 "@MMK_R_o" = -28;
 "@MMK_R_o.smcp" = -32;
 "@MMK_R_u" = -22;
@@ -7547,7 +7548,7 @@ Aring = -30;
 "@MMK_L_K" = {
 "@MMK_R_A" = 20;
 "@MMK_R_J" = -14;
-"@MMK_R_a" = -30;
+"@MMK_R_a" = 0;
 "@MMK_R_o" = -28;
 "@MMK_R_o.smcp" = -32;
 "@MMK_R_u" = -22;

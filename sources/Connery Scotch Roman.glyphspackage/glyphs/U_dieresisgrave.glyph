@@ -1,5 +1,5 @@
 {
-color = 4;
+color = (171,242,97,255);
 glyphname = Udieresisgrave;
 kernLeft = U;
 kernRight = U;
