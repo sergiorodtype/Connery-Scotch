@@ -8,11 +8,11 @@ layers = (
 background = {
 shapes = (
 {
-pos = (11638,0);
+pos = (11684,0);
 ref = Uhorn;
 },
 {
-pos = (11889,194);
+pos = (11935,194);
 ref = tildecomb;
 }
 );
@@ -50,11 +50,11 @@ width = 745;
 background = {
 shapes = (
 {
-pos = (7590,0);
+pos = (7620,0);
 ref = Uhorn;
 },
 {
-pos = (7861,194);
+pos = (7891,194);
 ref = tildecomb;
 }
 );
@@ -92,11 +92,11 @@ width = 791;
 background = {
 shapes = (
 {
-pos = (3016,0);
+pos = (3028,0);
 ref = Uhorn;
 },
 {
-pos = (3282,194);
+pos = (3294,194);
 ref = tildecomb;
 }
 );
@@ -134,11 +134,11 @@ width = 890;
 background = {
 shapes = (
 {
-pos = (16698,0);
+pos = (16764,0);
 ref = Uhorn;
 },
 {
-pos = (16949,194);
+pos = (17015,194);
 ref = tildecomb;
 }
 );
@@ -176,11 +176,11 @@ width = 734;
 background = {
 shapes = (
 {
-pos = (7590,0);
+pos = (7620,0);
 ref = Uhorn;
 },
 {
-pos = (7861,194);
+pos = (7891,194);
 ref = tildecomb;
 }
 );
@@ -218,11 +218,11 @@ width = 794;
 background = {
 shapes = (
 {
-pos = (5060,0);
+pos = (5080,0);
 ref = Uhorn;
 },
 {
-pos = (5326,194);
+pos = (5346,194);
 ref = tildecomb;
 }
 );
