@@ -148,7 +148,7 @@ ref = circumflex.sc;
 },
 {
 anchor = topright;
-pos = (180,100);
+pos = (184,108);
 ref = hookabove.sc;
 }
 );

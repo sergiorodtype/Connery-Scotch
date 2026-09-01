@@ -106,7 +106,7 @@ shapes = (
 ref = a;
 },
 {
-pos = (184,0);
+pos = (180,0);
 ref = brevecomb_tildecomb;
 }
 );
@@ -126,7 +126,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 637;
+width = 633;
 },
 {
 background = {
@@ -230,7 +230,7 @@ shapes = (
 ref = a;
 },
 {
-pos = (193,0);
+pos = (189,0);
 ref = brevecomb_tildecomb;
 }
 );
@@ -250,7 +250,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 616;
+width = 612;
 }
 );
 unicode = 7861;

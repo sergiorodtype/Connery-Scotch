@@ -184,7 +184,7 @@ pos = (126,628);
 },
 {
 name = topright;
-pos = (216,581);
+pos = (220,589);
 }
 );
 background = {

@@ -108,7 +108,7 @@ ref = a;
 },
 {
 anchor = top;
-pos = (153,0);
+pos = (149,0);
 ref = circumflexcomb;
 }
 );
@@ -128,7 +128,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 637;
+width = 633;
 },
 {
 background = {
@@ -234,7 +234,7 @@ ref = a;
 },
 {
 anchor = top;
-pos = (162,0);
+pos = (158,0);
 ref = circumflexcomb;
 }
 );
@@ -254,7 +254,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 616;
+width = 612;
 }
 );
 unicode = 226;
