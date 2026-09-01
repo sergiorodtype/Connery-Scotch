@@ -90,25 +90,25 @@ hints = (
 {
 name = _corner.left.uppercase;
 options = 1;
-origin = (0,1);
+origin = (0,0);
 scale = (-0.9,1);
 type = Corner;
 },
 {
 name = _corner.left.leg.uppercase;
-origin = (0,4);
+origin = (0,3);
 type = Corner;
 },
 {
 name = _corner.left.leg.uppercase;
 options = 1;
-origin = (0,5);
+origin = (0,4);
 scale = (-1.31,1);
 type = Corner;
 },
 {
 name = _corner.left.leg.lowercase;
-origin = (0,8);
+origin = (0,7);
 type = Corner;
 }
 );
@@ -117,9 +117,8 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(80,0,l),
-(160,0,l),
-(354,521,l),
+(163,0,l),
+(339,521,l),
 (289,521,l),
 (482,0,l),
 (732,0,l),
