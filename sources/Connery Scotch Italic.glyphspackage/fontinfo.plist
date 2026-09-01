@@ -1,5 +1,5 @@
 {
-.appVersion = "3530";
+.appVersion = "3532";
 .formatVersion = 3;
 axes = (
 {
@@ -1262,6 +1262,15 @@ pos = -188;
 size = -8;
 }
 );
+},
+{
+name = "Axis Location";
+value = (
+{
+Axis = "Optical size";
+Location = 10;
+}
+);
 }
 );
 iconName = Light;
@@ -1356,6 +1365,15 @@ pos = -188;
 size = -8;
 }
 );
+},
+{
+name = "Axis Location";
+value = (
+{
+Axis = "Optical size";
+Location = 10;
+}
+);
 }
 );
 id = m005;
@@ -1447,6 +1465,19 @@ size = 8;
 {
 pos = -188;
 size = -8;
+}
+);
+},
+{
+name = "Axis Location";
+value = (
+{
+Axis = Weight;
+Location = "900";
+},
+{
+Axis = "Optical size";
+Location = 10;
 }
 );
 }
@@ -1543,6 +1574,19 @@ pos = -188;
 size = -8;
 }
 );
+},
+{
+name = "Axis Location";
+value = (
+{
+Axis = Weight;
+Location = "300";
+},
+{
+Axis = "Optical size";
+Location = "100";
+}
+);
 }
 );
 iconName = Light;
@@ -1635,6 +1679,19 @@ size = 8;
 {
 pos = -188;
 size = -8;
+}
+);
+},
+{
+name = "Axis Location";
+value = (
+{
+Axis = Weight;
+Location = "400";
+},
+{
+Axis = "Optical size";
+Location = "100";
 }
 );
 }
@@ -1730,6 +1787,19 @@ pos = -188;
 size = -8;
 }
 );
+},
+{
+name = "Axis Location";
+value = (
+{
+Axis = Weight;
+Location = "900";
+},
+{
+Axis = "Optical size";
+Location = 100;
+}
+);
 }
 );
 iconName = Bold;
@@ -1777,6 +1847,19 @@ customParameters = (
 {
 name = fileName;
 value = "Connery Scotch Italic VF";
+},
+{
+name = "Axis Location";
+value = (
+{
+Axis = Weight;
+Location = "400";
+},
+{
+Axis = "Optical size";
+Location = 0;
+}
+);
 }
 );
 name = "Connery Scotch Italic";
@@ -1815,6 +1898,19 @@ customParameters = (
 {
 name = fileName;
 value = "Connery Scotch Text Light Italic";
+},
+{
+name = "Axis Location";
+value = (
+{
+Axis = Weight;
+Location = "300";
+},
+{
+Axis = "Optical size";
+Location = "100";
+}
+);
 }
 );
 instanceInterpolations = {
@@ -1878,6 +1974,19 @@ customParameters = (
 {
 name = fileName;
 value = "Connery Scotch Text Book Italic";
+},
+{
+name = "Axis Location";
+value = (
+{
+Axis = Weight;
+Location = "350";
+},
+{
+Axis = "Optical size";
+Location = 10;
+}
+);
 }
 );
 instanceInterpolations = {
@@ -1942,6 +2051,19 @@ customParameters = (
 {
 name = fileName;
 value = "Connery Scotch Text Roman Italic";
+},
+{
+name = "Axis Location";
+value = (
+{
+Axis = Weight;
+Location = "400";
+},
+{
+Axis = "Optical size";
+Location = 10;
+}
+);
 }
 );
 instanceInterpolations = {
@@ -2005,6 +2127,19 @@ customParameters = (
 {
 name = fileName;
 value = "Connery Scotch Text Semibold Italic";
+},
+{
+name = "Axis Location";
+value = (
+{
+Axis = Weight;
+Location = "600";
+},
+{
+Axis = "Optical size";
+Location = 10;
+}
+);
 }
 );
 instanceInterpolations = {
@@ -2069,6 +2204,19 @@ customParameters = (
 {
 name = fileName;
 value = "Connery Scotch Text Bold Italic";
+},
+{
+name = "Axis Location";
+value = (
+{
+Axis = Weight;
+Location = "700";
+},
+{
+Axis = "Optical size";
+Location = 10;
+}
+);
 }
 );
 instanceInterpolations = {
@@ -2134,6 +2282,19 @@ customParameters = (
 {
 name = fileName;
 value = "Connery Scotch Text Extrabold Italic";
+},
+{
+name = "Axis Location";
+value = (
+{
+Axis = Weight;
+Location = "800";
+},
+{
+Axis = "Optical size";
+Location = 10;
+}
+);
 }
 );
 instanceInterpolations = {
@@ -2198,6 +2359,19 @@ customParameters = (
 {
 name = fileName;
 value = "Connery Scotch Text Heavy Italic";
+},
+{
+name = "Axis Location";
+value = (
+{
+Axis = Weight;
+Location = "850";
+},
+{
+Axis = "Optical size";
+Location = 10;
+}
+);
 }
 );
 instanceInterpolations = {
@@ -2262,6 +2436,19 @@ customParameters = (
 {
 name = fileName;
 value = "Connery Scotch Text Black Italic";
+},
+{
+name = "Axis Location";
+value = (
+{
+Axis = Weight;
+Location = "900";
+},
+{
+Axis = "Optical size";
+Location = 10;
+}
+);
 }
 );
 instanceInterpolations = {
@@ -2325,6 +2512,19 @@ customParameters = (
 {
 name = fileName;
 value = "Connery Scotch Display Light Italic";
+},
+{
+name = "Axis Location";
+value = (
+{
+Axis = Weight;
+Location = "300";
+},
+{
+Axis = "Optical size";
+Location = "100";
+}
+);
 }
 );
 instanceInterpolations = {
@@ -2388,6 +2588,19 @@ customParameters = (
 {
 name = fileName;
 value = "Connery Scotch Display Book Italic";
+},
+{
+name = "Axis Location";
+value = (
+{
+Axis = Weight;
+Location = "350";
+},
+{
+Axis = "Optical size";
+Location = 100;
+}
+);
 }
 );
 instanceInterpolations = {
@@ -2452,6 +2665,19 @@ customParameters = (
 {
 name = fileName;
 value = "Connery Scotch Display Roman Italic";
+},
+{
+name = "Axis Location";
+value = (
+{
+Axis = Weight;
+Location = "400";
+},
+{
+Axis = "Optical size";
+Location = 100;
+}
+);
 }
 );
 instanceInterpolations = {
@@ -2515,6 +2741,19 @@ customParameters = (
 {
 name = fileName;
 value = "Connery Scotch Display Semibold Italic";
+},
+{
+name = "Axis Location";
+value = (
+{
+Axis = Weight;
+Location = "600";
+},
+{
+Axis = "Optical size";
+Location = 100;
+}
+);
 }
 );
 instanceInterpolations = {
@@ -2579,6 +2818,19 @@ customParameters = (
 {
 name = fileName;
 value = "Connery Scotch Display Bold Italic";
+},
+{
+name = "Axis Location";
+value = (
+{
+Axis = Weight;
+Location = "700";
+},
+{
+Axis = "Optical size";
+Location = 100;
+}
+);
 }
 );
 instanceInterpolations = {
@@ -2644,6 +2896,19 @@ customParameters = (
 {
 name = fileName;
 value = "Connery Scotch Display Extrabold Italic";
+},
+{
+name = "Axis Location";
+value = (
+{
+Axis = Weight;
+Location = "800";
+},
+{
+Axis = "Optical size";
+Location = 100;
+}
+);
 }
 );
 instanceInterpolations = {
@@ -2708,6 +2973,19 @@ customParameters = (
 {
 name = fileName;
 value = "Connery Scotch Display Heavy Italic";
+},
+{
+name = "Axis Location";
+value = (
+{
+Axis = Weight;
+Location = "850";
+},
+{
+Axis = "Optical size";
+Location = 100;
+}
+);
 }
 );
 instanceInterpolations = {
@@ -2772,6 +3050,19 @@ customParameters = (
 {
 name = fileName;
 value = "Connery Scotch Display Black Italic";
+},
+{
+name = "Axis Location";
+value = (
+{
+Axis = Weight;
+Location = "900";
+},
+{
+Axis = "Optical size";
+Location = 100;
+}
+);
 }
 );
 instanceInterpolations = {

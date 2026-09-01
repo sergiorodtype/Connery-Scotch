@@ -12,48 +12,6 @@ ref = o;
 },
 {
 alignment = -1;
-pos = (343,0);
-ref = e;
-}
-);
-};
-layerId = master01;
-shapes = (
-{
-ref = o;
-},
-{
-alignment = -1;
-pos = (348,0);
-ref = e;
-}
-);
-userData = {
-com.hugojourdan.ColorFlow = {
-"0" = 0;
-"1" = 0;
-"10" = 0;
-"11" = 0;
-"2" = 0;
-"3" = 0;
-"4" = 0;
-"5" = 0;
-"6" = 0;
-"7" = 0;
-"8" = 0;
-"9" = 0;
-};
-};
-width = 846;
-},
-{
-background = {
-shapes = (
-{
-ref = o;
-},
-{
-alignment = -1;
 pos = (356,0);
 ref = e;
 }
@@ -180,48 +138,6 @@ ref = o;
 },
 {
 alignment = -1;
-pos = (343,0);
-ref = e;
-}
-);
-};
-layerId = m005;
-shapes = (
-{
-ref = o;
-},
-{
-alignment = -1;
-pos = (344,0);
-ref = e;
-}
-);
-userData = {
-com.hugojourdan.ColorFlow = {
-"0" = 0;
-"1" = 0;
-"10" = 0;
-"11" = 0;
-"2" = 0;
-"3" = 0;
-"4" = 0;
-"5" = 0;
-"6" = 0;
-"7" = 0;
-"8" = 0;
-"9" = 0;
-};
-};
-width = 841;
-},
-{
-background = {
-shapes = (
-{
-ref = o;
-},
-{
-alignment = -1;
 pos = (313,0);
 ref = e;
 }
@@ -255,6 +171,66 @@ com.hugojourdan.ColorFlow = {
 };
 };
 width = 885;
+},
+{
+layerId = "04CA16E4-B033-4EBE-9215-5C79DEB94EA3";
+shapes = (
+{
+ref = o;
+},
+{
+alignment = -1;
+pos = (347.548,0);
+ref = e;
+}
+);
+userData = {
+com.hugojourdan.ColorFlow = {
+"0" = 0;
+"1" = 0;
+"10" = 0;
+"11" = 0;
+"2" = 0;
+"3" = 0;
+"4" = 0;
+"5" = 0;
+"6" = 0;
+"7" = 0;
+"8" = 0;
+"9" = 0;
+};
+};
+width = 846;
+},
+{
+layerId = "F810EFBB-E4F7-48A0-B649-805841C3D9D7";
+shapes = (
+{
+ref = o;
+},
+{
+alignment = -1;
+pos = (343.379,0);
+ref = e;
+}
+);
+userData = {
+com.hugojourdan.ColorFlow = {
+"0" = 0;
+"1" = 0;
+"10" = 0;
+"11" = 0;
+"2" = 0;
+"3" = 0;
+"4" = 0;
+"5" = 0;
+"6" = 0;
+"7" = 0;
+"8" = 0;
+"9" = 0;
+};
+};
+width = 840;
 }
 );
 metricLeft = o;

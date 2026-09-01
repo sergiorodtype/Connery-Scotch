@@ -8,60 +8,6 @@ layers = (
 anchors = (
 {
 name = _top;
-pos = (73,481);
-},
-{
-name = _topright;
-pos = (17,481);
-}
-);
-background = {
-anchors = (
-{
-name = _top;
-pos = (73,481);
-},
-{
-name = _topright;
-pos = (17,481);
-}
-);
-shapes = (
-{
-alignment = 1;
-ref = acutecomb;
-}
-);
-};
-layerId = master01;
-shapes = (
-{
-alignment = 1;
-ref = acutecomb;
-}
-);
-userData = {
-com.hugojourdan.ColorFlow = {
-"0" = 0;
-"1" = 0;
-"10" = 0;
-"11" = 0;
-"2" = 0;
-"3" = 0;
-"4" = 0;
-"5" = 0;
-"6" = 0;
-"7" = 0;
-"8" = 0;
-"9" = 0;
-};
-};
-width = 166;
-},
-{
-anchors = (
-{
-name = _top;
 pos = (60,481);
 },
 {
@@ -224,60 +170,6 @@ width = 133;
 anchors = (
 {
 name = _top;
-pos = (69,481);
-},
-{
-name = _topright;
-pos = (18,481);
-}
-);
-background = {
-anchors = (
-{
-name = _top;
-pos = (69,481);
-},
-{
-name = _topright;
-pos = (18,481);
-}
-);
-shapes = (
-{
-alignment = 1;
-ref = acutecomb;
-}
-);
-};
-layerId = m005;
-shapes = (
-{
-alignment = 1;
-ref = acutecomb;
-}
-);
-userData = {
-com.hugojourdan.ColorFlow = {
-"0" = 0;
-"1" = 0;
-"10" = 0;
-"11" = 0;
-"2" = 0;
-"3" = 0;
-"4" = 0;
-"5" = 0;
-"6" = 0;
-"7" = 0;
-"8" = 0;
-"9" = 0;
-};
-};
-width = 163;
-},
-{
-anchors = (
-{
-name = _top;
 pos = (78,481);
 },
 {
@@ -327,6 +219,78 @@ com.hugojourdan.ColorFlow = {
 };
 };
 width = 203;
+},
+{
+anchors = (
+{
+name = _top;
+pos = (74.185,481);
+},
+{
+name = _topright;
+pos = (18.073,481);
+}
+);
+layerId = "04CA16E4-B033-4EBE-9215-5C79DEB94EA3";
+shapes = (
+{
+alignment = 1;
+ref = acutecomb;
+}
+);
+userData = {
+com.hugojourdan.ColorFlow = {
+"0" = 0;
+"1" = 0;
+"10" = 0;
+"11" = 0;
+"2" = 0;
+"3" = 0;
+"4" = 0;
+"5" = 0;
+"6" = 0;
+"7" = 0;
+"8" = 0;
+"9" = 0;
+};
+};
+width = 168;
+},
+{
+anchors = (
+{
+name = _top;
+pos = (69.508,481);
+},
+{
+name = _topright;
+pos = (18.339,481);
+}
+);
+layerId = "F810EFBB-E4F7-48A0-B649-805841C3D9D7";
+shapes = (
+{
+alignment = 1;
+ref = acutecomb;
+}
+);
+userData = {
+com.hugojourdan.ColorFlow = {
+"0" = 0;
+"1" = 0;
+"10" = 0;
+"11" = 0;
+"2" = 0;
+"3" = 0;
+"4" = 0;
+"5" = 0;
+"6" = 0;
+"7" = 0;
+"8" = 0;
+"9" = 0;
+};
+};
+width = 165;
 }
 );
 unicode = 180;

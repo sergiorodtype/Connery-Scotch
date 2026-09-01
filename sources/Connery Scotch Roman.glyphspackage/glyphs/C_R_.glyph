@@ -5,26 +5,6 @@ kernLeft = CR;
 kernRight = CR;
 layers = (
 {
-layerId = master01;
-userData = {
-com.hugojourdan.ColorFlow = {
-"0" = 0;
-"1" = 0;
-"10" = 0;
-"11" = 0;
-"2" = 0;
-"3" = 0;
-"4" = 0;
-"5" = 0;
-"6" = 0;
-"7" = 0;
-"8" = 0;
-"9" = 0;
-};
-};
-width = 485;
-},
-{
 layerId = "46DCCA9C-8ACC-4B7E-AA11-BF84ACA4CBBA";
 userData = {
 com.hugojourdan.ColorFlow = {
@@ -85,7 +65,7 @@ com.hugojourdan.ColorFlow = {
 width = 485;
 },
 {
-layerId = m005;
+layerId = m006;
 userData = {
 com.hugojourdan.ColorFlow = {
 "0" = 0;
@@ -105,7 +85,27 @@ com.hugojourdan.ColorFlow = {
 width = 485;
 },
 {
-layerId = m006;
+layerId = "04CA16E4-B033-4EBE-9215-5C79DEB94EA3";
+userData = {
+com.hugojourdan.ColorFlow = {
+"0" = 0;
+"1" = 0;
+"10" = 0;
+"11" = 0;
+"2" = 0;
+"3" = 0;
+"4" = 0;
+"5" = 0;
+"6" = 0;
+"7" = 0;
+"8" = 0;
+"9" = 0;
+};
+};
+width = 485;
+},
+{
+layerId = "F810EFBB-E4F7-48A0-B649-805841C3D9D7";
 userData = {
 com.hugojourdan.ColorFlow = {
 "0" = 0;

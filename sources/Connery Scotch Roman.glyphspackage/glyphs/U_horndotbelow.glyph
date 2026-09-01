@@ -51,54 +51,11 @@ width = 768;
 background = {
 shapes = (
 {
-alignment = -1;
+pos = (3148,0);
 ref = Uhorn;
 },
 {
-pos = (318,0);
-ref = dotbelowcomb;
-}
-);
-};
-layerId = master01;
-metricRight = "=U-7";
-shapes = (
-{
-alignment = -1;
-ref = Uhorn;
-},
-{
-pos = (318,0);
-ref = dotbelowcomb;
-}
-);
-userData = {
-com.hugojourdan.ColorFlow = {
-"0" = 0;
-"1" = 0;
-"10" = 0;
-"11" = 0;
-"2" = 0;
-"3" = 0;
-"4" = 0;
-"5" = 0;
-"6" = 0;
-"7" = 0;
-"8" = 0;
-"9" = 0;
-};
-};
-width = 806;
-},
-{
-background = {
-shapes = (
-{
-pos = (3100,0);
-ref = Uhorn;
-},
-{
-pos = (3438,0);
+pos = (3486,0);
 ref = dotbelowcomb;
 }
 );
@@ -179,54 +136,11 @@ width = 767;
 background = {
 shapes = (
 {
-alignment = -1;
+pos = (5280,0);
 ref = Uhorn;
 },
 {
-pos = (318,0);
-ref = dotbelowcomb;
-}
-);
-};
-layerId = m005;
-metricRight = "=U-7";
-shapes = (
-{
-alignment = -1;
-ref = Uhorn;
-},
-{
-pos = (318,0);
-ref = dotbelowcomb;
-}
-);
-userData = {
-com.hugojourdan.ColorFlow = {
-"0" = 0;
-"1" = 0;
-"10" = 0;
-"11" = 0;
-"2" = 0;
-"3" = 0;
-"4" = 0;
-"5" = 0;
-"6" = 0;
-"7" = 0;
-"8" = 0;
-"9" = 0;
-};
-};
-width = 809;
-},
-{
-background = {
-shapes = (
-{
-pos = (5200,0);
-ref = Uhorn;
-},
-{
-pos = (5536,0);
+pos = (5616,0);
 ref = dotbelowcomb;
 }
 );
@@ -259,6 +173,66 @@ com.hugojourdan.ColorFlow = {
 };
 };
 width = 867;
+},
+{
+layerId = "04CA16E4-B033-4EBE-9215-5C79DEB94EA3";
+shapes = (
+{
+alignment = -1;
+ref = Uhorn;
+},
+{
+pos = (320,0);
+ref = dotbelowcomb;
+}
+);
+userData = {
+com.hugojourdan.ColorFlow = {
+"0" = 0;
+"1" = 0;
+"10" = 0;
+"11" = 0;
+"2" = 0;
+"3" = 0;
+"4" = 0;
+"5" = 0;
+"6" = 0;
+"7" = 0;
+"8" = 0;
+"9" = 0;
+};
+};
+width = 810.74194;
+},
+{
+layerId = "F810EFBB-E4F7-48A0-B649-805841C3D9D7";
+shapes = (
+{
+alignment = -1;
+ref = Uhorn;
+},
+{
+pos = (320,0);
+ref = dotbelowcomb;
+}
+);
+userData = {
+com.hugojourdan.ColorFlow = {
+"0" = 0;
+"1" = 0;
+"10" = 0;
+"11" = 0;
+"2" = 0;
+"3" = 0;
+"4" = 0;
+"5" = 0;
+"6" = 0;
+"7" = 0;
+"8" = 0;
+"9" = 0;
+};
+};
+width = 812.27419;
 }
 );
 unicode = 7920;

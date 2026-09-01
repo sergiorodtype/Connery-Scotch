@@ -56,174 +56,6 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(220,0,l),
-(220,675,l),
-(129,675,l),
-(129,0,l)
-);
-},
-{
-closed = 1;
-nodes = (
-(325,148,ls),
-(446,148,o),
-(573,217,o),
-(573,360,cs),
-(573,497,o),
-(461,535,o),
-(336,535,cs),
-(193,535,l),
-(218,459,l),
-(218,478,o),
-(230,493,o),
-(253,493,cs),
-(318,493,ls),
-(436,493,o),
-(463,420,o),
-(463,349,cs),
-(463,267,o),
-(413,194,o),
-(293,194,cs),
-(185,194,l),
-(185,148,l)
-);
-}
-);
-};
-hints = (
-{
-name = _corner.left.uppercase;
-options = 1;
-origin = (0,0);
-scale = (-1.5,1);
-type = Corner;
-},
-{
-name = _corner.left.uppercase;
-origin = (0,1);
-type = Corner;
-},
-{
-name = _corner.left.uppercase;
-options = 1;
-origin = (0,2);
-scale = (-1,1);
-type = Corner;
-},
-{
-name = _corner.left.uppercase;
-origin = (0,3);
-type = Corner;
-}
-);
-layerId = master01;
-shapes = (
-{
-closed = 1;
-nodes = (
-(220,0,l),
-(220,675,l),
-(129,675,l),
-(129,0,l)
-);
-},
-{
-closed = 1;
-nodes = (
-(325,148,ls),
-(446,148,o),
-(573,217,o),
-(573,360,cs),
-(573,497,o),
-(461,535,o),
-(336,535,cs),
-(193,535,l),
-(218,459,l),
-(218,478,o),
-(230,493,o),
-(253,493,cs),
-(318,493,ls),
-(436,493,o),
-(463,420,o),
-(463,349,cs),
-(463,267,o),
-(413,194,o),
-(293,194,cs),
-(185,194,l),
-(185,148,l)
-);
-}
-);
-userData = {
-com.hugojourdan.ColorFlow = {
-"0" = 0;
-"1" = 0;
-"10" = 0;
-"11" = 0;
-"2" = 0;
-"3" = 0;
-"4" = 0;
-"5" = 0;
-"6" = 0;
-"7" = 0;
-"8" = 0;
-"9" = 0;
-};
-};
-width = 605;
-},
-{
-background = {
-hints = (
-{
-name = _corner.left;
-options = 1;
-scale = (-1.5,1);
-type = Corner;
-},
-{
-name = _corner.left;
-type = Corner;
-},
-{
-name = _corner.left;
-options = 1;
-scale = (-1,1);
-type = Corner;
-},
-{
-name = _corner.left;
-type = Corner;
-},
-{
-name = _corner.left;
-options = 1;
-origin = (0,0);
-scale = (-1.5,1);
-type = Corner;
-},
-{
-name = _corner.left;
-origin = (0,1);
-type = Corner;
-},
-{
-name = _corner.left;
-options = 1;
-origin = (0,2);
-scale = (-1,1);
-type = Corner;
-},
-{
-name = _corner.left;
-origin = (0,3);
-type = Corner;
-}
-);
-shapes = (
-{
-closed = 1;
-nodes = (
 (195,0,l),
 (195,675,l),
 (126,675,l),
@@ -668,154 +500,6 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(220,0,l),
-(220,675,l),
-(129,675,l),
-(129,0,l)
-);
-},
-{
-closed = 1;
-nodes = (
-(325,148,ls),
-(446,148,o),
-(573,217,o),
-(573,360,cs),
-(573,497,o),
-(461,535,o),
-(336,535,cs),
-(193,535,l),
-(218,465,l),
-(218,484,o),
-(230,499,o),
-(253,499,cs),
-(318,499,ls),
-(436,499,o),
-(463,418,o),
-(463,351,cs),
-(463,261,o),
-(413,190,o),
-(293,190,cs),
-(185,190,l),
-(185,148,l)
-);
-}
-);
-};
-hints = (
-{
-name = _corner.left.uppercase;
-options = 1;
-origin = (0,0);
-scale = (-1.5,1);
-type = Corner;
-},
-{
-name = _corner.left.uppercase;
-origin = (0,1);
-type = Corner;
-},
-{
-name = _corner.left.uppercase;
-options = 1;
-origin = (0,2);
-scale = (-1,1);
-type = Corner;
-},
-{
-name = _corner.left.uppercase;
-origin = (0,3);
-type = Corner;
-}
-);
-layerId = m005;
-shapes = (
-{
-closed = 1;
-nodes = (
-(220,0,l),
-(220,675,l),
-(129,675,l),
-(129,0,l)
-);
-},
-{
-closed = 1;
-nodes = (
-(325,148,ls),
-(446,148,o),
-(573,217,o),
-(573,360,cs),
-(573,497,o),
-(461,535,o),
-(336,535,cs),
-(193,535,l),
-(218,465,l),
-(218,484,o),
-(230,499,o),
-(253,499,cs),
-(318,499,ls),
-(436,499,o),
-(463,418,o),
-(463,351,cs),
-(463,261,o),
-(413,190,o),
-(293,190,cs),
-(185,190,l),
-(185,148,l)
-);
-}
-);
-userData = {
-com.hugojourdan.ColorFlow = {
-"0" = 0;
-"1" = 0;
-"10" = 0;
-"11" = 0;
-"2" = 0;
-"3" = 0;
-"4" = 0;
-"5" = 0;
-"6" = 0;
-"7" = 0;
-"8" = 0;
-"9" = 0;
-};
-};
-width = 605;
-},
-{
-background = {
-hints = (
-{
-name = _corner.left;
-options = 1;
-origin = (0,0);
-scale = (-1.5,1);
-type = Corner;
-},
-{
-name = _corner.left;
-origin = (0,1);
-type = Corner;
-},
-{
-name = _corner.left;
-options = 1;
-origin = (0,2);
-scale = (-1,1);
-type = Corner;
-},
-{
-name = _corner.left;
-origin = (0,3);
-type = Corner;
-}
-);
-shapes = (
-{
-closed = 1;
-nodes = (
 (329,0,l),
 (329,675,l),
 (122,675,l),
@@ -931,6 +615,172 @@ com.hugojourdan.ColorFlow = {
 };
 };
 width = 736;
+},
+{
+hints = (
+{
+name = _corner.left.uppercase;
+options = 1;
+origin = (0,0);
+scale = (-1.5,1);
+type = Corner;
+},
+{
+name = _corner.left.uppercase;
+options = 1;
+origin = (0,2);
+scale = (-1,1);
+type = Corner;
+},
+{
+name = _corner.left.uppercase;
+origin = (0,3);
+type = Corner;
+},
+{
+name = _corner.left.uppercase;
+origin = (0,1);
+type = Corner;
+}
+);
+layerId = "04CA16E4-B033-4EBE-9215-5C79DEB94EA3";
+shapes = (
+{
+closed = 1;
+nodes = (
+(226.153,0,l),
+(226.153,675,l),
+(128.605,675,l),
+(128.605,0,l)
+);
+},
+{
+closed = 1;
+nodes = (
+(330.589,148,ls),
+(452.605,148,o),
+(580.677,217,o),
+(580.677,360,cs),
+(580.677,497,o),
+(467.21,535,o),
+(340.798,535,cs),
+(199.21,535,l),
+(224.21,458.492,l),
+(224.21,477.774,o),
+(236.21,492.492,o),
+(259.21,492.492,cs),
+(323.363,492.492,ls),
+(439.274,492.492,o),
+(465.823,419.435,o),
+(465.823,349.113,cs),
+(465.823,267,o),
+(416.613,194.339,o),
+(299.21,194.339,cs),
+(191.21,194.339,l),
+(191.21,148,l)
+);
+}
+);
+userData = {
+com.hugojourdan.ColorFlow = {
+"0" = 0;
+"1" = 0;
+"10" = 0;
+"11" = 0;
+"2" = 0;
+"3" = 0;
+"4" = 0;
+"5" = 0;
+"6" = 0;
+"7" = 0;
+"8" = 0;
+"9" = 0;
+};
+};
+width = 610;
+},
+{
+hints = (
+{
+name = _corner.left.uppercase;
+options = 1;
+origin = (0,0);
+scale = (-1.5,1);
+type = Corner;
+},
+{
+name = _corner.left.uppercase;
+options = 1;
+origin = (0,2);
+scale = (-1,1);
+type = Corner;
+},
+{
+name = _corner.left.uppercase;
+origin = (0,3);
+type = Corner;
+},
+{
+name = _corner.left.uppercase;
+origin = (0,1);
+type = Corner;
+}
+);
+layerId = "F810EFBB-E4F7-48A0-B649-805841C3D9D7";
+shapes = (
+{
+closed = 1;
+nodes = (
+(226.153,0,l),
+(226.153,675,l),
+(128.605,675,l),
+(128.605,0,l)
+);
+},
+{
+closed = 1;
+nodes = (
+(330.589,148,ls),
+(452.605,148,o),
+(580.677,217,o),
+(580.677,360,cs),
+(580.677,497,o),
+(467.21,535,o),
+(340.798,535,cs),
+(199.21,535,l),
+(224.21,464.718,l),
+(224.21,484,o),
+(236.21,498.718,o),
+(259.21,498.718,cs),
+(323.363,498.718,ls),
+(439.274,498.718,o),
+(465.823,417.831,o),
+(465.823,351,cs),
+(465.823,261,o),
+(416.613,189.944,o),
+(299.21,189.944,cs),
+(191.21,189.944,l),
+(191.21,148,l)
+);
+}
+);
+userData = {
+com.hugojourdan.ColorFlow = {
+"0" = 0;
+"1" = 0;
+"10" = 0;
+"11" = 0;
+"2" = 0;
+"3" = 0;
+"4" = 0;
+"5" = 0;
+"6" = 0;
+"7" = 0;
+"8" = 0;
+"9" = 0;
+};
+};
+width = 609;
 }
 );
 metricLeft = "=H";

@@ -6,12 +6,12 @@ layers = (
 background = {
 shapes = (
 {
-pos = (16640,0);
+pos = (16896,0);
 ref = jdotless;
 },
 {
 alignment = 1;
-pos = (16729,0);
+pos = (16985,0);
 ref = acute;
 }
 );
@@ -44,47 +44,6 @@ com.hugojourdan.ColorFlow = {
 };
 };
 width = 253;
-},
-{
-background = {
-shapes = (
-{
-pos = (14560,0);
-ref = jdotless;
-},
-{
-pos = (14646,0);
-ref = acute;
-}
-);
-};
-layerId = master01;
-shapes = (
-{
-ref = jdotless;
-},
-{
-pos = (75,0);
-ref = acute;
-}
-);
-userData = {
-com.hugojourdan.ColorFlow = {
-"0" = 0;
-"1" = 0;
-"10" = 0;
-"11" = 0;
-"2" = 0;
-"3" = 0;
-"4" = 0;
-"5" = 0;
-"6" = 0;
-"7" = 0;
-"8" = 0;
-"9" = 0;
-};
-};
-width = 288;
 },
 {
 background = {
@@ -131,11 +90,11 @@ width = 410;
 background = {
 shapes = (
 {
-pos = (17160,0);
+pos = (17424,0);
 ref = jdotless;
 },
 {
-pos = (17255,0);
+pos = (17519,0);
 ref = acute;
 }
 );
@@ -167,47 +126,6 @@ com.hugojourdan.ColorFlow = {
 };
 };
 width = 256;
-},
-{
-background = {
-shapes = (
-{
-pos = (20280,0);
-ref = jdotless;
-},
-{
-pos = (20380,0);
-ref = acute;
-}
-);
-};
-layerId = m005;
-shapes = (
-{
-ref = jdotless;
-},
-{
-pos = (89,0);
-ref = acute;
-}
-);
-userData = {
-com.hugojourdan.ColorFlow = {
-"0" = 0;
-"1" = 0;
-"10" = 0;
-"11" = 0;
-"2" = 0;
-"3" = 0;
-"4" = 0;
-"5" = 0;
-"6" = 0;
-"7" = 0;
-"8" = 0;
-"9" = 0;
-};
-};
-width = 288;
 },
 {
 background = {
@@ -249,6 +167,64 @@ com.hugojourdan.ColorFlow = {
 };
 };
 width = 408;
+},
+{
+layerId = "04CA16E4-B033-4EBE-9215-5C79DEB94EA3";
+shapes = (
+{
+ref = jdotless;
+},
+{
+pos = (44,0);
+ref = acute;
+}
+);
+userData = {
+com.hugojourdan.ColorFlow = {
+"0" = 0;
+"1" = 0;
+"10" = 0;
+"11" = 0;
+"2" = 0;
+"3" = 0;
+"4" = 0;
+"5" = 0;
+"6" = 0;
+"7" = 0;
+"8" = 0;
+"9" = 0;
+};
+};
+width = 261;
+},
+{
+layerId = "F810EFBB-E4F7-48A0-B649-805841C3D9D7";
+shapes = (
+{
+ref = jdotless;
+},
+{
+pos = (57,0);
+ref = acute;
+}
+);
+userData = {
+com.hugojourdan.ColorFlow = {
+"0" = 0;
+"1" = 0;
+"10" = 0;
+"11" = 0;
+"2" = 0;
+"3" = 0;
+"4" = 0;
+"5" = 0;
+"6" = 0;
+"7" = 0;
+"8" = 0;
+"9" = 0;
+};
+};
+width = 260;
 }
 );
 metricLeft = j;

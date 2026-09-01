@@ -42,25 +42,6 @@ name = "Disable Subroutines";
 value = 1;
 },
 {
-name = "Axis Mappings";
-value = {
-opsz = {
-10 = 10;
-100 = 100;
-};
-wght = {
-56 = 56;
-70 = 70;
-89 = 89;
-111 = 111;
-136 = 136;
-162 = 162;
-185 = 185;
-205 = 205;
-};
-};
-},
-{
 name = glyphOrder;
 value = (
 A,
@@ -949,7 +930,7 @@ horn.sc
 );
 }
 );
-date = "2026-01-02 23:53:47 +0000";
+date = "2026-09-01 23:08:23 +0000";
 familyName = "Connery Scotch";
 featurePrefixes = (
 {
@@ -2118,6 +2099,19 @@ pos = -188;
 size = -8;
 }
 );
+},
+{
+name = "Axis Location";
+value = (
+{
+Axis = Weight;
+Location = "300";
+},
+{
+Axis = "Optical size";
+Location = 10;
+}
+);
 }
 );
 iconName = Light;
@@ -2166,7 +2160,7 @@ visible = 1;
 },
 {
 axesValues = (
-81,
+88,
 10
 );
 customParameters = (
@@ -2218,9 +2212,22 @@ pos = -188;
 size = -8;
 }
 );
+},
+{
+name = "Axis Location";
+value = (
+{
+Axis = Weight;
+Location = 400;
+},
+{
+Axis = "Optical size";
+Location = 10;
 }
 );
-id = master01;
+}
+);
+id = "04CA16E4-B033-4EBE-9215-5C79DEB94EA3";
 metricValues = (
 {
 over = 8;
@@ -2256,10 +2263,10 @@ pos = -196;
 );
 name = "Text Regular";
 stemValues = (
-32,
+33,
 41,
-81,
-115
+87,
+121
 );
 },
 {
@@ -2314,6 +2321,19 @@ size = 8;
 {
 pos = -188;
 size = -8;
+}
+);
+},
+{
+name = "Axis Location";
+value = (
+{
+Axis = Weight;
+Location = 900;
+},
+{
+Axis = "Optical size";
+Location = 10;
 }
 );
 }
@@ -2415,6 +2435,19 @@ pos = -188;
 size = -8;
 }
 );
+},
+{
+name = "Axis Location";
+value = (
+{
+Axis = Weight;
+Location = "300";
+},
+{
+Axis = "Optical size";
+Location = 100;
+}
+);
 }
 );
 iconName = Light;
@@ -2462,7 +2495,7 @@ stemValues = (
 },
 {
 axesValues = (
-81,
+88,
 100
 );
 customParameters = (
@@ -2514,9 +2547,22 @@ pos = -188;
 size = -8;
 }
 );
+},
+{
+name = "Axis Location";
+value = (
+{
+Axis = Weight;
+Location = 400;
+},
+{
+Axis = "Optical size";
+Location = 100;
 }
 );
-id = m005;
+}
+);
+id = "F810EFBB-E4F7-48A0-B649-805841C3D9D7";
 metricValues = (
 {
 over = 8;
@@ -2552,10 +2598,10 @@ pos = -196;
 );
 name = "Display Regular";
 stemValues = (
-32,
+33,
 41,
-81,
-115
+87,
+121
 );
 },
 {
@@ -2610,6 +2656,19 @@ size = 8;
 {
 pos = -188;
 size = -8;
+}
+);
+},
+{
+name = "Axis Location";
+value = (
+{
+Axis = Weight;
+Location = 900;
+},
+{
+Axis = "Optical size";
+Location = 100;
 }
 );
 }
@@ -2702,12 +2761,25 @@ customParameters = (
 {
 name = fileName;
 value = "Connery Scotch Text Light";
+},
+{
+name = "Axis Location";
+value = (
+{
+Axis = Weight;
+Location = 300;
+},
+{
+Axis = "Optical size";
+Location = 10;
+}
+);
 }
 );
 instanceInterpolations = {
 "46DCCA9C-8ACC-4B7E-AA11-BF84ACA4CBBA" = 1;
 };
-name = "Text  Light";
+name = "Text Light";
 properties = (
 {
 key = compatibleFullNames;
@@ -2754,7 +2826,7 @@ value = "Connery Scotch Text Light";
 );
 }
 );
-weightClass = 200;
+weightClass = 300;
 },
 {
 axesValues = (
@@ -2765,11 +2837,24 @@ customParameters = (
 {
 name = fileName;
 value = "Connery Scotch Text Book";
+},
+{
+name = "Axis Location";
+value = (
+{
+Axis = Weight;
+Location = 350;
+},
+{
+Axis = "Optical size";
+Location = 10;
+}
+);
 }
 );
 instanceInterpolations = {
-"46DCCA9C-8ACC-4B7E-AA11-BF84ACA4CBBA" = 0.44;
-master01 = 0.56;
+"04CA16E4-B033-4EBE-9215-5C79DEB94EA3" = 0.4375;
+"46DCCA9C-8ACC-4B7E-AA11-BF84ACA4CBBA" = 0.5625;
 };
 name = "Text Book";
 properties = (
@@ -2821,7 +2906,7 @@ value = "Connery Scotch Text Book";
 userData = {
 fpID = "E45DF296-05CA-4B1F-8CE9-EFEF84EE4F63";
 };
-weightClass = 300;
+weightClass = 350;
 },
 {
 axesValues = (
@@ -2831,14 +2916,26 @@ axesValues = (
 customParameters = (
 {
 name = fileName;
-value = "Connery Scotch Text Roman";
+value = "Connery Scotch Text Regular";
+},
+{
+name = "Axis Location";
+value = (
+{
+Axis = Weight;
+Location = 400;
+},
+{
+Axis = "Optical size";
+Location = 10;
+}
+);
 }
 );
 instanceInterpolations = {
-"59504889-CB00-402A-85FD-B384B1F06D0E" = 0.05645;
-master01 = 0.94355;
+"04CA16E4-B033-4EBE-9215-5C79DEB94EA3" = 1;
 };
-name = "Text Roman";
+name = "Text Regular";
 properties = (
 {
 key = compatibleFullNames;
@@ -2880,7 +2977,7 @@ key = styleMapFamilyNames;
 values = (
 {
 language = ENG;
-value = "Connery Scotch Text Roman";
+value = "Connery Scotch Text Regular";
 }
 );
 }
@@ -2898,11 +2995,24 @@ customParameters = (
 {
 name = fileName;
 value = "Connery Scotch Text Semibold";
+},
+{
+name = "Axis Location";
+value = (
+{
+Axis = Weight;
+Location = 600;
+},
+{
+Axis = "Optical size";
+Location = 10;
+}
+);
 }
 );
 instanceInterpolations = {
-"59504889-CB00-402A-85FD-B384B1F06D0E" = 0.25;
-master01 = 0.75;
+"04CA16E4-B033-4EBE-9215-5C79DEB94EA3" = 0.79487;
+"59504889-CB00-402A-85FD-B384B1F06D0E" = 0.20513;
 };
 name = "Text Semibold";
 properties = (
@@ -2965,11 +3075,24 @@ customParameters = (
 {
 name = fileName;
 value = "Connery Scotch Text Bold";
+},
+{
+name = "Axis Location";
+value = (
+{
+Axis = Weight;
+Location = 700;
+},
+{
+Axis = "Optical size";
+Location = 10;
+}
+);
 }
 );
 instanceInterpolations = {
-"59504889-CB00-402A-85FD-B384B1F06D0E" = 0.44355;
-master01 = 0.55645;
+"04CA16E4-B033-4EBE-9215-5C79DEB94EA3" = 0.58974;
+"59504889-CB00-402A-85FD-B384B1F06D0E" = 0.41026;
 };
 isBold = 1;
 linkStyle = Roman;
@@ -3034,11 +3157,24 @@ customParameters = (
 {
 name = fileName;
 value = "Connery Scotch Text Extrabold";
+},
+{
+name = "Axis Location";
+value = (
+{
+Axis = Weight;
+Location = 800;
+},
+{
+Axis = "Optical size";
+Location = 10;
+}
+);
 }
 );
 instanceInterpolations = {
-"59504889-CB00-402A-85FD-B384B1F06D0E" = 0.65323;
-master01 = 0.34677;
+"04CA16E4-B033-4EBE-9215-5C79DEB94EA3" = 0.36752;
+"59504889-CB00-402A-85FD-B384B1F06D0E" = 0.63248;
 };
 name = "Text Extrabold";
 properties = (
@@ -3101,11 +3237,24 @@ customParameters = (
 {
 name = fileName;
 value = "Connery Scotch Text Heavy";
+},
+{
+name = "Axis Location";
+value = (
+{
+Axis = Weight;
+Location = 850;
+},
+{
+Axis = "Optical size";
+Location = 10;
+}
+);
 }
 );
 instanceInterpolations = {
-"59504889-CB00-402A-85FD-B384B1F06D0E" = 0.84677;
-master01 = 0.15323;
+"04CA16E4-B033-4EBE-9215-5C79DEB94EA3" = 0.16239;
+"59504889-CB00-402A-85FD-B384B1F06D0E" = 0.83761;
 };
 name = "Text Heavy";
 properties = (
@@ -3168,6 +3317,19 @@ customParameters = (
 {
 name = fileName;
 value = "Connery Scotch Text Black";
+},
+{
+name = "Axis Location";
+value = (
+{
+Axis = Weight;
+Location = 900;
+},
+{
+Axis = "Optical size";
+Location = 10;
+}
+);
 }
 );
 instanceInterpolations = {
@@ -3234,6 +3396,19 @@ customParameters = (
 {
 name = fileName;
 value = "Connery Scotch Display Light";
+},
+{
+name = "Axis Location";
+value = (
+{
+Axis = Weight;
+Location = 300;
+},
+{
+Axis = "Optical size";
+Location = 100;
+}
+);
 }
 );
 instanceInterpolations = {
@@ -3286,7 +3461,7 @@ value = "Connery Scotch Display Light";
 );
 }
 );
-weightClass = 200;
+weightClass = 300;
 },
 {
 axesValues = (
@@ -3297,11 +3472,24 @@ customParameters = (
 {
 name = fileName;
 value = "Connery Scotch Display Book";
+},
+{
+name = "Axis Location";
+value = (
+{
+Axis = Weight;
+Location = 350;
+},
+{
+Axis = "Optical size";
+Location = 100;
+}
+);
 }
 );
 instanceInterpolations = {
-m004 = 0.44;
-m005 = 0.56;
+"F810EFBB-E4F7-48A0-B649-805841C3D9D7" = 0.4375;
+m004 = 0.5625;
 };
 name = "Display Book";
 properties = (
@@ -3350,7 +3538,7 @@ value = "Connery Scotch Display Book";
 );
 }
 );
-weightClass = 300;
+weightClass = 350;
 },
 {
 axesValues = (
@@ -3360,14 +3548,26 @@ axesValues = (
 customParameters = (
 {
 name = fileName;
-value = "Connery Scotch Display Roman";
+value = "Connery Scotch Display Regular";
+},
+{
+name = "Axis Location";
+value = (
+{
+Axis = Weight;
+Location = 400;
+},
+{
+Axis = "Optical size";
+Location = 100;
+}
+);
 }
 );
 instanceInterpolations = {
-m005 = 0.94355;
-m006 = 0.05645;
+"F810EFBB-E4F7-48A0-B649-805841C3D9D7" = 1;
 };
-name = "Display Roman";
+name = "Display Regular";
 properties = (
 {
 key = compatibleFullNames;
@@ -3409,7 +3609,7 @@ key = styleMapFamilyNames;
 values = (
 {
 language = ENG;
-value = "Connery Scotch Display Roman";
+value = "Connery Scotch Display Regular";
 }
 );
 }
@@ -3424,11 +3624,24 @@ customParameters = (
 {
 name = fileName;
 value = "Connery Scotch Display Semibold";
+},
+{
+name = "Axis Location";
+value = (
+{
+Axis = Weight;
+Location = 600;
+},
+{
+Axis = "Optical size";
+Location = 100;
+}
+);
 }
 );
 instanceInterpolations = {
-m005 = 0.75;
-m006 = 0.25;
+"F810EFBB-E4F7-48A0-B649-805841C3D9D7" = 0.79487;
+m006 = 0.20513;
 };
 name = "Display Semibold";
 properties = (
@@ -3488,11 +3701,24 @@ customParameters = (
 {
 name = fileName;
 value = "Connery Scotch Display Bold";
+},
+{
+name = "Axis Location";
+value = (
+{
+Axis = Weight;
+Location = 700;
+},
+{
+Axis = "Optical size";
+Location = 100;
+}
+);
 }
 );
 instanceInterpolations = {
-m005 = 0.55645;
-m006 = 0.44355;
+"F810EFBB-E4F7-48A0-B649-805841C3D9D7" = 0.58974;
+m006 = 0.41026;
 };
 isBold = 1;
 linkStyle = Roman;
@@ -3554,11 +3780,24 @@ customParameters = (
 {
 name = fileName;
 value = "Connery Scotch Display Extrabold";
+},
+{
+name = "Axis Location";
+value = (
+{
+Axis = Weight;
+Location = 800;
+},
+{
+Axis = "Optical size";
+Location = 100;
+}
+);
 }
 );
 instanceInterpolations = {
-m005 = 0.34677;
-m006 = 0.65323;
+"F810EFBB-E4F7-48A0-B649-805841C3D9D7" = 0.36752;
+m006 = 0.63248;
 };
 name = "Display Extrabold";
 properties = (
@@ -3618,11 +3857,24 @@ customParameters = (
 {
 name = fileName;
 value = "Connery Scotch Display Heavy";
+},
+{
+name = "Axis Location";
+value = (
+{
+Axis = Weight;
+Location = 850;
+},
+{
+Axis = "Optical size";
+Location = 100;
+}
+);
 }
 );
 instanceInterpolations = {
-m005 = 0.15323;
-m006 = 0.84677;
+"F810EFBB-E4F7-48A0-B649-805841C3D9D7" = 0.16239;
+m006 = 0.83761;
 };
 name = "Display Heavy";
 properties = (
@@ -3682,6 +3934,19 @@ customParameters = (
 {
 name = fileName;
 value = "Connery Scotch Display Black";
+},
+{
+name = "Axis Location";
+value = (
+{
+Axis = Weight;
+Location = 900;
+},
+{
+Axis = "Optical size";
+Location = 100;
+}
+);
 }
 );
 instanceInterpolations = {
@@ -4479,34 +4744,36 @@ ytilde = {
 ytilde = 20;
 };
 };
-master01 = {
+"04CA16E4-B033-4EBE-9215-5C79DEB94EA3" = {
 "@MMK_L_A" = {
 "@MMK_R_A" = 30;
 "@MMK_R_J" = -5;
 "@MMK_R_O" = -25;
-"@MMK_R_T" = -75;
+"@MMK_R_T" = -74;
 "@MMK_R_U" = -37;
-"@MMK_R_V" = -133;
-"@MMK_R_X" = 13;
+"@MMK_R_V" = -129;
+"@MMK_R_X" = 14;
 "@MMK_R_Y" = -104;
 "@MMK_R_a.sc" = 10;
 "@MMK_R_d" = -20;
-"@MMK_R_n" = -20;
+"@MMK_R_f" = 1;
+"@MMK_R_l" = 0;
+"@MMK_R_n" = -19;
 "@MMK_R_o" = -31;
 "@MMK_R_o.smcp" = -38;
 "@MMK_R_p" = -22;
-"@MMK_R_question" = -40;
-"@MMK_R_r" = -4;
-"@MMK_R_u" = -36;
-"@MMK_R_v" = -89;
+"@MMK_R_question" = -41;
+"@MMK_R_r" = -3;
+"@MMK_R_u" = -35;
+"@MMK_R_v" = -88;
 };
 "@MMK_L_B" = {
-"@MMK_R_A" = -39;
+"@MMK_R_A" = -38;
 "@MMK_R_V" = -16;
 "@MMK_R_X" = -23;
 "@MMK_R_Y" = -20;
 "@MMK_R_a" = -23;
-"@MMK_R_o.smcp" = -16;
+"@MMK_R_o.smcp" = -15;
 "@MMK_R_r" = -20;
 };
 "@MMK_L_C" = {
@@ -4514,18 +4781,19 @@ master01 = {
 "@MMK_R_J" = -10;
 "@MMK_R_a" = -10;
 "@MMK_R_o" = -5;
+"@MMK_R_parenright" = 1;
 };
 "@MMK_L_E" = {
 "@MMK_R_H" = 0;
-"@MMK_R_j" = 30;
+"@MMK_R_j" = 28;
 "@MMK_R_t" = 5;
 };
 "@MMK_L_F" = {
 "@MMK_R_A" = -93;
 "@MMK_R_J" = -85;
 "@MMK_R_a" = -46;
-"@MMK_R_d" = -40;
-"@MMK_R_g" = -60;
+"@MMK_R_d" = -38;
+"@MMK_R_g" = -57;
 "@MMK_R_i" = -10;
 "@MMK_R_o" = -55;
 "@MMK_R_o.smcp" = -32;
@@ -4545,7 +4813,7 @@ master01 = {
 Aring = -30;
 };
 "@MMK_L_J" = {
-"@MMK_R_A" = -15;
+"@MMK_R_A" = -16;
 "@MMK_R_J" = -16;
 "@MMK_R_a" = -22;
 "@MMK_R_g" = -34;
@@ -4553,7 +4821,7 @@ Aring = -30;
 "@MMK_R_o" = -27;
 "@MMK_R_o.smcp" = -3;
 "@MMK_R_period" = -50;
-"@MMK_R_s" = -25;
+"@MMK_R_s" = -26;
 "@MMK_R_t" = -3;
 "@MMK_R_u" = -7;
 "@MMK_R_v" = -18;
@@ -4562,14 +4830,14 @@ Aring = -30;
 "@MMK_L_K" = {
 "@MMK_R_A" = 20;
 "@MMK_R_J" = -20;
-"@MMK_R_a" = -30;
-"@MMK_R_o" = -39;
+"@MMK_R_a" = -28;
+"@MMK_R_o" = -38;
 "@MMK_R_o.smcp" = -37;
 "@MMK_R_u" = -25;
 };
 "@MMK_L_L" = {
 "@MMK_R_J" = -20;
-"@MMK_R_V" = -40;
+"@MMK_R_V" = -41;
 };
 "@MMK_L_M" = {
 "@MMK_R_o" = -16;
@@ -4580,42 +4848,44 @@ Aring = -30;
 "@MMK_R_A" = -35;
 "@MMK_R_J" = -30;
 "@MMK_R_O" = -15;
-"@MMK_R_o" = -30;
+"@MMK_R_o" = -31;
 "@MMK_R_o.smcp" = -12;
-"@MMK_R_period" = -40;
+"@MMK_R_period" = -41;
 "@MMK_R_u" = -20;
 "@MMK_R_y" = -7;
 };
 "@MMK_L_O" = {
-"@MMK_R_A" = -70;
+"@MMK_R_A" = -69;
 "@MMK_R_J" = -11;
 "@MMK_R_V" = -19;
 "@MMK_R_X" = -25;
 "@MMK_R_a" = -7;
-"@MMK_R_guillemotright" = -10;
+"@MMK_R_guillemotright" = -9;
+"@MMK_R_o" = -1;
 "@MMK_R_p" = -10;
 "@MMK_R_period" = -50;
 };
 "@MMK_L_P" = {
 "@MMK_R_A" = -86;
 "@MMK_R_J" = -53;
-"@MMK_R_a" = -27;
-"@MMK_R_o" = -31;
+"@MMK_R_a" = -28;
+"@MMK_R_o" = -32;
 "@MMK_R_o.smcp" = -12;
-"@MMK_R_period" = -78;
+"@MMK_R_period" = -76;
 "@MMK_R_r" = -14;
 "@MMK_R_s" = -42;
 };
 "@MMK_L_Q" = {
 "@MMK_R_j" = 30;
-"@MMK_R_o.smcp" = -20;
+"@MMK_R_o.smcp" = -19;
+"@MMK_R_parenright" = 1;
 };
 "@MMK_L_R" = {
 "@MMK_R_A" = -8;
 "@MMK_R_J" = -20;
 "@MMK_R_T" = -20;
-"@MMK_R_V" = -60;
-"@MMK_R_Y" = -71;
+"@MMK_R_V" = -57;
+"@MMK_R_Y" = -70;
 "@MMK_R_o" = -4;
 "@MMK_R_o.smcp" = -15;
 "@MMK_R_u" = -20;
@@ -4629,16 +4899,16 @@ Aring = -30;
 };
 "@MMK_L_T" = {
 "@MMK_R_A" = -60;
-"@MMK_R_J" = -23;
+"@MMK_R_J" = -24;
 "@MMK_R_a" = -27;
 "@MMK_R_o" = -36;
-"@MMK_R_o.smcp" = -27;
+"@MMK_R_o.smcp" = -26;
 "@MMK_R_period" = -73;
 "@MMK_R_u" = -11;
-ocircumflexhookabove = 0;
+ocircumflexhookabove = -2;
 };
 "@MMK_L_U" = {
-"@MMK_R_A" = -50;
+"@MMK_R_A" = -51;
 "@MMK_R_J" = -13;
 "@MMK_R_V" = 20;
 "@MMK_R_Y" = 4;
@@ -4647,9 +4917,9 @@ ocircumflexhookabove = 0;
 "@MMK_R_period" = -68;
 };
 "@MMK_L_V" = {
-"@MMK_R_A" = -143;
+"@MMK_R_A" = -139;
 "@MMK_R_J" = -92;
-"@MMK_R_O" = -29;
+"@MMK_R_O" = -28;
 "@MMK_R_S" = -28;
 "@MMK_R_U" = 20;
 "@MMK_R_V" = 23;
@@ -4658,30 +4928,30 @@ ocircumflexhookabove = 0;
 "@MMK_R_a" = -71;
 "@MMK_R_i" = -27;
 "@MMK_R_o" = -72;
-"@MMK_R_o.smcp" = -54;
+"@MMK_R_o.smcp" = -53;
 "@MMK_R_period" = -84;
 "@MMK_R_quotedblleft" = 20;
 "@MMK_R_r" = -61;
 "@MMK_R_u" = -20;
-"@MMK_R_y" = -20;
+"@MMK_R_y" = -19;
 braceright = 30;
-bracketright = 40;
+bracketright = 41;
 yacute.sc = -10;
 };
 "@MMK_L_X" = {
-"@MMK_R_A" = 4;
+"@MMK_R_A" = 5;
 "@MMK_R_J" = -14;
 "@MMK_R_O" = -30;
-"@MMK_R_V" = 11;
+"@MMK_R_V" = 12;
 "@MMK_R_Y" = 11;
-"@MMK_R_a" = -12;
-"@MMK_R_o" = -12;
+"@MMK_R_a" = -11;
+"@MMK_R_o" = -11;
 "@MMK_R_o.smcp" = -36;
 braceright = 30;
 bracketright = 40;
 };
 "@MMK_L_Y" = {
-"@MMK_R_A" = -91;
+"@MMK_R_A" = -92;
 "@MMK_R_U" = 10;
 "@MMK_R_V" = 33;
 "@MMK_R_X" = 11;
@@ -4699,75 +4969,81 @@ bracketright = 40;
 };
 "@MMK_L_a" = {
 "@MMK_R_b" = -4;
-"@MMK_R_j" = -29;
-"@MMK_R_question" = -17;
-"@MMK_R_t" = -15;
-"@MMK_R_u" = -8;
-"@MMK_R_v" = -39;
-"@MMK_R_y" = -16;
+"@MMK_R_j" = -30;
+"@MMK_R_n" = 0;
+"@MMK_R_question" = -18;
+"@MMK_R_t" = -16;
+"@MMK_R_u" = -9;
+"@MMK_R_v" = -40;
+"@MMK_R_y" = -17;
 };
 "@MMK_L_a.sc" = {
 "@MMK_R_a.sc" = 26;
-"@MMK_R_o.sc" = -40;
-"@MMK_R_t.sc" = -40;
+"@MMK_R_h.sc" = 0;
+"@MMK_R_o.sc" = -39;
+"@MMK_R_t.sc" = -39;
 "@MMK_R_u.sc" = -40;
 "@MMK_R_v.sc" = -76;
 "@MMK_R_x.sc" = 10;
 "@MMK_R_y.sc" = -68;
 };
 "@MMK_L_anoteleia" = {
-"@MMK_R_l" = -40;
+"@MMK_R_l" = -39;
 };
 "@MMK_L_b" = {
 "@MMK_R_V" = 40;
 "@MMK_R_X" = 30;
 "@MMK_R_Y" = 40;
-"@MMK_R_b" = 33;
-"@MMK_R_h" = 10;
-"@MMK_R_j" = -6;
-"@MMK_R_k" = 10;
+"@MMK_R_b" = 34;
+"@MMK_R_h" = 11;
+"@MMK_R_j" = -5;
+"@MMK_R_k" = 11;
 "@MMK_R_l" = -11;
-"@MMK_R_parenright" = -17;
+"@MMK_R_p" = 3;
+"@MMK_R_parenright" = -16;
 braceright = 69;
-braceright.case = 70;
-bracketright = 90;
+braceright.case = 69;
+bracketright = 89;
 bracketright.case = 80;
 };
 "@MMK_L_b.sc" = {
-"@MMK_R_a.sc" = 10;
-"@MMK_R_j.sc" = -20;
+"@MMK_R_a.sc" = 9;
+"@MMK_R_j.sc" = -21;
 "@MMK_R_t.sc" = -10;
 "@MMK_R_v.sc" = -21;
 "@MMK_R_y.sc" = -25;
 };
 "@MMK_L_b.smcp" = {
-"@MMK_R_b.smcp" = 30;
+"@MMK_R_b.smcp" = 31;
 };
 "@MMK_L_c" = {
-"@MMK_R_O" = 9;
+"@MMK_R_O" = 8;
 "@MMK_R_h" = -10;
 "@MMK_R_o" = 0;
 };
 "@MMK_L_c.sc" = {
+"@MMK_R_a.sc" = 0;
 "@MMK_R_v.sc" = 17;
 };
 "@MMK_L_d" = {
 "@MMK_R_a" = 10;
-"@MMK_R_b" = 30;
+"@MMK_R_b" = 28;
 "@MMK_R_f" = 10;
 "@MMK_R_parenright" = 0;
 "@MMK_R_r" = 10;
-"@MMK_R_v" = -20;
+"@MMK_R_v" = -19;
+"@MMK_R_x" = 1;
 "@MMK_R_y" = -5;
-braceright = 20;
+braceright = 19;
 };
 "@MMK_L_e" = {
 "@MMK_R_l" = -3;
 "@MMK_R_period" = -13;
-"@MMK_R_x" = -10;
+"@MMK_R_v" = -1;
+"@MMK_R_x" = -9;
 };
 "@MMK_L_e.sc" = {
-"@MMK_R_a.sc" = 10;
+"@MMK_R_a.sc" = 9;
 "@MMK_R_h.sc" = 0;
 };
 "@MMK_L_eight" = {
@@ -4783,20 +5059,20 @@ braceright = 20;
 "@MMK_R_fraction" = 14;
 };
 "@MMK_L_exclamdown" = {
-"@MMK_R_j" = 20;
+"@MMK_R_j" = 22;
 };
 "@MMK_L_f" = {
-"@MMK_R_b" = 21;
-"@MMK_R_exclam" = 5;
+"@MMK_R_b" = 24;
+"@MMK_R_exclam" = 6;
 "@MMK_R_g" = -19;
-"@MMK_R_h" = 0;
-"@MMK_R_j" = -20;
-"@MMK_R_k" = 29;
-"@MMK_R_l" = 10;
+"@MMK_R_h" = 2;
+"@MMK_R_j" = -19;
+"@MMK_R_k" = 30;
+"@MMK_R_l" = 12;
 "@MMK_R_o" = -16;
-"@MMK_R_parenright" = 44;
-"@MMK_R_period" = -20;
-"@MMK_R_question" = 30;
+"@MMK_R_parenright" = 45;
+"@MMK_R_period" = -19;
+"@MMK_R_question" = 32;
 "@MMK_R_ring" = 20;
 braceright = 27;
 bracketright = 60;
@@ -4819,67 +5095,77 @@ bracketright = 60;
 "@MMK_R_fraction" = 30;
 };
 "@MMK_L_four.numr" = {
-"@MMK_R_fraction" = 41;
+"@MMK_R_fraction" = 42;
 };
 "@MMK_L_fraction" = {
-"@MMK_R_eight.dnom" = 22;
-"@MMK_R_five.dnom" = 29;
-"@MMK_R_four.dnom" = -23;
-"@MMK_R_nine.dnom" = 33;
-"@MMK_R_one.dnom" = 50;
+"@MMK_R_eight.dnom" = 23;
+"@MMK_R_five.dnom" = 30;
+"@MMK_R_four.dnom" = -21;
+"@MMK_R_nine.dnom" = 34;
+"@MMK_R_one.dnom" = 52;
 "@MMK_R_seven.dnom" = 74;
-"@MMK_R_six.dnom" = 17;
-"@MMK_R_three.dnom" = 16;
-"@MMK_R_two.dnom" = 9;
-"@MMK_R_zero.dnom" = 39;
+"@MMK_R_six.dnom" = 18;
+"@MMK_R_three.dnom" = 17;
+"@MMK_R_two.dnom" = 10;
+"@MMK_R_zero.dnom" = 40;
 };
 "@MMK_L_g" = {
-"@MMK_R_a" = -15;
+"@MMK_R_a" = -16;
 "@MMK_R_d" = -26;
+"@MMK_R_f" = 1;
 "@MMK_R_h" = -27;
-"@MMK_R_j" = 16;
+"@MMK_R_j" = 17;
 "@MMK_R_o" = -24;
+"@MMK_R_p" = 1;
 "@MMK_R_period" = -12;
 "@MMK_R_s" = -7;
 "@MMK_R_v" = 15;
-"@MMK_R_x" = 10;
+"@MMK_R_x" = 11;
 "@MMK_R_y" = 22;
 };
 "@MMK_L_g.sc" = {
-"@MMK_R_a.sc" = -20;
+"@MMK_R_a.sc" = -19;
 "@MMK_R_h.sc" = -9;
+"@MMK_R_j.sc" = -2;
 };
 "@MMK_L_guillemotleft" = {
-"@MMK_R_O" = -10;
+"@MMK_R_O" = -9;
 };
 "@MMK_L_h" = {
-"@MMK_R_y" = -20;
+"@MMK_R_y" = -19;
 };
 "@MMK_L_h.sc" = {
 "@MMK_R_j.sc" = -14;
 };
 "@MMK_L_hyphen" = {
-"@MMK_R_V" = -30;
+"@MMK_R_V" = -29;
 };
 "@MMK_L_i" = {
 "@MMK_R_f" = 3;
 "@MMK_R_j" = -17;
 "@MMK_R_v" = -9;
+"@MMK_R_x" = 1;
 };
 "@MMK_L_j" = {
 "@MMK_R_b" = 20;
+"@MMK_R_f" = 0;
 "@MMK_R_h" = -9;
-"@MMK_R_j" = 6;
-"@MMK_R_z" = -17;
+"@MMK_R_j" = 8;
+"@MMK_R_z" = -18;
 };
 "@MMK_L_j.sc" = {
 "@MMK_R_a.sc" = -30;
 "@MMK_R_j.sc" = -14;
 };
 "@MMK_L_k" = {
-"@MMK_R_i" = 18;
+"@MMK_R_f" = 0;
+"@MMK_R_h" = 0;
+"@MMK_R_i" = 17;
+"@MMK_R_l" = 0;
 "@MMK_R_o" = -10;
-"@MMK_R_y" = 20;
+"@MMK_R_v" = 1;
+"@MMK_R_x" = 1;
+"@MMK_R_y" = 19;
 };
 "@MMK_L_k.sc" = {
 "@MMK_R_a.sc" = 20;
@@ -4891,17 +5177,30 @@ bracketright = 60;
 "@MMK_R_l" = 0;
 "@MMK_R_parenright" = 30;
 "@MMK_R_question" = 20;
-"@MMK_R_t" = -12;
-periodcentered = -40;
+"@MMK_R_t" = -11;
+periodcentered = -39;
 };
 "@MMK_L_l.sc" = {
-"@MMK_R_a.sc" = 10;
+"@MMK_R_a.sc" = 9;
 "@MMK_R_j.sc" = -17;
-"@MMK_R_v.sc" = -34;
+"@MMK_R_v.sc" = -35;
+};
+"@MMK_L_lcaron" = {
+"@MMK_R_b" = 3;
+"@MMK_R_h" = 3;
+"@MMK_R_i" = 1;
+"@MMK_R_k" = 3;
+"@MMK_R_l" = 3;
+"@MMK_R_lslash" = 5;
+"@MMK_R_parenright" = 5;
+braceright = 5;
+bracketright = 3;
+itilde = 1;
 };
 "@MMK_L_n" = {
-"@MMK_R_g" = -10;
-"@MMK_R_o" = -9;
+"@MMK_R_g" = -9;
+"@MMK_R_o" = -8;
+"@MMK_R_t" = -1;
 "@MMK_R_v" = -36;
 "@MMK_R_y" = -22;
 };
@@ -4909,6 +5208,7 @@ periodcentered = -40;
 "@MMK_R_a.sc" = -20;
 "@MMK_R_j.sc" = -26;
 "@MMK_R_o.sc" = -13;
+"@MMK_R_t.sc" = -1;
 };
 "@MMK_L_nine" = {
 "@MMK_R_four" = -18;
@@ -4926,28 +5226,29 @@ periodcentered = -40;
 "@MMK_R_p" = -4;
 "@MMK_R_period" = -10;
 "@MMK_R_space" = 0;
-"@MMK_R_v" = -8;
+"@MMK_R_v" = -9;
 "@MMK_R_z" = -7;
 };
 "@MMK_L_o.sc" = {
-"@MMK_R_a.sc" = -49;
+"@MMK_R_a.sc" = -48;
 "@MMK_R_j.sc" = -9;
-"@MMK_R_v.sc" = -16;
+"@MMK_R_v.sc" = -17;
 "@MMK_R_x.sc" = -21;
 };
 "@MMK_L_one" = {
-"@MMK_R_four" = -34;
+"@MMK_R_four" = -33;
 "@MMK_R_one" = 9;
 "@MMK_R_seven" = -9;
 };
 "@MMK_L_one.dnom" = {
+"@MMK_R_four.dnom" = -1;
 "@MMK_R_fraction" = 0;
 "@MMK_R_one.dnom" = 5;
 "@MMK_R_seven.dnom" = 0;
 };
 "@MMK_L_one.numr" = {
 "@MMK_R_four.numr" = -21;
-"@MMK_R_fraction" = 71;
+"@MMK_R_fraction" = 72;
 "@MMK_R_one.numr" = 5;
 "@MMK_R_seven.numr" = -6;
 };
@@ -4959,45 +5260,55 @@ periodcentered = -40;
 };
 "@MMK_L_p" = {
 "@MMK_R_k" = -3;
+"@MMK_R_o" = 0;
 };
 "@MMK_L_p.sc" = {
 "@MMK_R_a.sc" = -45;
 "@MMK_R_j.sc" = -45;
 };
 "@MMK_L_parenleft" = {
-"@MMK_R_A" = 10;
-"@MMK_R_J" = -28;
-"@MMK_R_b" = 33;
+"@MMK_R_A" = 8;
+"@MMK_R_J" = -26;
+"@MMK_R_b" = 35;
 "@MMK_R_d" = -20;
-"@MMK_R_h" = 0;
-"@MMK_R_j" = 45;
+"@MMK_R_h" = 3;
+"@MMK_R_j" = 47;
 "@MMK_R_k" = 23;
-"@MMK_R_l" = 33;
-"@MMK_R_parenright" = 57;
+"@MMK_R_l" = 34;
+"@MMK_R_o" = -1;
+"@MMK_R_parenright" = 59;
 "@MMK_R_s" = 0;
 };
 "@MMK_L_period" = {
 "@MMK_R_O" = 0;
 "@MMK_R_T" = 1;
 "@MMK_R_Z" = 0;
-"@MMK_R_zero" = -40;
+"@MMK_R_one" = 1;
+"@MMK_R_zero" = -39;
 };
 "@MMK_L_q" = {
-"@MMK_R_j" = 50;
-"@MMK_R_parenright" = 38;
+"@MMK_R_j" = 53;
+"@MMK_R_p" = 1;
+"@MMK_R_parenright" = 39;
 "@MMK_R_slash" = 20;
+braceright = 2;
+bracketright = 4;
 };
 "@MMK_L_questiondown" = {
 "@MMK_R_O" = 0;
-"@MMK_R_f" = 10;
-"@MMK_R_g" = 30;
+"@MMK_R_f" = 11;
+"@MMK_R_g" = 29;
+"@MMK_R_h" = 1;
 "@MMK_R_j" = 70;
-"@MMK_R_n" = 5;
-"@MMK_R_o" = -9;
-"@MMK_R_u" = -10;
-"@MMK_R_v" = -21;
+"@MMK_R_l" = 1;
+"@MMK_R_n" = 6;
+"@MMK_R_o" = -10;
+"@MMK_R_s" = 1;
+"@MMK_R_t" = -1;
+"@MMK_R_u" = -11;
+"@MMK_R_v" = -23;
 "@MMK_R_x" = 10;
-"@MMK_R_y" = -1;
+"@MMK_R_y" = -3;
 };
 "@MMK_L_quotedbl" = {
 "@MMK_R_V" = 20;
@@ -5010,19 +5321,22 @@ periodcentered = -40;
 "@MMK_R_r" = 0;
 "@MMK_R_s" = -8;
 "@MMK_R_t" = 2;
-"@MMK_R_v" = 10;
+"@MMK_R_u" = 0;
+"@MMK_R_v" = 11;
+"@MMK_R_x" = 1;
 "@MMK_R_y" = 21;
 };
 "@MMK_L_r.sc" = {
+"@MMK_R_a.sc" = 1;
 "@MMK_R_j.sc" = -17;
 "@MMK_R_t.sc" = -17;
-"@MMK_R_v.sc" = -51;
+"@MMK_R_v.sc" = -48;
 "@MMK_R_y.sc" = -60;
 };
 "@MMK_L_s" = {
-"@MMK_R_h" = -21;
+"@MMK_R_h" = -20;
 "@MMK_R_o" = 0;
-"@MMK_R_s" = -13;
+"@MMK_R_s" = -14;
 "@MMK_R_t" = -1;
 braceright = 0;
 };
@@ -5032,19 +5346,20 @@ braceright = 0;
 "@MMK_R_v.sc" = -9;
 };
 "@MMK_L_seven" = {
-"@MMK_R_four" = -57;
-"@MMK_R_period" = -90;
-"@MMK_R_slash" = -44;
+"@MMK_R_four" = -59;
+"@MMK_R_period" = -89;
+"@MMK_R_slash" = -45;
 };
 "@MMK_L_seven.dnom" = {
 "@MMK_R_four.dnom" = -37;
 "@MMK_R_fraction" = -41;
 "@MMK_R_one.dnom" = 19;
+"@MMK_R_seven.dnom" = 1;
 "@MMK_R_six.dnom" = -12;
 };
 "@MMK_L_seven.numr" = {
-"@MMK_R_four.numr" = -26;
-"@MMK_R_fraction" = -36;
+"@MMK_R_four.numr" = -28;
+"@MMK_R_fraction" = -35;
 };
 "@MMK_L_six" = {
 "@MMK_R_four" = -38;
@@ -5060,30 +5375,34 @@ braceright = 0;
 "@MMK_R_fraction" = 20;
 };
 "@MMK_L_slash" = {
-"@MMK_R_eight" = -10;
-"@MMK_R_four" = -66;
-"@MMK_R_nine" = -23;
+"@MMK_R_eight" = -11;
+"@MMK_R_four" = -65;
+"@MMK_R_nine" = -22;
 "@MMK_R_one" = -20;
 "@MMK_R_slash" = -90;
 "@MMK_R_three" = -20;
 "@MMK_R_two" = -30;
 five = -20;
 };
+"@MMK_L_space" = {
+"@MMK_R_five.numr" = 0;
+};
 "@MMK_L_t" = {
-"@MMK_R_b" = 40;
+"@MMK_R_b" = 38;
 "@MMK_R_i" = -7;
 "@MMK_R_o" = -7;
 "@MMK_R_parenright" = 0;
+"@MMK_R_r" = 0;
 "@MMK_R_t" = -12;
-"@MMK_R_y" = -11;
+"@MMK_R_y" = -10;
 };
 "@MMK_L_t.sc" = {
-"@MMK_R_a.sc" = -42;
-"@MMK_R_h.sc" = -10;
-"@MMK_R_j.sc" = -20;
+"@MMK_R_a.sc" = -43;
+"@MMK_R_h.sc" = -9;
+"@MMK_R_j.sc" = -21;
 };
 "@MMK_L_three" = {
-"@MMK_R_slash" = -10;
+"@MMK_R_slash" = -9;
 };
 "@MMK_L_three.dnom" = {
 "@MMK_R_fraction" = -16;
@@ -5104,12 +5423,12 @@ five = -20;
 "@MMK_R_fraction" = 26;
 };
 "@MMK_L_u" = {
-"@MMK_R_v" = -20;
-"@MMK_R_y" = -11;
-"@MMK_R_z" = -10;
+"@MMK_R_v" = -19;
+"@MMK_R_y" = -10;
+"@MMK_R_z" = -9;
 };
 "@MMK_L_u.sc" = {
-"@MMK_R_a.sc" = -50;
+"@MMK_R_a.sc" = -51;
 "@MMK_R_j.sc" = -11;
 "@MMK_R_v.sc" = 17;
 "@MMK_R_y.sc" = 3;
@@ -5117,13 +5436,16 @@ five = -20;
 "@MMK_L_v" = {
 "@MMK_R_a" = -11;
 "@MMK_R_d" = -5;
-"@MMK_R_g" = -20;
+"@MMK_R_f" = 1;
+"@MMK_R_g" = -21;
 "@MMK_R_h" = -10;
 "@MMK_R_i" = 6;
-"@MMK_R_k" = 0;
+"@MMK_R_k" = -1;
 "@MMK_R_o" = -12;
-"@MMK_R_period" = -98;
+"@MMK_R_period" = -97;
+"@MMK_R_question" = 1;
 "@MMK_R_s" = -4;
+"@MMK_R_t" = 1;
 "@MMK_R_u" = 16;
 "@MMK_R_v" = 29;
 "@MMK_R_x" = 30;
@@ -5141,10 +5463,12 @@ ytilde = 20;
 "@MMK_R_y.sc" = 28;
 };
 "@MMK_L_x" = {
+"@MMK_R_a" = 1;
+"@MMK_R_f" = 1;
 "@MMK_R_i" = -8;
-"@MMK_R_period" = -10;
-"@MMK_R_question" = 10;
-"@MMK_R_t" = 10;
+"@MMK_R_period" = -9;
+"@MMK_R_question" = 11;
+"@MMK_R_t" = 11;
 "@MMK_R_v" = 20;
 "@MMK_R_y" = 20;
 };
@@ -5153,25 +5477,32 @@ ytilde = 20;
 "@MMK_R_j.sc" = -12;
 "@MMK_R_o.sc" = -26;
 "@MMK_R_v.sc" = 9;
-"@MMK_R_x.sc" = 20;
-"@MMK_R_y.sc" = 9;
+"@MMK_R_x.sc" = 21;
+"@MMK_R_y.sc" = 10;
 };
 "@MMK_L_y" = {
-"@MMK_R_d" = -20;
+"@MMK_R_d" = -19;
+"@MMK_R_f" = 1;
 "@MMK_R_g" = -37;
+"@MMK_R_i" = 1;
 "@MMK_R_k" = -30;
 "@MMK_R_l" = -15;
+"@MMK_R_n" = 1;
+"@MMK_R_o" = -1;
 "@MMK_R_period" = -65;
 "@MMK_R_s" = -7;
-"@MMK_R_t" = 10;
-"@MMK_R_u" = 10;
+"@MMK_R_t" = 11;
+"@MMK_R_u" = 9;
 "@MMK_R_v" = 20;
 "@MMK_R_x" = 20;
-"@MMK_R_y" = 32;
+"@MMK_R_y" = 31;
+"@MMK_R_z" = -1;
+f_f = 1;
 ytilde = 20;
 };
 "@MMK_L_y.sc" = {
-"@MMK_R_a.sc" = -78;
+"@MMK_R_a.sc" = -77;
+"@MMK_R_o.sc" = -2;
 "@MMK_R_u.sc" = 9;
 "@MMK_R_v.sc" = 28;
 "@MMK_R_x.sc" = 9;
@@ -5181,6 +5512,7 @@ ytilde = 20;
 "@MMK_R_yen" = 21;
 };
 "@MMK_L_z" = {
+"@MMK_R_f" = 1;
 "@MMK_R_j" = -1;
 "@MMK_R_o" = -4;
 };
@@ -5188,10 +5520,10 @@ ytilde = 20;
 "@MMK_R_j.sc" = -9;
 };
 "@MMK_L_zero" = {
-"@MMK_R_four" = -29;
-"@MMK_R_period" = -47;
+"@MMK_R_four" = -28;
+"@MMK_R_period" = -46;
 "@MMK_R_slash" = -25;
-"@MMK_R_zero" = -11;
+"@MMK_R_zero" = -10;
 };
 "@MMK_L_zero.dnom" = {
 "@MMK_R_four.dnom" = -5;
@@ -5203,19 +5535,26 @@ ytilde = 20;
 };
 bracketright = {
 "@MMK_R_b" = 0;
+braceright = 1;
 };
 caronalt = {
 "@MMK_R_parenright" = 50;
 braceright = 20;
 };
+f_f_j = {
+"@MMK_R_j" = 1;
+};
 five = {
-"@MMK_R_slash" = -10;
+"@MMK_R_slash" = -9;
 };
 six.tosf = {
-"@MMK_R_four" = -38;
+"@MMK_R_four" = -36;
 };
 two.tosf = {
 "@MMK_R_four" = 0;
+};
+won = {
+"@MMK_R_yen" = 1;
 };
 ytilde = {
 "@MMK_R_v" = 20;
@@ -6718,34 +7057,36 @@ ytilde = {
 ytilde = 20;
 };
 };
-m005 = {
+"F810EFBB-E4F7-48A0-B649-805841C3D9D7" = {
 "@MMK_L_A" = {
 "@MMK_R_A" = 30;
 "@MMK_R_J" = -5;
 "@MMK_R_O" = -30;
-"@MMK_R_T" = -75;
+"@MMK_R_T" = -74;
 "@MMK_R_U" = -37;
-"@MMK_R_V" = -132;
+"@MMK_R_V" = -130;
 "@MMK_R_X" = -7;
 "@MMK_R_Y" = -104;
 "@MMK_R_a.sc" = 3;
 "@MMK_R_d" = -20;
-"@MMK_R_n" = -20;
+"@MMK_R_f" = 1;
+"@MMK_R_l" = 0;
+"@MMK_R_n" = -19;
 "@MMK_R_o" = -31;
 "@MMK_R_o.smcp" = -38;
 "@MMK_R_p" = -22;
-"@MMK_R_question" = -40;
-"@MMK_R_r" = -4;
-"@MMK_R_u" = -36;
+"@MMK_R_question" = -41;
+"@MMK_R_r" = -3;
+"@MMK_R_u" = -35;
 "@MMK_R_v" = -81;
 };
 "@MMK_L_B" = {
-"@MMK_R_A" = -39;
+"@MMK_R_A" = -38;
 "@MMK_R_V" = -16;
 "@MMK_R_X" = -23;
 "@MMK_R_Y" = -20;
 "@MMK_R_a" = -23;
-"@MMK_R_o.smcp" = -16;
+"@MMK_R_o.smcp" = -15;
 "@MMK_R_r" = -20;
 };
 "@MMK_L_C" = {
@@ -6753,18 +7094,19 @@ m005 = {
 "@MMK_R_J" = -10;
 "@MMK_R_a" = -10;
 "@MMK_R_o" = -5;
+"@MMK_R_parenright" = 1;
 };
 "@MMK_L_E" = {
 "@MMK_R_H" = 0;
-"@MMK_R_j" = 30;
+"@MMK_R_j" = 28;
 "@MMK_R_t" = 5;
 };
 "@MMK_L_F" = {
-"@MMK_R_A" = -103;
+"@MMK_R_A" = -102;
 "@MMK_R_J" = -85;
 "@MMK_R_a" = -46;
-"@MMK_R_d" = -40;
-"@MMK_R_g" = -60;
+"@MMK_R_d" = -38;
+"@MMK_R_g" = -57;
 "@MMK_R_i" = -10;
 "@MMK_R_o" = -55;
 "@MMK_R_o.smcp" = -32;
@@ -6784,7 +7126,7 @@ m005 = {
 Aring = -30;
 };
 "@MMK_L_J" = {
-"@MMK_R_A" = -15;
+"@MMK_R_A" = -16;
 "@MMK_R_J" = -16;
 "@MMK_R_a" = -22;
 "@MMK_R_g" = -34;
@@ -6792,7 +7134,7 @@ Aring = -30;
 "@MMK_R_o" = -27;
 "@MMK_R_o.smcp" = -3;
 "@MMK_R_period" = -50;
-"@MMK_R_s" = -25;
+"@MMK_R_s" = -26;
 "@MMK_R_t" = -3;
 "@MMK_R_u" = -7;
 "@MMK_R_v" = -18;
@@ -6801,14 +7143,14 @@ Aring = -30;
 "@MMK_L_K" = {
 "@MMK_R_A" = 20;
 "@MMK_R_J" = -20;
-"@MMK_R_a" = -30;
-"@MMK_R_o" = -39;
+"@MMK_R_a" = -28;
+"@MMK_R_o" = -38;
 "@MMK_R_o.smcp" = -37;
 "@MMK_R_u" = -25;
 };
 "@MMK_L_L" = {
 "@MMK_R_J" = -20;
-"@MMK_R_V" = -40;
+"@MMK_R_V" = -41;
 };
 "@MMK_L_M" = {
 "@MMK_R_o" = -16;
@@ -6819,44 +7161,47 @@ Aring = -30;
 "@MMK_R_A" = -35;
 "@MMK_R_J" = -30;
 "@MMK_R_O" = -15;
-"@MMK_R_o" = -30;
+"@MMK_R_a" = -2;
+"@MMK_R_o" = -31;
 "@MMK_R_o.smcp" = -12;
-"@MMK_R_period" = -40;
+"@MMK_R_period" = -41;
 "@MMK_R_u" = -20;
 "@MMK_R_y" = -7;
 };
 "@MMK_L_O" = {
-"@MMK_R_A" = -66;
-"@MMK_R_H" = -10;
+"@MMK_R_A" = -65;
+"@MMK_R_H" = -9;
 "@MMK_R_J" = -11;
 "@MMK_R_V" = -19;
 "@MMK_R_X" = -25;
-"@MMK_R_Y" = -30;
+"@MMK_R_Y" = -28;
 "@MMK_R_a" = -7;
-"@MMK_R_guillemotright" = -10;
+"@MMK_R_guillemotright" = -9;
+"@MMK_R_o" = -1;
 "@MMK_R_p" = -10;
 "@MMK_R_period" = -50;
 };
 "@MMK_L_P" = {
-"@MMK_R_A" = -99;
+"@MMK_R_A" = -100;
 "@MMK_R_J" = -53;
-"@MMK_R_a" = -27;
-"@MMK_R_o" = -31;
+"@MMK_R_a" = -28;
+"@MMK_R_o" = -32;
 "@MMK_R_o.smcp" = -12;
-"@MMK_R_period" = -78;
+"@MMK_R_period" = -76;
 "@MMK_R_r" = -14;
 "@MMK_R_s" = -42;
 };
 "@MMK_L_Q" = {
 "@MMK_R_j" = 30;
-"@MMK_R_o.smcp" = -20;
+"@MMK_R_o.smcp" = -19;
+"@MMK_R_parenright" = 1;
 };
 "@MMK_L_R" = {
 "@MMK_R_A" = -8;
 "@MMK_R_J" = -20;
 "@MMK_R_T" = -20;
-"@MMK_R_V" = -60;
-"@MMK_R_Y" = -71;
+"@MMK_R_V" = -57;
+"@MMK_R_Y" = -70;
 "@MMK_R_o" = -4;
 "@MMK_R_o.smcp" = -15;
 "@MMK_R_u" = -20;
@@ -6870,16 +7215,16 @@ Aring = -30;
 };
 "@MMK_L_T" = {
 "@MMK_R_A" = -60;
-"@MMK_R_J" = -23;
+"@MMK_R_J" = -24;
 "@MMK_R_a" = -27;
-"@MMK_R_o" = -46;
-"@MMK_R_o.smcp" = -27;
+"@MMK_R_o" = -45;
+"@MMK_R_o.smcp" = -26;
 "@MMK_R_period" = -73;
 "@MMK_R_u" = -11;
-ocircumflexhookabove = 0;
+ocircumflexhookabove = -2;
 };
 "@MMK_L_U" = {
-"@MMK_R_A" = -50;
+"@MMK_R_A" = -51;
 "@MMK_R_J" = -13;
 "@MMK_R_V" = 20;
 "@MMK_R_Y" = 4;
@@ -6888,9 +7233,9 @@ ocircumflexhookabove = 0;
 "@MMK_R_period" = -68;
 };
 "@MMK_L_V" = {
-"@MMK_R_A" = -139;
+"@MMK_R_A" = -137;
 "@MMK_R_J" = -92;
-"@MMK_R_O" = -29;
+"@MMK_R_O" = -28;
 "@MMK_R_S" = -28;
 "@MMK_R_U" = 20;
 "@MMK_R_V" = 23;
@@ -6899,30 +7244,31 @@ ocircumflexhookabove = 0;
 "@MMK_R_a" = -71;
 "@MMK_R_i" = -27;
 "@MMK_R_o" = -72;
-"@MMK_R_o.smcp" = -54;
+"@MMK_R_o.smcp" = -53;
 "@MMK_R_period" = -84;
 "@MMK_R_quotedblleft" = 20;
 "@MMK_R_r" = -61;
 "@MMK_R_u" = -20;
-"@MMK_R_y" = -20;
+"@MMK_R_y" = -19;
 braceright = 30;
-bracketright = 40;
+bracketright = 41;
 yacute.sc = -10;
 };
 "@MMK_L_X" = {
-"@MMK_R_A" = 4;
+"@MMK_R_A" = 5;
 "@MMK_R_J" = -14;
 "@MMK_R_O" = -30;
 "@MMK_R_V" = 11;
-"@MMK_R_Y" = 11;
-"@MMK_R_a" = -12;
-"@MMK_R_o" = -12;
+"@MMK_R_Y" = 12;
+"@MMK_R_a" = -11;
+"@MMK_R_o" = -11;
 "@MMK_R_o.smcp" = -36;
 braceright = 30;
 bracketright = 40;
 };
 "@MMK_L_Y" = {
-"@MMK_R_A" = -91;
+"@MMK_R_A" = -92;
+"@MMK_R_T" = 0;
 "@MMK_R_U" = 10;
 "@MMK_R_V" = 33;
 "@MMK_R_X" = 11;
@@ -6939,71 +7285,81 @@ bracketright = 40;
 "@MMK_R_o.smcp" = -10;
 };
 "@MMK_L_a" = {
+"@MMK_R_a" = 1;
 "@MMK_R_b" = -4;
-"@MMK_R_j" = -29;
-"@MMK_R_question" = -17;
-"@MMK_R_t" = -15;
-"@MMK_R_u" = -8;
-"@MMK_R_v" = -39;
-"@MMK_R_y" = -16;
+"@MMK_R_j" = -30;
+"@MMK_R_n" = 0;
+"@MMK_R_question" = -18;
+"@MMK_R_t" = -16;
+"@MMK_R_u" = -9;
+"@MMK_R_v" = -40;
+"@MMK_R_y" = -17;
 };
 "@MMK_L_a.sc" = {
+"@MMK_R_H" = 0;
 "@MMK_R_a.sc" = 26;
-"@MMK_R_o.sc" = 0;
+"@MMK_R_h.sc" = 0;
+"@MMK_R_o.sc" = -1;
+"@MMK_R_t.sc" = -2;
+"@MMK_R_u.sc" = -2;
 "@MMK_R_v.sc" = -76;
 "@MMK_R_x.sc" = 10;
 "@MMK_R_y.sc" = -68;
 };
 "@MMK_L_anoteleia" = {
-"@MMK_R_l" = -40;
+"@MMK_R_l" = -39;
 };
 "@MMK_L_b" = {
 "@MMK_R_V" = 40;
 "@MMK_R_X" = 30;
 "@MMK_R_Y" = 40;
-"@MMK_R_b" = 33;
-"@MMK_R_h" = 10;
-"@MMK_R_j" = -6;
-"@MMK_R_k" = 10;
+"@MMK_R_b" = 34;
+"@MMK_R_h" = 11;
+"@MMK_R_j" = -5;
+"@MMK_R_k" = 11;
 "@MMK_R_l" = -11;
-"@MMK_R_parenright" = -17;
+"@MMK_R_p" = 3;
+"@MMK_R_parenright" = -16;
 braceright = 69;
-braceright.case = 70;
-bracketright = 90;
+braceright.case = 69;
+bracketright = 89;
 bracketright.case = 80;
 };
 "@MMK_L_b.sc" = {
-"@MMK_R_a.sc" = 0;
-"@MMK_R_j.sc" = -20;
+"@MMK_R_a.sc" = -1;
+"@MMK_R_j.sc" = -21;
 "@MMK_R_t.sc" = -10;
 "@MMK_R_v.sc" = -21;
 "@MMK_R_y.sc" = -25;
 };
 "@MMK_L_b.smcp" = {
-"@MMK_R_b.smcp" = 30;
+"@MMK_R_b.smcp" = 31;
 };
 "@MMK_L_c" = {
-"@MMK_R_O" = 9;
+"@MMK_R_O" = 8;
 "@MMK_R_h" = -10;
 "@MMK_R_o" = 0;
 };
 "@MMK_L_c.sc" = {
+"@MMK_R_a.sc" = 0;
 "@MMK_R_v.sc" = 17;
 };
 "@MMK_L_d" = {
 "@MMK_R_a" = 10;
-"@MMK_R_b" = 30;
+"@MMK_R_b" = 28;
 "@MMK_R_f" = 10;
 "@MMK_R_parenright" = 0;
 "@MMK_R_r" = 10;
-"@MMK_R_v" = -20;
+"@MMK_R_v" = -19;
+"@MMK_R_x" = 1;
 "@MMK_R_y" = -5;
-braceright = 20;
+braceright = 19;
 };
 "@MMK_L_e" = {
 "@MMK_R_l" = -3;
 "@MMK_R_period" = -13;
-"@MMK_R_x" = -25;
+"@MMK_R_v" = -1;
+"@MMK_R_x" = -24;
 };
 "@MMK_L_e.sc" = {
 "@MMK_R_h.sc" = 0;
@@ -7021,20 +7377,20 @@ braceright = 20;
 "@MMK_R_fraction" = 14;
 };
 "@MMK_L_exclamdown" = {
-"@MMK_R_j" = 20;
+"@MMK_R_j" = 22;
 };
 "@MMK_L_f" = {
-"@MMK_R_b" = 21;
-"@MMK_R_exclam" = 5;
+"@MMK_R_b" = 24;
+"@MMK_R_exclam" = 6;
 "@MMK_R_g" = -19;
-"@MMK_R_h" = 0;
-"@MMK_R_j" = -20;
-"@MMK_R_k" = 29;
-"@MMK_R_l" = 10;
+"@MMK_R_h" = 2;
+"@MMK_R_j" = -19;
+"@MMK_R_k" = 30;
+"@MMK_R_l" = 11;
 "@MMK_R_o" = -16;
-"@MMK_R_parenright" = 44;
-"@MMK_R_period" = -20;
-"@MMK_R_question" = 30;
+"@MMK_R_parenright" = 45;
+"@MMK_R_period" = -19;
+"@MMK_R_question" = 32;
 "@MMK_R_ring" = 20;
 braceright = 27;
 bracketright = 60;
@@ -7057,69 +7413,77 @@ bracketright = 60;
 "@MMK_R_fraction" = 30;
 };
 "@MMK_L_four.numr" = {
-"@MMK_R_fraction" = 41;
+"@MMK_R_fraction" = 42;
 };
 "@MMK_L_fraction" = {
-"@MMK_R_eight.dnom" = 22;
-"@MMK_R_five.dnom" = 29;
-"@MMK_R_four.dnom" = -23;
-"@MMK_R_nine.dnom" = 33;
-"@MMK_R_one.dnom" = 50;
+"@MMK_R_eight.dnom" = 23;
+"@MMK_R_five.dnom" = 30;
+"@MMK_R_four.dnom" = -21;
+"@MMK_R_nine.dnom" = 34;
+"@MMK_R_one.dnom" = 52;
 "@MMK_R_seven.dnom" = 74;
-"@MMK_R_six.dnom" = 17;
-"@MMK_R_three.dnom" = 16;
-"@MMK_R_two.dnom" = 9;
-"@MMK_R_zero.dnom" = 39;
+"@MMK_R_six.dnom" = 18;
+"@MMK_R_three.dnom" = 17;
+"@MMK_R_two.dnom" = 10;
+"@MMK_R_zero.dnom" = 40;
 };
 "@MMK_L_g" = {
-"@MMK_R_a" = -15;
+"@MMK_R_a" = -16;
 "@MMK_R_d" = -26;
+"@MMK_R_f" = 1;
 "@MMK_R_h" = -27;
-"@MMK_R_j" = 16;
-"@MMK_R_o" = -24;
+"@MMK_R_j" = 17;
+"@MMK_R_o" = -25;
+"@MMK_R_p" = 1;
 "@MMK_R_period" = -12;
 "@MMK_R_s" = -7;
 "@MMK_R_v" = 15;
-"@MMK_R_x" = 10;
+"@MMK_R_x" = 11;
 "@MMK_R_y" = 22;
 };
 "@MMK_L_g.sc" = {
-"@MMK_R_a.sc" = -20;
+"@MMK_R_a.sc" = -19;
 "@MMK_R_h.sc" = -9;
 };
 "@MMK_L_guillemotleft" = {
-"@MMK_R_O" = -10;
+"@MMK_R_O" = -9;
 };
 "@MMK_L_h" = {
-"@MMK_R_y" = -20;
+"@MMK_R_y" = -19;
 };
 "@MMK_L_h.sc" = {
 "@MMK_R_j.sc" = -14;
 };
 "@MMK_L_hyphen" = {
-"@MMK_R_V" = -30;
+"@MMK_R_V" = -29;
 };
 "@MMK_L_i" = {
 "@MMK_R_f" = 3;
 "@MMK_R_j" = -17;
-"@MMK_R_n" = -25;
+"@MMK_R_n" = -24;
 "@MMK_R_v" = -9;
 "@MMK_R_x" = 9;
 };
 "@MMK_L_j" = {
 "@MMK_R_b" = 20;
+"@MMK_R_f" = 0;
 "@MMK_R_h" = -9;
-"@MMK_R_j" = 6;
-"@MMK_R_z" = -17;
+"@MMK_R_j" = 8;
+"@MMK_R_z" = -18;
 };
 "@MMK_L_j.sc" = {
 "@MMK_R_a.sc" = -30;
 "@MMK_R_j.sc" = -14;
 };
 "@MMK_L_k" = {
-"@MMK_R_i" = 18;
+"@MMK_R_f" = 0;
+"@MMK_R_h" = 0;
+"@MMK_R_i" = 17;
+"@MMK_R_l" = 0;
 "@MMK_R_o" = -10;
-"@MMK_R_y" = 20;
+"@MMK_R_v" = 1;
+"@MMK_R_x" = 1;
+"@MMK_R_y" = 19;
 };
 "@MMK_L_k.sc" = {
 "@MMK_R_a.sc" = 20;
@@ -7131,17 +7495,31 @@ bracketright = 60;
 "@MMK_R_l" = 0;
 "@MMK_R_parenright" = 30;
 "@MMK_R_question" = 20;
-"@MMK_R_t" = -12;
-periodcentered = -40;
+"@MMK_R_t" = -11;
+periodcentered = -39;
 };
 "@MMK_L_l.sc" = {
-"@MMK_R_a.sc" = 10;
+"@MMK_R_a.sc" = 9;
 "@MMK_R_j.sc" = -17;
-"@MMK_R_v.sc" = -34;
+"@MMK_R_v.sc" = -35;
+};
+"@MMK_L_lcaron" = {
+"@MMK_R_b" = 3;
+"@MMK_R_h" = 3;
+"@MMK_R_i" = 1;
+"@MMK_R_k" = 3;
+"@MMK_R_l" = 3;
+"@MMK_R_lslash" = 5;
+"@MMK_R_parenright" = 5;
+braceright = 5;
+bracketright = 3;
+itilde = 1;
 };
 "@MMK_L_n" = {
-"@MMK_R_g" = -10;
-"@MMK_R_o" = -9;
+"@MMK_R_g" = -9;
+"@MMK_R_n" = 0;
+"@MMK_R_o" = -8;
+"@MMK_R_t" = -1;
 "@MMK_R_v" = -36;
 "@MMK_R_y" = -22;
 };
@@ -7149,7 +7527,7 @@ periodcentered = -40;
 "@MMK_R_a.sc" = -20;
 "@MMK_R_j.sc" = -26;
 "@MMK_R_o.sc" = -13;
-"@MMK_R_t.sc" = -10;
+"@MMK_R_t.sc" = -9;
 };
 "@MMK_L_nine" = {
 "@MMK_R_four" = -18;
@@ -7163,34 +7541,36 @@ periodcentered = -40;
 "@MMK_R_fraction" = 3;
 };
 "@MMK_L_o" = {
+"@MMK_R_a" = 0;
 "@MMK_R_l" = -13;
 "@MMK_R_p" = -4;
 "@MMK_R_period" = -10;
 "@MMK_R_space" = 0;
-"@MMK_R_v" = -18;
+"@MMK_R_v" = -19;
 "@MMK_R_z" = -7;
 };
 "@MMK_L_o.sc" = {
-"@MMK_R_a.sc" = -49;
-"@MMK_R_h.sc" = -9;
+"@MMK_R_a.sc" = -48;
+"@MMK_R_h.sc" = -8;
 "@MMK_R_j.sc" = -9;
-"@MMK_R_v.sc" = -16;
+"@MMK_R_v.sc" = -17;
 "@MMK_R_x.sc" = -21;
-"@MMK_R_y.sc" = -26;
+"@MMK_R_y.sc" = -25;
 };
 "@MMK_L_one" = {
-"@MMK_R_four" = -34;
+"@MMK_R_four" = -33;
 "@MMK_R_one" = 9;
 "@MMK_R_seven" = -9;
 };
 "@MMK_L_one.dnom" = {
+"@MMK_R_four.dnom" = -1;
 "@MMK_R_fraction" = 0;
 "@MMK_R_one.dnom" = 5;
 "@MMK_R_seven.dnom" = 0;
 };
 "@MMK_L_one.numr" = {
 "@MMK_R_four.numr" = -21;
-"@MMK_R_fraction" = 71;
+"@MMK_R_fraction" = 72;
 "@MMK_R_one.numr" = 5;
 "@MMK_R_seven.numr" = -6;
 };
@@ -7202,45 +7582,55 @@ periodcentered = -40;
 };
 "@MMK_L_p" = {
 "@MMK_R_k" = -3;
+"@MMK_R_o" = 0;
 };
 "@MMK_L_p.sc" = {
 "@MMK_R_a.sc" = -45;
 "@MMK_R_j.sc" = -45;
 };
 "@MMK_L_parenleft" = {
-"@MMK_R_A" = 10;
-"@MMK_R_J" = -28;
-"@MMK_R_b" = 33;
+"@MMK_R_A" = 8;
+"@MMK_R_J" = -26;
+"@MMK_R_b" = 35;
 "@MMK_R_d" = -20;
-"@MMK_R_h" = 0;
-"@MMK_R_j" = 45;
+"@MMK_R_h" = 3;
+"@MMK_R_j" = 47;
 "@MMK_R_k" = 23;
-"@MMK_R_l" = 33;
-"@MMK_R_parenright" = 57;
+"@MMK_R_l" = 34;
+"@MMK_R_o" = -1;
+"@MMK_R_parenright" = 59;
 "@MMK_R_s" = 0;
 };
 "@MMK_L_period" = {
 "@MMK_R_O" = 0;
 "@MMK_R_T" = 1;
 "@MMK_R_Z" = 0;
-"@MMK_R_zero" = -40;
+"@MMK_R_one" = 1;
+"@MMK_R_zero" = -39;
 };
 "@MMK_L_q" = {
-"@MMK_R_j" = 50;
-"@MMK_R_parenright" = 38;
+"@MMK_R_j" = 53;
+"@MMK_R_p" = 1;
+"@MMK_R_parenright" = 39;
 "@MMK_R_slash" = 20;
+braceright = 2;
+bracketright = 4;
 };
 "@MMK_L_questiondown" = {
 "@MMK_R_O" = 0;
-"@MMK_R_f" = 10;
-"@MMK_R_g" = 30;
+"@MMK_R_f" = 11;
+"@MMK_R_g" = 29;
+"@MMK_R_h" = 1;
 "@MMK_R_j" = 70;
-"@MMK_R_n" = 5;
-"@MMK_R_o" = -9;
-"@MMK_R_u" = -10;
-"@MMK_R_v" = -21;
+"@MMK_R_l" = 1;
+"@MMK_R_n" = 6;
+"@MMK_R_o" = -10;
+"@MMK_R_s" = 1;
+"@MMK_R_t" = -1;
+"@MMK_R_u" = -11;
+"@MMK_R_v" = -23;
 "@MMK_R_x" = 10;
-"@MMK_R_y" = -1;
+"@MMK_R_y" = -3;
 };
 "@MMK_L_quotedbl" = {
 "@MMK_R_V" = 20;
@@ -7253,20 +7643,24 @@ periodcentered = -40;
 "@MMK_R_r" = 0;
 "@MMK_R_s" = -8;
 "@MMK_R_t" = 2;
-"@MMK_R_v" = 10;
+"@MMK_R_u" = 0;
+"@MMK_R_v" = 11;
+"@MMK_R_x" = 1;
 "@MMK_R_y" = 21;
 };
 "@MMK_L_r.sc" = {
+"@MMK_R_a.sc" = 1;
 "@MMK_R_j.sc" = -17;
 "@MMK_R_t.sc" = -17;
-"@MMK_R_v.sc" = -51;
+"@MMK_R_v.sc" = -48;
 "@MMK_R_y.sc" = -60;
 };
 "@MMK_L_s" = {
 "@MMK_R_h" = -21;
 "@MMK_R_o" = 0;
-"@MMK_R_s" = -13;
+"@MMK_R_s" = -14;
 "@MMK_R_t" = -1;
+"@MMK_R_v" = -1;
 braceright = 0;
 };
 "@MMK_L_s.sc" = {
@@ -7275,19 +7669,20 @@ braceright = 0;
 "@MMK_R_v.sc" = -9;
 };
 "@MMK_L_seven" = {
-"@MMK_R_four" = -57;
-"@MMK_R_period" = -90;
-"@MMK_R_slash" = -44;
+"@MMK_R_four" = -59;
+"@MMK_R_period" = -89;
+"@MMK_R_slash" = -45;
 };
 "@MMK_L_seven.dnom" = {
 "@MMK_R_four.dnom" = -37;
 "@MMK_R_fraction" = -41;
 "@MMK_R_one.dnom" = 19;
+"@MMK_R_seven.dnom" = 1;
 "@MMK_R_six.dnom" = -12;
 };
 "@MMK_L_seven.numr" = {
-"@MMK_R_four.numr" = -26;
-"@MMK_R_fraction" = -36;
+"@MMK_R_four.numr" = -28;
+"@MMK_R_fraction" = -35;
 };
 "@MMK_L_six" = {
 "@MMK_R_four" = -38;
@@ -7303,29 +7698,33 @@ braceright = 0;
 "@MMK_R_fraction" = 20;
 };
 "@MMK_L_slash" = {
-"@MMK_R_eight" = -10;
-"@MMK_R_four" = -66;
-"@MMK_R_nine" = -23;
+"@MMK_R_eight" = -11;
+"@MMK_R_four" = -65;
+"@MMK_R_nine" = -22;
 "@MMK_R_one" = -20;
 "@MMK_R_slash" = -90;
 "@MMK_R_three" = -20;
 "@MMK_R_two" = -30;
 five = -20;
 };
+"@MMK_L_space" = {
+"@MMK_R_five.numr" = 0;
+};
 "@MMK_L_t" = {
-"@MMK_R_b" = 40;
+"@MMK_R_b" = 38;
 "@MMK_R_i" = -7;
 "@MMK_R_o" = -7;
 "@MMK_R_parenright" = 0;
+"@MMK_R_r" = 0;
 "@MMK_R_t" = -12;
-"@MMK_R_y" = -11;
+"@MMK_R_y" = -10;
 };
 "@MMK_L_t.sc" = {
-"@MMK_R_a.sc" = -40;
-"@MMK_R_j.sc" = -20;
+"@MMK_R_a.sc" = -41;
+"@MMK_R_j.sc" = -21;
 };
 "@MMK_L_three" = {
-"@MMK_R_slash" = -10;
+"@MMK_R_slash" = -9;
 };
 "@MMK_L_three.dnom" = {
 "@MMK_R_fraction" = -16;
@@ -7346,12 +7745,12 @@ five = -20;
 "@MMK_R_fraction" = 26;
 };
 "@MMK_L_u" = {
-"@MMK_R_v" = -20;
-"@MMK_R_y" = -11;
-"@MMK_R_z" = -10;
+"@MMK_R_v" = -19;
+"@MMK_R_y" = -10;
+"@MMK_R_z" = -9;
 };
 "@MMK_L_u.sc" = {
-"@MMK_R_a.sc" = -50;
+"@MMK_R_a.sc" = -51;
 "@MMK_R_j.sc" = -11;
 "@MMK_R_v.sc" = 17;
 "@MMK_R_y.sc" = 3;
@@ -7359,13 +7758,16 @@ five = -20;
 "@MMK_L_v" = {
 "@MMK_R_a" = -11;
 "@MMK_R_d" = -5;
-"@MMK_R_g" = -20;
+"@MMK_R_f" = 1;
+"@MMK_R_g" = -21;
 "@MMK_R_h" = -10;
 "@MMK_R_i" = 6;
-"@MMK_R_k" = 0;
+"@MMK_R_k" = -1;
 "@MMK_R_o" = -12;
-"@MMK_R_period" = -98;
-"@MMK_R_s" = -4;
+"@MMK_R_period" = -97;
+"@MMK_R_question" = 1;
+"@MMK_R_s" = -6;
+"@MMK_R_t" = 1;
 "@MMK_R_u" = 16;
 "@MMK_R_v" = 29;
 "@MMK_R_x" = 30;
@@ -7383,10 +7785,11 @@ ytilde = 20;
 "@MMK_R_y.sc" = 28;
 };
 "@MMK_L_x" = {
+"@MMK_R_f" = 1;
 "@MMK_R_i" = 8;
-"@MMK_R_period" = -10;
-"@MMK_R_question" = 10;
-"@MMK_R_t" = 11;
+"@MMK_R_period" = -9;
+"@MMK_R_question" = 11;
+"@MMK_R_t" = 13;
 "@MMK_R_v" = 20;
 "@MMK_R_y" = 20;
 };
@@ -7395,25 +7798,32 @@ ytilde = 20;
 "@MMK_R_j.sc" = -12;
 "@MMK_R_o.sc" = -26;
 "@MMK_R_v.sc" = 9;
-"@MMK_R_x.sc" = 20;
-"@MMK_R_y.sc" = 9;
+"@MMK_R_x.sc" = 21;
+"@MMK_R_y.sc" = 10;
 };
 "@MMK_L_y" = {
-"@MMK_R_d" = -20;
+"@MMK_R_d" = -19;
+"@MMK_R_f" = 1;
 "@MMK_R_g" = -37;
+"@MMK_R_i" = 1;
 "@MMK_R_k" = -30;
 "@MMK_R_l" = -15;
+"@MMK_R_n" = 1;
+"@MMK_R_o" = -1;
 "@MMK_R_period" = -65;
 "@MMK_R_s" = -7;
-"@MMK_R_t" = 10;
-"@MMK_R_u" = 10;
+"@MMK_R_t" = 11;
+"@MMK_R_u" = 9;
 "@MMK_R_v" = 20;
 "@MMK_R_x" = 20;
-"@MMK_R_y" = 32;
+"@MMK_R_y" = 31;
+"@MMK_R_z" = -1;
+f_f = 1;
 ytilde = 20;
 };
 "@MMK_L_y.sc" = {
 "@MMK_R_a.sc" = -78;
+"@MMK_R_o.sc" = -2;
 "@MMK_R_u.sc" = 9;
 "@MMK_R_v.sc" = 28;
 "@MMK_R_x.sc" = 9;
@@ -7423,6 +7833,7 @@ ytilde = 20;
 "@MMK_R_yen" = 21;
 };
 "@MMK_L_z" = {
+"@MMK_R_f" = 1;
 "@MMK_R_j" = -1;
 "@MMK_R_o" = -4;
 };
@@ -7430,10 +7841,10 @@ ytilde = 20;
 "@MMK_R_j.sc" = -9;
 };
 "@MMK_L_zero" = {
-"@MMK_R_four" = -29;
-"@MMK_R_period" = -47;
+"@MMK_R_four" = -28;
+"@MMK_R_period" = -46;
 "@MMK_R_slash" = -25;
-"@MMK_R_zero" = -11;
+"@MMK_R_zero" = -10;
 };
 "@MMK_L_zero.dnom" = {
 "@MMK_R_four.dnom" = -5;
@@ -7445,19 +7856,29 @@ ytilde = 20;
 };
 bracketright = {
 "@MMK_R_b" = 0;
+braceright = 1;
 };
 caronalt = {
 "@MMK_R_parenright" = 50;
 braceright = 20;
 };
+dcaron = {
+"@MMK_R_a" = 10;
+};
+f_f_j = {
+"@MMK_R_j" = 1;
+};
 five = {
-"@MMK_R_slash" = -10;
+"@MMK_R_slash" = -9;
 };
 six.tosf = {
-"@MMK_R_four" = -38;
+"@MMK_R_four" = -36;
 };
 two.tosf = {
 "@MMK_R_four" = 0;
+};
+won = {
+"@MMK_R_yen" = 1;
 };
 ytilde = {
 "@MMK_R_v" = 20;
@@ -13080,6 +13501,20 @@ zerosuperior = None;
 "com.hugojourdan.ColorFlow-currentFont" = "<null>";
 "com.hugojourdan.ColorFlow-export" = "<null>";
 "com.hugojourdan.ColorFlow-master-data" = {
+"04CA16E4-B033-4EBE-9215-5C79DEB94EA3" = {
+"0" = 0;
+"1" = 0;
+"10" = 0;
+"11" = 0;
+"2" = 0;
+"3" = 0;
+"4" = 0;
+"5" = 0;
+"6" = 0;
+"7" = 0;
+"8" = 0;
+"9" = 0;
+};
 "46DCCA9C-8ACC-4B7E-AA11-BF84ACA4CBBA" = {
 "0" = 0;
 "1" = 0;
@@ -13095,6 +13530,20 @@ zerosuperior = None;
 "9" = 0;
 };
 "59504889-CB00-402A-85FD-B384B1F06D0E" = "<null>";
+"F810EFBB-E4F7-48A0-B649-805841C3D9D7" = {
+"0" = 0;
+"1" = 0;
+"10" = 0;
+"11" = 0;
+"2" = 0;
+"3" = 0;
+"4" = 0;
+"5" = 0;
+"6" = 0;
+"7" = 0;
+"8" = 0;
+"9" = 0;
+};
 m004 = {
 "0" = 0;
 "1" = 0;
@@ -13264,5 +13713,5 @@ width = 81;
 hugojourdan.RainbowFontView.labelUsed = Layer;
 };
 versionMajor = 1;
-versionMinor = 14;
+versionMinor = 15;
 }

@@ -8,129 +8,6 @@ layers = (
 anchors = (
 {
 name = bottom;
-pos = (169,0);
-},
-{
-name = ogonek;
-pos = (172,0);
-},
-{
-name = top;
-pos = (175,527);
-}
-);
-background = {
-anchors = (
-{
-name = bottom;
-pos = (159,0);
-},
-{
-name = ogonek;
-pos = (162,0);
-},
-{
-name = top;
-pos = (163,527);
-}
-);
-shapes = (
-{
-closed = 1;
-nodes = (
-(284,0,l),
-(284,50,l),
-(257,50,ls),
-(223,50,o),
-(209,63,o),
-(209,94,cs),
-(209,432,ls),
-(209,466,o),
-(221,477,o),
-(256,477,cs),
-(285,477,l),
-(285,527,l),
-(44,527,l),
-(44,477,l),
-(70,477,ls),
-(108,477,o),
-(118,468,o),
-(118,432,cs),
-(118,94,ls),
-(118,61,o),
-(104,50,o),
-(66,50,cs),
-(44,50,l),
-(44,0,l)
-);
-}
-);
-};
-hints = (
-{
-name = _corner.left.uppercase;
-options = 1;
-origin = (0,0);
-scale = (-1,1);
-type = Corner;
-},
-{
-name = _corner.left.uppercase;
-origin = (0,1);
-type = Corner;
-},
-{
-name = _corner.left.uppercase;
-options = 1;
-origin = (0,2);
-scale = (-1,1);
-type = Corner;
-},
-{
-name = _corner.left.uppercase;
-origin = (0,3);
-type = Corner;
-}
-);
-layerId = master01;
-shapes = (
-{
-closed = 1;
-nodes = (
-(219,0,l),
-(219,527,l),
-(130,527,l),
-(130,0,l)
-);
-}
-);
-userData = {
-RMXScaler = {
-custom = -12;
-height = 78;
-width = 85;
-};
-com.hugojourdan.ColorFlow = {
-"0" = 0;
-"1" = 0;
-"10" = 0;
-"11" = 0;
-"2" = 0;
-"3" = 0;
-"4" = 0;
-"5" = 0;
-"6" = 0;
-"7" = 0;
-"8" = 0;
-"9" = 0;
-};
-};
-width = 349;
-},
-{
-anchors = (
-{
-name = bottom;
 pos = (224,0);
 },
 {
@@ -500,129 +377,6 @@ width = 330;
 anchors = (
 {
 name = bottom;
-pos = (168,0);
-},
-{
-name = ogonek;
-pos = (171,0);
-},
-{
-name = top;
-pos = (174,527);
-}
-);
-background = {
-anchors = (
-{
-name = bottom;
-pos = (159,0);
-},
-{
-name = ogonek;
-pos = (161,0);
-},
-{
-name = top;
-pos = (165,527);
-}
-);
-shapes = (
-{
-closed = 1;
-nodes = (
-(286,0,l),
-(286,35,l),
-(259,35,ls),
-(223,35,o),
-(209,49,o),
-(209,85,cs),
-(209,441,ls),
-(209,480,o),
-(224,491,o),
-(262,491,cs),
-(287,491,l),
-(287,527,l),
-(42,527,l),
-(42,491,l),
-(66,491,ls),
-(104,491,o),
-(119,481,o),
-(119,441,cs),
-(119,85,ls),
-(119,46,o),
-(104,35,o),
-(64,35,cs),
-(42,35,l),
-(42,0,l)
-);
-}
-);
-};
-hints = (
-{
-name = _corner.left.uppercase;
-options = 1;
-origin = (0,0);
-scale = (-1,1);
-type = Corner;
-},
-{
-name = _corner.left.uppercase;
-origin = (0,1);
-type = Corner;
-},
-{
-name = _corner.left.uppercase;
-options = 1;
-origin = (0,2);
-scale = (-1,1);
-type = Corner;
-},
-{
-name = _corner.left.uppercase;
-origin = (0,3);
-type = Corner;
-}
-);
-layerId = m005;
-shapes = (
-{
-closed = 1;
-nodes = (
-(218,0,l),
-(218,527,l),
-(129,527,l),
-(129,0,l)
-);
-}
-);
-userData = {
-RMXScaler = {
-custom = -16;
-height = 78;
-width = 85;
-};
-com.hugojourdan.ColorFlow = {
-"0" = 0;
-"1" = 0;
-"10" = 0;
-"11" = 0;
-"2" = 0;
-"3" = 0;
-"4" = 0;
-"5" = 0;
-"6" = 0;
-"7" = 0;
-"8" = 0;
-"9" = 0;
-};
-};
-width = 347;
-},
-{
-anchors = (
-{
-name = bottom;
 pos = (224,0);
 },
 {
@@ -741,6 +495,158 @@ com.hugojourdan.ColorFlow = {
 };
 };
 width = 456;
+},
+{
+anchors = (
+{
+name = bottom;
+pos = (172.105,0);
+},
+{
+name = ogonek;
+pos = (175.218,0);
+},
+{
+name = top;
+pos = (177.766,527);
+}
+);
+hints = (
+{
+name = _corner.left.uppercase;
+options = 1;
+origin = (0,0);
+scale = (-1,1);
+type = Corner;
+},
+{
+name = _corner.left.uppercase;
+origin = (0,1);
+type = Corner;
+},
+{
+name = _corner.left.uppercase;
+options = 1;
+origin = (0,2);
+scale = (-1,1);
+type = Corner;
+},
+{
+name = _corner.left.uppercase;
+origin = (0,3);
+type = Corner;
+}
+);
+layerId = "04CA16E4-B033-4EBE-9215-5C79DEB94EA3";
+shapes = (
+{
+closed = 1;
+nodes = (
+(225.266,0,l),
+(225.266,526.944,l),
+(129.718,526.944,l),
+(129.718,0,l)
+);
+}
+);
+userData = {
+RMXScaler = {
+custom = -12;
+height = 78;
+width = 85;
+};
+com.hugojourdan.ColorFlow = {
+"0" = 0;
+"1" = 0;
+"10" = 0;
+"11" = 0;
+"2" = 0;
+"3" = 0;
+"4" = 0;
+"5" = 0;
+"6" = 0;
+"7" = 0;
+"8" = 0;
+"9" = 0;
+};
+};
+width = 354;
+},
+{
+anchors = (
+{
+name = bottom;
+pos = (171.161,0);
+},
+{
+name = ogonek;
+pos = (174.274,0);
+},
+{
+name = top;
+pos = (176.823,527);
+}
+);
+hints = (
+{
+name = _corner.left.uppercase;
+options = 1;
+origin = (0,0);
+scale = (-1,1);
+type = Corner;
+},
+{
+name = _corner.left.uppercase;
+origin = (0,1);
+type = Corner;
+},
+{
+name = _corner.left.uppercase;
+options = 1;
+origin = (0,2);
+scale = (-1,1);
+type = Corner;
+},
+{
+name = _corner.left.uppercase;
+origin = (0,3);
+type = Corner;
+}
+);
+layerId = "F810EFBB-E4F7-48A0-B649-805841C3D9D7";
+shapes = (
+{
+closed = 1;
+nodes = (
+(224.323,0,l),
+(224.323,527,l),
+(128.774,527,l),
+(128.774,0,l)
+);
+}
+);
+userData = {
+RMXScaler = {
+custom = -16;
+height = 78;
+width = 85;
+};
+com.hugojourdan.ColorFlow = {
+"0" = 0;
+"1" = 0;
+"10" = 0;
+"11" = 0;
+"2" = 0;
+"3" = 0;
+"4" = 0;
+"5" = 0;
+"6" = 0;
+"7" = 0;
+"8" = 0;
+"9" = 0;
+};
+};
+width = 353.15323;
 }
 );
 metricLeft = "=h.sc";
