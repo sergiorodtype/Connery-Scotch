@@ -969,7 +969,7 @@ feature onum;
 feature c2sc;
 feature smcp;
 feature case;
-feature ornm;
+feature ss01;
 ";
 tag = aalt;
 },
@@ -2009,7 +2009,9 @@ tag = dlig;
 code = "lookupflag IgnoreMarks;
 sub f f i by f_f_i;
 sub f f l by f_f_l;
+sub f f j by f_f_j;
 sub f f by f_f;
+sub f j by f_j;
 sub f i by fi;
 sub f l by fl;
 sub N o period by numero;";
@@ -2017,31 +2019,35 @@ tag = liga;
 },
 {
 automatic = 1;
-code = "sub bullet from [a.ornm b.ornm c.ornm d.ornm e.ornm f.ornm g.ornm h.ornm i.ornm j.ornm k.ornm l.ornm m.ornm n.ornm space.ornm];
-
-sub a by a.ornm;
-sub b by b.ornm;
-sub c by c.ornm;
-sub d by d.ornm;
-sub e by e.ornm;
-sub f by f.ornm;
-sub g by g.ornm;
-sub h by h.ornm;
-sub i by i.ornm;
-sub j by j.ornm;
-sub k by k.ornm;
-sub l by l.ornm;
-sub m by m.ornm;
-sub n by n.ornm;
-sub space by space.ornm;
-";
-tag = ornm;
-},
-{
-automatic = 1;
 code = "pos @Uppercase <5 0 10 0>;
 ";
 tag = cpsp;
+},
+{
+automatic = 1;
+code = "sub a by a.ss01;
+sub b by b.ss01;
+sub c by c.ss01;
+sub d by d.ss01;
+sub e by e.ss01;
+sub f by f.ss01;
+sub g by g.ss01;
+sub h by h.ss01;
+sub i by i.ss01;
+sub j by j.ss01;
+sub k by k.ss01;
+sub l by l.ss01;
+sub m by m.ss01;
+sub n by n.ss01;
+sub space by space.ss01;
+";
+labels = (
+{
+language = dflt;
+value = Ornaments;
+}
+);
+tag = ss01;
 }
 );
 fontMaster = (
@@ -2779,7 +2785,7 @@ Location = 10;
 instanceInterpolations = {
 "46DCCA9C-8ACC-4B7E-AA11-BF84ACA4CBBA" = 1;
 };
-name = "Text Light";
+name = Light;
 properties = (
 {
 key = compatibleFullNames;
@@ -2856,7 +2862,7 @@ instanceInterpolations = {
 "04CA16E4-B033-4EBE-9215-5C79DEB94EA3" = 0.4375;
 "46DCCA9C-8ACC-4B7E-AA11-BF84ACA4CBBA" = 0.5625;
 };
-name = "Text Book";
+name = Book;
 properties = (
 {
 key = compatibleFullNames;
@@ -2935,7 +2941,7 @@ Location = 10;
 instanceInterpolations = {
 "04CA16E4-B033-4EBE-9215-5C79DEB94EA3" = 1;
 };
-name = "Text Regular";
+name = Regular;
 properties = (
 {
 key = compatibleFullNames;
@@ -2957,11 +2963,11 @@ value = "Connery Scotch Text";
 },
 {
 key = postscriptFontName;
-value = "Connery-Scotch-Text-Roman";
+value = "Connery-Scotch-Text-Regular";
 },
 {
 key = postscriptFullName;
-value = "Connery Scotch Text Roman";
+value = "Connery Scotch Text Regular";
 },
 {
 key = preferredFamilyNames;
@@ -3014,7 +3020,7 @@ instanceInterpolations = {
 "04CA16E4-B033-4EBE-9215-5C79DEB94EA3" = 0.79487;
 "59504889-CB00-402A-85FD-B384B1F06D0E" = 0.20513;
 };
-name = "Text Semibold";
+name = Semibold;
 properties = (
 {
 key = compatibleFullNames;
@@ -3096,7 +3102,7 @@ instanceInterpolations = {
 };
 isBold = 1;
 linkStyle = Roman;
-name = "Text Bold";
+name = Bold;
 properties = (
 {
 key = compatibleFullNames;
@@ -3176,7 +3182,7 @@ instanceInterpolations = {
 "04CA16E4-B033-4EBE-9215-5C79DEB94EA3" = 0.36752;
 "59504889-CB00-402A-85FD-B384B1F06D0E" = 0.63248;
 };
-name = "Text Extrabold";
+name = Extrabold;
 properties = (
 {
 key = compatibleFullNames;
@@ -3256,7 +3262,7 @@ instanceInterpolations = {
 "04CA16E4-B033-4EBE-9215-5C79DEB94EA3" = 0.16239;
 "59504889-CB00-402A-85FD-B384B1F06D0E" = 0.83761;
 };
-name = "Text Heavy";
+name = Heavy;
 properties = (
 {
 key = compatibleFullNames;
@@ -3335,7 +3341,7 @@ Location = 10;
 instanceInterpolations = {
 "59504889-CB00-402A-85FD-B384B1F06D0E" = 1;
 };
-name = "Text Black";
+name = Black;
 properties = (
 {
 key = compatibleFullNames;
@@ -3414,7 +3420,7 @@ Location = 100;
 instanceInterpolations = {
 m004 = 1;
 };
-name = "Display Light";
+name = Light;
 properties = (
 {
 key = compatibleFullNames;
@@ -3491,7 +3497,7 @@ instanceInterpolations = {
 "F810EFBB-E4F7-48A0-B649-805841C3D9D7" = 0.4375;
 m004 = 0.5625;
 };
-name = "Display Book";
+name = Book;
 properties = (
 {
 key = compatibleFullNames;
@@ -3567,7 +3573,7 @@ Location = 100;
 instanceInterpolations = {
 "F810EFBB-E4F7-48A0-B649-805841C3D9D7" = 1;
 };
-name = "Display Regular";
+name = Regular;
 properties = (
 {
 key = compatibleFullNames;
@@ -3589,11 +3595,11 @@ value = "Connery Scotch Display";
 },
 {
 key = postscriptFontName;
-value = "Connery-Scotch-Display-Roman";
+value = "Connery-Scotch-Display-Regular";
 },
 {
 key = postscriptFullName;
-value = "Connery Scotch Display Roman";
+value = "Connery Scotch Display Regular";
 },
 {
 key = preferredFamilyNames;
@@ -3643,7 +3649,7 @@ instanceInterpolations = {
 "F810EFBB-E4F7-48A0-B649-805841C3D9D7" = 0.79487;
 m006 = 0.20513;
 };
-name = "Display Semibold";
+name = Semibold;
 properties = (
 {
 key = compatibleFullNames;
@@ -3722,7 +3728,7 @@ m006 = 0.41026;
 };
 isBold = 1;
 linkStyle = Roman;
-name = "Display Bold";
+name = Bold;
 properties = (
 {
 key = compatibleFullNames;
@@ -3799,7 +3805,7 @@ instanceInterpolations = {
 "F810EFBB-E4F7-48A0-B649-805841C3D9D7" = 0.36752;
 m006 = 0.63248;
 };
-name = "Display Extrabold";
+name = Extrabold;
 properties = (
 {
 key = compatibleFullNames;
@@ -3876,7 +3882,7 @@ instanceInterpolations = {
 "F810EFBB-E4F7-48A0-B649-805841C3D9D7" = 0.16239;
 m006 = 0.83761;
 };
-name = "Display Heavy";
+name = Heavy;
 properties = (
 {
 key = compatibleFullNames;
@@ -3952,7 +3958,7 @@ Location = 100;
 instanceInterpolations = {
 m006 = 1;
 };
-name = "Display Black";
+name = Black;
 properties = (
 {
 key = compatibleFullNames;

@@ -93,13 +93,13 @@ type = Corner;
 name = _corner.left.leg.lowercase;
 options = 1;
 origin = (0,5);
-scale = (-0.9,1);
+scale = (-0.8,1);
 type = Corner;
 },
 {
 name = _corner.left.leg.lowercase;
 origin = (0,8);
-scale = (0.98,1);
+scale = (0.84,1);
 type = Corner;
 },
 {

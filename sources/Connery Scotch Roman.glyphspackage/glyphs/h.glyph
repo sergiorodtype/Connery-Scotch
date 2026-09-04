@@ -539,12 +539,6 @@ com.hugojourdan.ColorFlow = {
 width = 598;
 },
 {
-anchors = (
-{
-name = connect;
-pos = (496,0);
-}
-);
 hints = (
 {
 name = _corner.left.lowercase;
@@ -565,20 +559,6 @@ options = 1;
 origin = (0,2);
 scale = (-1,1);
 type = Corner;
-},
-{
-name = _corner.left.lowercase;
-options = 2;
-origin = (1,0);
-scale = (-0.99661,1);
-type = Corner;
-},
-{
-name = _corner.left.lowercase;
-options = 2;
-origin = (1,17);
-scale = (0.97573,1);
-type = Corner;
 }
 );
 layerId = "F810EFBB-E4F7-48A0-B649-805841C3D9D7";
@@ -593,27 +573,8 @@ nodes = (
 );
 },
 {
-closed = 1;
-nodes = (
-(496,0,l),
-(496,327,ls),
-(496,434,o),
-(465,489,o),
-(374,489,cs),
-(270,489,o),
-(218,417,o),
-(198,341,c),
-(199,187,l),
-(199,340,o),
-(250,421,o),
-(334,421,cs),
-(390,421,o),
-(408,384,o),
-(408,315,cs),
-(408,250,o),
-(408,160,o),
-(408,0,c)
-);
+pos = (198,0);
+ref = _part.shoulder;
 }
 );
 userData = {
