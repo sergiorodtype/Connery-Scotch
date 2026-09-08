@@ -1,5 +1,10 @@
 {
 displayStrings = (
+<<<<<<< HEAD
 "/o.ss01 o"
+=======
+"/o.ss01 oo",
+"e/o.ss01"
+>>>>>>> 89484487e95fbab346f8525939f9e9deca4d333a
 );
 }

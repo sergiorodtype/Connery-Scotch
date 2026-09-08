@@ -1,6 +1,10 @@
 {
 displayStrings = (
+<<<<<<< HEAD
 n,
 "ḒḒḓḓḓ"
+=======
+o
+>>>>>>> 89484487e95fbab346f8525939f9e9deca4d333a
 );
 }
