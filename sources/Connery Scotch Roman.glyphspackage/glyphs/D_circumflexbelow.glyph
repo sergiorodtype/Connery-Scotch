@@ -209,7 +209,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 734.32258;
+width = 735;
 },
 {
 layerId = "F810EFBB-E4F7-48A0-B649-805841C3D9D7";
@@ -240,7 +240,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 734.15323;
+width = 734;
 }
 );
 unicode = 7698;

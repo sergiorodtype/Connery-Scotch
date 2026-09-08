@@ -1,5 +1,5 @@
 {
-.appVersion = "3532";
+.appVersion = "4107";
 .formatVersion = 3;
 axes = (
 {
@@ -2111,7 +2111,7 @@ name = "Axis Location";
 value = (
 {
 Axis = Weight;
-Location = "300";
+Location = 300;
 },
 {
 Axis = "Optical size";
@@ -2447,7 +2447,7 @@ name = "Axis Location";
 value = (
 {
 Axis = Weight;
-Location = "300";
+Location = 300;
 },
 {
 Axis = "Optical size";
@@ -2774,10 +2774,6 @@ value = (
 {
 Axis = Weight;
 Location = 300;
-},
-{
-Axis = "Optical size";
-Location = 10;
 }
 );
 }
@@ -2850,10 +2846,6 @@ value = (
 {
 Axis = Weight;
 Location = 350;
-},
-{
-Axis = "Optical size";
-Location = 10;
 }
 );
 }
@@ -2930,10 +2922,6 @@ value = (
 {
 Axis = Weight;
 Location = 400;
-},
-{
-Axis = "Optical size";
-Location = 10;
 }
 );
 }
@@ -3008,10 +2996,6 @@ value = (
 {
 Axis = Weight;
 Location = 600;
-},
-{
-Axis = "Optical size";
-Location = 10;
 }
 );
 }
@@ -3088,10 +3072,6 @@ value = (
 {
 Axis = Weight;
 Location = 700;
-},
-{
-Axis = "Optical size";
-Location = 10;
 }
 );
 }
@@ -3170,10 +3150,6 @@ value = (
 {
 Axis = Weight;
 Location = 800;
-},
-{
-Axis = "Optical size";
-Location = 10;
 }
 );
 }
@@ -3250,10 +3226,6 @@ value = (
 {
 Axis = Weight;
 Location = 850;
-},
-{
-Axis = "Optical size";
-Location = 10;
 }
 );
 }
@@ -3330,10 +3302,6 @@ value = (
 {
 Axis = Weight;
 Location = 900;
-},
-{
-Axis = "Optical size";
-Location = 10;
 }
 );
 }
@@ -3409,10 +3377,6 @@ value = (
 {
 Axis = Weight;
 Location = 300;
-},
-{
-Axis = "Optical size";
-Location = 100;
 }
 );
 }
@@ -3485,10 +3449,6 @@ value = (
 {
 Axis = Weight;
 Location = 350;
-},
-{
-Axis = "Optical size";
-Location = 100;
 }
 );
 }
@@ -3562,10 +3522,6 @@ value = (
 {
 Axis = Weight;
 Location = 400;
-},
-{
-Axis = "Optical size";
-Location = 100;
 }
 );
 }
@@ -3637,10 +3593,6 @@ value = (
 {
 Axis = Weight;
 Location = 600;
-},
-{
-Axis = "Optical size";
-Location = 100;
 }
 );
 }
@@ -3714,10 +3666,6 @@ value = (
 {
 Axis = Weight;
 Location = 700;
-},
-{
-Axis = "Optical size";
-Location = 100;
 }
 );
 }
@@ -3793,10 +3741,6 @@ value = (
 {
 Axis = Weight;
 Location = 800;
-},
-{
-Axis = "Optical size";
-Location = 100;
 }
 );
 }
@@ -3870,10 +3814,6 @@ value = (
 {
 Axis = Weight;
 Location = 850;
-},
-{
-Axis = "Optical size";
-Location = 100;
 }
 );
 }
@@ -3947,10 +3887,6 @@ value = (
 {
 Axis = Weight;
 Location = 900;
-},
-{
-Axis = "Optical size";
-Location = 100;
 }
 );
 }

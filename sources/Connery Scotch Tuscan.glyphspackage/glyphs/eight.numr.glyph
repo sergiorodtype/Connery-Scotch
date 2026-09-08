@@ -1,4 +1,5 @@
 {
+color = 4;
 glyphname = eight.numr;
 kernLeft = eight.ndnom;
 kernRight = eight.dnom;

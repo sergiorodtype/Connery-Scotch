@@ -1,4 +1,5 @@
 {
+color = 4;
 glyphname = six.numr;
 kernLeft = six.dnom;
 kernRight = six.dnom;

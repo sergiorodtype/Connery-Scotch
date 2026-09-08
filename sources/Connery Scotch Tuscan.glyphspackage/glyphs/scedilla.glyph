@@ -21,7 +21,7 @@ shapes = (
 ref = s;
 },
 {
-pos = (167,0);
+pos = (174,0);
 ref = cedillacomb;
 }
 );
@@ -41,7 +41,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 518;
+width = 525;
 }
 );
 unicode = 351;

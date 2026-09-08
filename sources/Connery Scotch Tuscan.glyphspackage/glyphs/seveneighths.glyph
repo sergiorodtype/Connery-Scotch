@@ -1,4 +1,5 @@
 {
+color = 4;
 glyphname = seveneighths;
 layers = (
 {
@@ -23,11 +24,11 @@ shapes = (
 ref = seven.numr;
 },
 {
-pos = (322,0);
+pos = (332,0);
 ref = fraction;
 },
 {
-pos = (476,0);
+pos = (486,0);
 ref = eight.dnom;
 }
 );
@@ -47,7 +48,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 877;
+width = 887;
 }
 );
 unicode = 8542;

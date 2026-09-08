@@ -1,4 +1,5 @@
 {
+color = 4;
 glyphname = two.numr;
 kernLeft = two.dnom;
 kernRight = two.dnom;

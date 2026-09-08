@@ -1,4 +1,5 @@
 {
+color = 4;
 glyphname = product;
 kernLeft = product;
 kernRight = product;
@@ -100,8 +101,8 @@ shapes = (
 closed = 1;
 nodes = (
 (278,0,l),
-(278,617,l),
-(402,617,l),
+(278,537,l),
+(402,537,l),
 (402,0,l),
 (602,0,l),
 (602,675,l),

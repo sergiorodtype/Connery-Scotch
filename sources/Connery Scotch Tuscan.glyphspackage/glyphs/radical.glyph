@@ -1,4 +1,5 @@
 {
+color = 4;
 glyphname = radical;
 kernLeft = radical;
 kernRight = radical;
@@ -47,14 +48,15 @@ name = hr01;
 hints = (
 {
 name = _corner.left.lowercase;
-origin = (0,14);
+origin = (0,10);
+scale = (0.9,1);
 type = Corner;
 },
 {
 name = _corner.left.lowercase;
 options = 1;
-origin = (0,15);
-scale = (-1,1);
+origin = (0,11);
+scale = (-1.2,1);
 type = Corner;
 }
 );
@@ -63,21 +65,17 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(450,-99,l),
-(471,-18,o),
-(604,429,o),
-(679,659,cs,{
+(452,-99,l),
+(679,619,l,{
 name = hr01;
 }),
-(689,690,o),
-(700,695,o),
-(727,695,cs),
-(867,695,l),
+(689,650,o),
+(700,655,o),
+(727,655,cs),
+(867,655,l),
 (867,759,l),
 (634,759,l),
-(584,561,o),
-(474,184,o),
-(422,21,c),
+(422,21,l),
 (412,21,l),
 (289,390,l),
 (54,390,l),
