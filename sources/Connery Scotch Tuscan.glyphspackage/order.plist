@@ -652,7 +652,6 @@ macron,
 cedilla,
 ogonek,
 _part.shoulder,
-_corner.under,
 _corner.left.lowercase,
 _corner.left.uppercase,
 _corner.left.leg.lowercase,
@@ -672,5 +671,6 @@ k.ss01,
 l.ss01,
 m.ss01,
 n.ss01,
-space.ss01
+space.ss01,
+_segment.spike
 )

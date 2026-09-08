@@ -79,14 +79,14 @@ hints = (
 name = _corner.left.uppercase;
 options = 1;
 origin = (0,0);
-scale = (-1.2,1);
+scale = (-1.1,1);
 type = Corner;
 },
 {
 name = _corner.left.uppercase;
 options = 1;
 origin = (0,15);
-scale = (1.2,1);
+scale = (1.1,1);
 type = Corner;
 }
 );

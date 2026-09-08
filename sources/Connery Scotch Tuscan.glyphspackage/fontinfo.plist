@@ -1917,6 +1917,7 @@ bracketright = 60;
 "@MMK_R_a" = -24;
 "@MMK_R_d" = -20;
 "@MMK_R_f" = 10;
+"@MMK_R_g" = -20;
 "@MMK_R_h" = 0;
 "@MMK_R_j" = 37;
 "@MMK_R_o" = -27;

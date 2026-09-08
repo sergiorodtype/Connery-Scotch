@@ -1,19 +1,28 @@
 {
 export = 0;
-glyphname = _corner.under;
+glyphname = _segment.spike;
 layers = (
 {
+anchors = (
+{
+name = end;
+pos = (200,0);
+},
+{
+name = start;
+}
+);
 layerId = "59504889-CB00-402A-85FD-B384B1F06D0E";
 shapes = (
 {
 closed = 0;
 nodes = (
 (0,0,l),
-(33,0,o),
-(67,-3,o),
-(100,16,c),
-(133,-3,o),
-(167,0,o),
+(53,0,o),
+(77,0,o),
+(100,34,c),
+(123,0,o),
+(147,0,o),
 (200,0,c)
 );
 }

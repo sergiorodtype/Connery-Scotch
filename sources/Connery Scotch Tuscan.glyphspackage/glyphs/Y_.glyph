@@ -152,7 +152,7 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(432,196,l),
+(432,201,l),
 (653,675,l),
 (536,675,l),
 (369,306,l),
@@ -188,7 +188,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 678;
+width = 677;
 }
 );
 metricLeft = "=V";

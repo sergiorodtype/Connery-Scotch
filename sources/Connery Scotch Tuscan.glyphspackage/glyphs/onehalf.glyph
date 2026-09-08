@@ -6,15 +6,15 @@ layers = (
 background = {
 shapes = (
 {
-pos = (116,0);
+pos = (128,0);
 ref = one.numr;
 },
 {
-pos = (486,0);
+pos = (498,0);
 ref = fraction;
 },
 {
-pos = (627,0);
+pos = (639,0);
 ref = two.dnom;
 }
 );
