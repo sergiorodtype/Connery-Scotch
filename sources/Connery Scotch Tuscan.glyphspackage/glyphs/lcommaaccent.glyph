@@ -1,4 +1,5 @@
 {
+color = 4;
 glyphname = lcommaaccent;
 kernLeft = l;
 kernRight = l;
@@ -21,7 +22,7 @@ shapes = (
 ref = l;
 },
 {
-pos = (136,0);
+pos = (132,0);
 ref = commaaccentcomb;
 }
 );

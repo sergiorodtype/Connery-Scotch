@@ -1,4 +1,5 @@
 {
+color = 4;
 glyphname = tcaron;
 kernLeft = t;
 kernRight = t;
@@ -21,7 +22,7 @@ shapes = (
 ref = t;
 },
 {
-pos = (397,69);
+pos = (382,69);
 ref = caronalt;
 }
 );

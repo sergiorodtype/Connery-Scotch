@@ -1,4 +1,5 @@
 {
+color = 4;
 glyphname = egrave;
 kernLeft = o;
 kernRight = e;
@@ -21,7 +22,7 @@ shapes = (
 ref = e;
 },
 {
-pos = (165,-1);
+pos = (155,-1);
 ref = gravecomb;
 }
 );

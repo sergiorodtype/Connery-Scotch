@@ -8,7 +8,7 @@ layers = (
 anchors = (
 {
 name = _top;
-pos = (122,481);
+pos = (132,481);
 },
 {
 name = _topright;

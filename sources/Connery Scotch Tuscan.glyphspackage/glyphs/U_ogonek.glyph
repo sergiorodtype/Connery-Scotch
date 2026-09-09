@@ -21,7 +21,7 @@ shapes = (
 ref = U;
 },
 {
-pos = (301,-8);
+pos = (285,-8);
 ref = ogonekcomb;
 }
 );

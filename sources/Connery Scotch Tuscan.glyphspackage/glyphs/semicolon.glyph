@@ -1,4 +1,5 @@
 {
+color = 4;
 glyphname = semicolon;
 kernLeft = colon;
 kernRight = colon;
@@ -7,11 +8,11 @@ layers = (
 background = {
 shapes = (
 {
-pos = (23,0);
+pos = (16,0);
 ref = comma;
 },
 {
-pos = (23,250);
+pos = (16,250);
 ref = period;
 }
 );
@@ -19,11 +20,11 @@ ref = period;
 layerId = "59504889-CB00-402A-85FD-B384B1F06D0E";
 shapes = (
 {
-pos = (23,0);
+pos = (16,0);
 ref = comma;
 },
 {
-pos = (23,250);
+pos = (16,250);
 ref = period;
 }
 );
@@ -43,7 +44,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 261;
+width = 253;
 }
 );
 metricLeft = "=period-4";

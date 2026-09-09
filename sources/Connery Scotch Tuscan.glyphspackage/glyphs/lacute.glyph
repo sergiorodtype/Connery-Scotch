@@ -1,4 +1,5 @@
 {
+color = 4;
 glyphname = lacute;
 kernLeft = l;
 kernRight = l;
@@ -21,7 +22,7 @@ shapes = (
 ref = l;
 },
 {
-pos = (144,219);
+pos = (145,219);
 ref = acutecomb;
 }
 );

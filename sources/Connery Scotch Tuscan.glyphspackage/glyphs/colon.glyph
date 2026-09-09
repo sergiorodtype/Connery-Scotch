@@ -1,4 +1,5 @@
 {
+color = 4;
 glyphname = colon;
 kernLeft = colon;
 kernRight = colon;
@@ -43,7 +44,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 238;
+width = 228;
 }
 );
 metricLeft = period;

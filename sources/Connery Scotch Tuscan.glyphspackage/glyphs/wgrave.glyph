@@ -21,7 +21,7 @@ shapes = (
 ref = w;
 },
 {
-pos = (369,0);
+pos = (359,0);
 ref = gravecomb;
 }
 );

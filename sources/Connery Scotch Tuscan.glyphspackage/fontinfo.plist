@@ -1492,7 +1492,7 @@ over = -8;
 pos = -196;
 }
 );
-name = "Text Black";
+name = "Tuscan Black";
 stemValues = (
 44,
 46,
@@ -1537,11 +1537,7 @@ value = "Connery Scotch Tuscan";
 },
 {
 key = postscriptFontName;
-value = "Connery-Scotch-Text-Black";
-},
-{
-key = postscriptFullName;
-value = "Connery Scotch Text Black";
+value = "Connery-Scotch-Tuscan-Black";
 },
 {
 key = preferredFamilyNames;
@@ -1845,7 +1841,6 @@ bracketright.case = 80;
 };
 "@MMK_L_e" = {
 "@MMK_R_l" = -4;
-"@MMK_R_period" = -13;
 "@MMK_R_v" = -14;
 };
 "@MMK_L_e.sc" = {

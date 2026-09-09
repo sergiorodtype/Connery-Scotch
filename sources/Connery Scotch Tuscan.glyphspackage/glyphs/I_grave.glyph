@@ -1,4 +1,5 @@
 {
+color = 4;
 glyphname = Igrave;
 kernLeft = H;
 kernRight = H;
@@ -21,7 +22,7 @@ shapes = (
 ref = I;
 },
 {
-pos = (104,194);
+pos = (94,194);
 ref = gravecomb;
 }
 );

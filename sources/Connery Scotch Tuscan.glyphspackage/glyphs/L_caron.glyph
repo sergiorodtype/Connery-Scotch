@@ -21,7 +21,7 @@ shapes = (
 ref = L;
 },
 {
-pos = (503,-5);
+pos = (488,-5);
 ref = caronalt;
 }
 );

@@ -1,4 +1,5 @@
 {
+color = 4;
 glyphname = eight.tf;
 kernLeft = eight.tf;
 kernRight = eight.tf;

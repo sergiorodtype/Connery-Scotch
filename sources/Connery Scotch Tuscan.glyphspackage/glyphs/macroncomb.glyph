@@ -1,4 +1,5 @@
 {
+color = 4;
 glyphname = macroncomb;
 kernLeft = macroncomb;
 kernRight = macroncomb;
@@ -38,14 +39,10 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(60,560,o),
-(181,560,o),
-(241,557,c),
-(241,633,l),
-(181,630,o),
-(60,630,o),
-(0,633,c),
-(0,557,l)
+(241,547,l),
+(241,646,l),
+(0,646,l),
+(0,547,l)
 );
 }
 );

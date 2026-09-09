@@ -1,4 +1,5 @@
 {
+color = 4;
 glyphname = eogonek;
 kernLeft = o;
 kernRight = e;
@@ -21,7 +22,7 @@ shapes = (
 ref = e;
 },
 {
-pos = (212,-2);
+pos = (196,-2);
 ref = ogonekcomb;
 }
 );

@@ -23,7 +23,7 @@ ref = K;
 },
 {
 alignment = 1;
-pos = (333,0);
+pos = (329,0);
 ref = commaaccentcomb;
 }
 );

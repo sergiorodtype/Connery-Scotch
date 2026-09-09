@@ -1,4 +1,5 @@
 {
+color = 4;
 glyphname = Ograve;
 kernLeft = O;
 kernRight = O;
@@ -21,7 +22,7 @@ shapes = (
 ref = O;
 },
 {
-pos = (232,194);
+pos = (222,194);
 ref = gravecomb;
 }
 );

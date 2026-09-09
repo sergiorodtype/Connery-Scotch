@@ -7,11 +7,11 @@ layers = (
 background = {
 shapes = (
 {
-pos = (3208,0);
+pos = (3020,0);
 ref = Uhorn;
 },
 {
-pos = (3510,194);
+pos = (3322,194);
 ref = gravecomb;
 }
 );
@@ -23,7 +23,7 @@ shapes = (
 ref = Uhorn;
 },
 {
-pos = (292,194);
+pos = (282,194);
 ref = gravecomb;
 }
 );
