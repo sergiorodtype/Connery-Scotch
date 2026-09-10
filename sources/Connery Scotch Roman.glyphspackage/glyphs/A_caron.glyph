@@ -63,7 +63,7 @@ shapes = (
 ref = A;
 },
 {
-pos = (217,194);
+pos = (247,194);
 ref = caroncomb;
 }
 );

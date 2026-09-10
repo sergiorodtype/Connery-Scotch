@@ -189,7 +189,7 @@ pos = (555,0);
 },
 {
 name = top;
-pos = (355,675);
+pos = (385,675);
 }
 );
 background = {

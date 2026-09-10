@@ -78,7 +78,7 @@ pos = (224,0);
 ref = dotbelowcomb;
 },
 {
-pos = (248,194);
+pos = (278,194);
 ref = brevecomb;
 }
 );

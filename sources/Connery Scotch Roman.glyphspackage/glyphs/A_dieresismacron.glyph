@@ -74,11 +74,11 @@ shapes = (
 ref = A;
 },
 {
-pos = (180,194);
+pos = (210,194);
 ref = dieresiscomb;
 },
 {
-pos = (234,362);
+pos = (264,362);
 ref = macroncomb;
 }
 );
@@ -263,6 +263,5 @@ com.hugojourdan.ColorFlow = {
 width = 739;
 }
 );
-note = "Hacer versalitas de nuevas letras en Rosa";
 unicode = 478;
 }

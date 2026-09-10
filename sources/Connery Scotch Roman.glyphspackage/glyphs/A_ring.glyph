@@ -63,7 +63,7 @@ shapes = (
 ref = A;
 },
 {
-pos = (259,194);
+pos = (289,194);
 ref = ringcomb;
 }
 );

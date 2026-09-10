@@ -62,7 +62,7 @@ shapes = (
 ref = A;
 },
 {
-pos = (248,194);
+pos = (278,194);
 ref = brevecomb_gravecomb;
 }
 );

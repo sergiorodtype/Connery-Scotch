@@ -63,7 +63,7 @@ shapes = (
 ref = A;
 },
 {
-pos = (197,194);
+pos = (227,194);
 ref = tilde;
 }
 );
