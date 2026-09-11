@@ -2806,10 +2806,6 @@ key = postscriptFontName;
 value = "Connery-Scotch-Text-Light";
 },
 {
-key = postscriptFullName;
-value = "Connery Scotch Text Light";
-},
-{
 key = preferredFamilyNames;
 values = (
 {
@@ -2877,10 +2873,6 @@ value = "Connery Scotch Text";
 {
 key = postscriptFontName;
 value = "Connery-Scotch-Text-Book";
-},
-{
-key = postscriptFullName;
-value = "Connery Scotch Text Book";
 },
 {
 key = preferredFamilyNames;
@@ -2954,10 +2946,6 @@ key = postscriptFontName;
 value = "Connery-Scotch-Text-Regular";
 },
 {
-key = postscriptFullName;
-value = "Connery Scotch Text Regular";
-},
-{
 key = preferredFamilyNames;
 values = (
 {
@@ -3027,10 +3015,6 @@ value = "Connery Scotch Text";
 {
 key = postscriptFontName;
 value = "Connery-Scotch-Text-Semibold";
-},
-{
-key = postscriptFullName;
-value = "Connery Scotch Text Semibold";
 },
 {
 key = preferredFamilyNames;
@@ -3107,10 +3091,6 @@ key = postscriptFontName;
 value = "Connery-Scotch-Text-Bold";
 },
 {
-key = postscriptFullName;
-value = "Connery Scotch Text Bold";
-},
-{
 key = preferredFamilyNames;
 values = (
 {
@@ -3181,10 +3161,6 @@ value = "Connery Scotch Text";
 {
 key = postscriptFontName;
 value = "Connery-Scotch-Text-Extrabold";
-},
-{
-key = postscriptFullName;
-value = "Connery Scotch Text Extrabold";
 },
 {
 key = preferredFamilyNames;
@@ -3259,10 +3235,6 @@ key = postscriptFontName;
 value = "Connery-Scotch-Text-Heavy";
 },
 {
-key = postscriptFullName;
-value = "Connery Scotch Text Heavy";
-},
-{
 key = preferredFamilyNames;
 values = (
 {
@@ -3332,10 +3304,6 @@ value = "Connery Scotch Text";
 {
 key = postscriptFontName;
 value = "Connery-Scotch-Text-Black";
-},
-{
-key = postscriptFullName;
-value = "Connery Scotch Text Black";
 },
 {
 key = preferredFamilyNames;
@@ -3409,10 +3377,6 @@ key = postscriptFontName;
 value = "Connery-Scotch-Display-Light";
 },
 {
-key = postscriptFullName;
-value = "Connery Scotch Display Light";
-},
-{
 key = preferredFamilyNames;
 values = (
 {
@@ -3480,10 +3444,6 @@ value = "Connery Scotch Display";
 {
 key = postscriptFontName;
 value = "Connery-Scotch-Display-Book";
-},
-{
-key = postscriptFullName;
-value = "Connery Scotch Display Book";
 },
 {
 key = preferredFamilyNames;
@@ -3554,10 +3514,6 @@ key = postscriptFontName;
 value = "Connery-Scotch-Display-Regular";
 },
 {
-key = postscriptFullName;
-value = "Connery Scotch Display Regular";
-},
-{
 key = preferredFamilyNames;
 values = (
 {
@@ -3624,10 +3580,6 @@ value = "Connery Scotch Display";
 {
 key = postscriptFontName;
 value = "Connery-Scotch-Display-Semibold";
-},
-{
-key = postscriptFullName;
-value = "Connery Scotch Display Semibold";
 },
 {
 key = preferredFamilyNames;
@@ -3701,10 +3653,6 @@ key = postscriptFontName;
 value = "Connery-Scotch-Display-Bold";
 },
 {
-key = postscriptFullName;
-value = "Connery Scotch Display Bold";
-},
-{
 key = preferredFamilyNames;
 values = (
 {
@@ -3772,10 +3720,6 @@ value = "Connery Scotch Display";
 {
 key = postscriptFontName;
 value = "Connery-Scotch-Display-Extrabold";
-},
-{
-key = postscriptFullName;
-value = "Connery Scotch Display Extrabold";
 },
 {
 key = preferredFamilyNames;
@@ -3847,10 +3791,6 @@ key = postscriptFontName;
 value = "Connery-Scotch-Display-Heavy";
 },
 {
-key = postscriptFullName;
-value = "Connery Scotch Display Heavy";
-},
-{
 key = preferredFamilyNames;
 values = (
 {
@@ -3917,10 +3857,6 @@ value = "Connery Scotch Display";
 {
 key = postscriptFontName;
 value = "Connery-Scotch-Display-Black";
-},
-{
-key = postscriptFullName;
-value = "Connery Scotch Display Black";
 },
 {
 key = preferredFamilyNames;
