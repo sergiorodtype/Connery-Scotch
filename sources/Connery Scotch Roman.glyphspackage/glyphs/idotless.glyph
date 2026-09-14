@@ -440,15 +440,15 @@ width = 418;
 anchors = (
 {
 name = bottom;
-pos = (145,0);
+pos = (146,0);
 },
 {
 name = ogonek;
-pos = (148,0);
+pos = (149,0);
 },
 {
 name = top;
-pos = (122,481);
+pos = (123,481);
 }
 );
 hints = (
@@ -477,10 +477,10 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(194,0,l),
-(194,481,l),
-(106,481,l),
-(106,0,l)
+(195,0,l),
+(195,481,l),
+(107,481,l),
+(107,0,l)
 );
 }
 );
@@ -500,7 +500,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 303;
+width = 304;
 },
 {
 anchors = (

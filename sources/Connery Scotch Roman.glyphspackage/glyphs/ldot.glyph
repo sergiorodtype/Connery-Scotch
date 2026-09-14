@@ -179,7 +179,7 @@ alignment = -1;
 ref = l;
 },
 {
-pos = (171,96);
+pos = (172,96);
 ref = periodcentered;
 }
 );
@@ -199,7 +199,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 278.15323;
+width = 278;
 },
 {
 layerId = "F810EFBB-E4F7-48A0-B649-805841C3D9D7";

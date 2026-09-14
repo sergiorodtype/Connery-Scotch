@@ -171,7 +171,7 @@ shapes = (
 ref = idotless;
 },
 {
-pos = (72,0);
+pos = (73,0);
 ref = hookabovecomb;
 }
 );
@@ -191,7 +191,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 303;
+width = 304;
 },
 {
 layerId = "F810EFBB-E4F7-48A0-B649-805841C3D9D7";

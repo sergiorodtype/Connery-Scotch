@@ -506,17 +506,17 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(193,0,l),
-(193,700,l),
-(105,700,l),
-(105,0,l)
+(194,0,l),
+(194,700,l),
+(106,700,l),
+(106,0,l)
 );
 },
 {
 piece = {
 shoulderWidth = 100;
 };
-pos = (191,0);
+pos = (192,0);
 ref = _part.shoulder;
 }
 );
@@ -536,7 +536,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 598;
+width = 599;
 },
 {
 hints = (

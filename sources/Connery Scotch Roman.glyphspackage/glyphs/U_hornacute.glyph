@@ -8,11 +8,11 @@ layers = (
 background = {
 shapes = (
 {
-pos = (12282,0);
+pos = (12374,0);
 ref = Uhorn;
 },
 {
-pos = (12592,194);
+pos = (12684,194);
 ref = acutecomb;
 }
 );
@@ -50,11 +50,11 @@ width = 745;
 background = {
 shapes = (
 {
-pos = (3184,0);
+pos = (3208,0);
 ref = Uhorn;
 },
 {
-pos = (3514,194);
+pos = (3538,194);
 ref = acutecomb;
 }
 );
@@ -92,11 +92,11 @@ width = 890;
 background = {
 shapes = (
 {
-pos = (17622,0);
+pos = (17754,0);
 ref = Uhorn;
 },
 {
-pos = (17938,194);
+pos = (18070,194);
 ref = acutecomb;
 }
 );
@@ -134,11 +134,11 @@ width = 734;
 background = {
 shapes = (
 {
-pos = (5340,0);
+pos = (5380,0);
 ref = Uhorn;
 },
 {
-pos = (5678,194);
+pos = (5718,194);
 ref = acutecomb;
 }
 );
