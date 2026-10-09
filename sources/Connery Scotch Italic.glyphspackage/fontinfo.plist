@@ -1973,15 +1973,11 @@ key = postscriptFontName;
 value = "Connery-Scotch-Text-Light-Italic";
 },
 {
-key = postscriptFullName;
-value = "Connery Scotch Text Light Italic";
-},
-{
 key = preferredFamilyNames;
 values = (
 {
 language = dflt;
-value = "Connery Scotch";
+value = "Connery Scotch Text";
 }
 );
 },
@@ -2046,15 +2042,11 @@ key = postscriptFontName;
 value = "Connery-Scotch-Text-Book-Italic";
 },
 {
-key = postscriptFullName;
-value = "Connery Scotch Text Book Italic";
-},
-{
 key = preferredFamilyNames;
 values = (
 {
 language = dflt;
-value = "Connery Scotch";
+value = "Connery Scotch Text";
 }
 );
 },
@@ -2119,15 +2111,11 @@ key = postscriptFontName;
 value = "Connery-Scotch-Text-Italic";
 },
 {
-key = postscriptFullName;
-value = "Connery Scotch Text Italic";
-},
-{
 key = preferredFamilyNames;
 values = (
 {
 language = dflt;
-value = "Connery Scotch";
+value = "Connery Scotch Text";
 }
 );
 },
@@ -2191,15 +2179,11 @@ key = postscriptFontName;
 value = "Connery-Scotch-Text-Semibold-Italic";
 },
 {
-key = postscriptFullName;
-value = "Connery Scotch Text Semibold Italic";
-},
-{
 key = preferredFamilyNames;
 values = (
 {
 language = dflt;
-value = "Connery Scotch";
+value = "Connery Scotch Text";
 }
 );
 },
@@ -2265,15 +2249,11 @@ key = postscriptFontName;
 value = "Connery-Scotch-Text-Bold-Italic";
 },
 {
-key = postscriptFullName;
-value = "Connery Scotch Text Bold Italic";
-},
-{
 key = preferredFamilyNames;
 values = (
 {
 language = dflt;
-value = "Connery Scotch";
+value = "Connery Scotch Text";
 }
 );
 },
@@ -2338,15 +2318,11 @@ key = postscriptFontName;
 value = "Connery-Scotch-Text-Extrabold-Italic";
 },
 {
-key = postscriptFullName;
-value = "Connery Scotch Text Extrabold Italic";
-},
-{
 key = preferredFamilyNames;
 values = (
 {
 language = dflt;
-value = "Connery Scotch";
+value = "Connery Scotch Text";
 }
 );
 },
@@ -2411,15 +2387,11 @@ key = postscriptFontName;
 value = "Connery-Scotch-Text-Heavy-Italic";
 },
 {
-key = postscriptFullName;
-value = "Connery Scotch Text Heavy Italic";
-},
-{
 key = preferredFamilyNames;
 values = (
 {
 language = dflt;
-value = "Connery Scotch";
+value = "Connery Scotch Text";
 }
 );
 },
@@ -2481,10 +2453,6 @@ value = "Connery Scotch Text";
 {
 key = postscriptFontName;
 value = "Connery-Scotch-Text-Black-Italic";
-},
-{
-key = postscriptFullName;
-value = "Connery Scotch Text Black Italic";
 },
 {
 key = preferredFamilyNames;
@@ -2555,15 +2523,11 @@ key = postscriptFontName;
 value = "Connery-Scotch-Display-Light-Italic";
 },
 {
-key = postscriptFullName;
-value = "Connery Scotch Display Light Italic";
-},
-{
 key = preferredFamilyNames;
 values = (
 {
 language = dflt;
-value = "Connery Scotch";
+value = "Connery Scotch Display";
 }
 );
 },
@@ -2628,15 +2592,11 @@ key = postscriptFontName;
 value = "Connery-Scotch-Display-Book-Italic";
 },
 {
-key = postscriptFullName;
-value = "Connery Scotch Display Book Italic";
-},
-{
 key = preferredFamilyNames;
 values = (
 {
 language = dflt;
-value = "Connery Scotch";
+value = "Connery Scotch Display";
 }
 );
 },
@@ -2701,15 +2661,11 @@ key = postscriptFontName;
 value = "Connery-Scotch-Display-Italic";
 },
 {
-key = postscriptFullName;
-value = "Connery Scotch Display Italic";
-},
-{
 key = preferredFamilyNames;
 values = (
 {
 language = dflt;
-value = "Connery Scotch";
+value = "Connery Scotch Display";
 }
 );
 },
@@ -2773,15 +2729,11 @@ key = postscriptFontName;
 value = "Connery-Scotch-Display-Semibold-Italic";
 },
 {
-key = postscriptFullName;
-value = "Connery Scotch Display Semibold Italic";
-},
-{
 key = preferredFamilyNames;
 values = (
 {
 language = dflt;
-value = "Connery Scotch";
+value = "Connery Scotch Display";
 }
 );
 },
@@ -2847,15 +2799,11 @@ key = postscriptFontName;
 value = "Connery-Scotch-Display-Bold-Italic";
 },
 {
-key = postscriptFullName;
-value = "Connery Scotch Display Bold Italic";
-},
-{
 key = preferredFamilyNames;
 values = (
 {
 language = dflt;
-value = "Connery Scotch";
+value = "Connery Scotch Display";
 }
 );
 },
@@ -2920,15 +2868,11 @@ key = postscriptFontName;
 value = "Connery-Scotch-Display-Extrabold-Italic";
 },
 {
-key = postscriptFullName;
-value = "Connery Scotch Display Extrabold Italic";
-},
-{
 key = preferredFamilyNames;
 values = (
 {
 language = dflt;
-value = "Connery Scotch";
+value = "Connery Scotch Display";
 }
 );
 },
@@ -2993,15 +2937,11 @@ key = postscriptFontName;
 value = "Connery-Scotch-Display-Heavy-Italic";
 },
 {
-key = postscriptFullName;
-value = "Connery Scotch Display Heavy Italic";
-},
-{
 key = preferredFamilyNames;
 values = (
 {
 language = dflt;
-value = "Connery Scotch";
+value = "Connery Scotch Display";
 }
 );
 },
@@ -3065,15 +3005,11 @@ key = postscriptFontName;
 value = "Connery-Scotch-Display-Black-Italic";
 },
 {
-key = postscriptFullName;
-value = "Connery Scotch Display Black Italic";
-},
-{
 key = preferredFamilyNames;
 values = (
 {
 language = dflt;
-value = "Connery Scotch";
+value = "Connery Scotch Display";
 }
 );
 },
