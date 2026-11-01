@@ -22,7 +22,7 @@ shapes = (
 ref = a.sc;
 },
 {
-pos = (435,0);
+pos = (435,3);
 ref = ogonek.sc;
 }
 );
@@ -62,7 +62,7 @@ shapes = (
 ref = a.sc;
 },
 {
-pos = (456,0);
+pos = (486,1);
 ref = ogonek.sc;
 }
 );
@@ -102,7 +102,7 @@ shapes = (
 ref = a.sc;
 },
 {
-pos = (426,0);
+pos = (432,3);
 ref = ogonek.sc;
 }
 );
@@ -142,7 +142,7 @@ shapes = (
 ref = a.sc;
 },
 {
-pos = (456,-5);
+pos = (463,4);
 ref = ogonek.sc;
 }
 );
@@ -171,7 +171,7 @@ shapes = (
 ref = a.sc;
 },
 {
-pos = (431,0);
+pos = (440,2);
 ref = ogonek.sc;
 }
 );
@@ -200,7 +200,7 @@ shapes = (
 ref = a.sc;
 },
 {
-pos = (436,-1);
+pos = (443,2);
 ref = ogonek.sc;
 }
 );
