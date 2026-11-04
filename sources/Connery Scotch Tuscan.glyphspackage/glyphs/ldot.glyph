@@ -23,7 +23,7 @@ alignment = -1;
 ref = l;
 },
 {
-pos = (316,102);
+pos = (321,102);
 ref = periodcentered;
 }
 );

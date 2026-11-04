@@ -32,7 +32,7 @@ ref = dotbelowcomb;
 },
 {
 anchor = top;
-pos = (150,0);
+pos = (140,0);
 ref = circumflexcomb;
 }
 );
