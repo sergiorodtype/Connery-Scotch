@@ -21,7 +21,7 @@ shapes = (
 ref = a;
 },
 {
-pos = (192,0);
+pos = (182,0);
 ref = ringcomb;
 }
 );

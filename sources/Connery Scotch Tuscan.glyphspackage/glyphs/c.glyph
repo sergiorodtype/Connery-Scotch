@@ -12,7 +12,7 @@ pos = (282,0);
 },
 {
 name = top;
-pos = (292,481);
+pos = (280,481);
 }
 );
 background = {

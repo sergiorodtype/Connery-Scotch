@@ -26,11 +26,11 @@ shapes = (
 ref = a;
 },
 {
-pos = (167,0);
+pos = (157,0);
 ref = breve;
 },
 {
-pos = (239,157);
+pos = (183,157);
 ref = acutecomb;
 }
 );

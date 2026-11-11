@@ -40,7 +40,7 @@ hints = (
 name = _corner.left.lowercase;
 options = 1;
 origin = (2,4);
-scale = (-1,0.9);
+scale = (-1,0.8);
 type = Corner;
 },
 {
@@ -56,10 +56,10 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(440,554,l),
-(283,554,l),
-(283,490,l),
-(440,490,l)
+(440,561,l),
+(283,561,l),
+(283,497,l),
+(440,497,l)
 );
 },
 {

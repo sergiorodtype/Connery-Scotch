@@ -22,7 +22,7 @@ shapes = (
 ref = E;
 },
 {
-pos = (327,194);
+pos = (281,194);
 ref = acutecomb;
 }
 );

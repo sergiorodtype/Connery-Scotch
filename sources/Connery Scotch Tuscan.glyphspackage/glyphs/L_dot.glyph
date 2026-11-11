@@ -7,10 +7,11 @@ layers = (
 background = {
 shapes = (
 {
+pos = (21,0);
 ref = L;
 },
 {
-pos = (501,148);
+pos = (522,148);
 ref = periodcentered;
 }
 );
@@ -18,12 +19,11 @@ ref = periodcentered;
 layerId = "59504889-CB00-402A-85FD-B384B1F06D0E";
 shapes = (
 {
-alignment = -1;
 ref = L;
 },
 {
 alignment = -1;
-pos = (501,148);
+pos = (503,197);
 ref = periodcentered;
 }
 );
@@ -43,7 +43,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 665;
+width = 656;
 }
 );
 metricLeft = "=L";
