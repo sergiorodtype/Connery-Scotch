@@ -1,5 +1,5 @@
 {
-.appVersion = "4107";
+.appVersion = "4206";
 .formatVersion = 3;
 axes = (
 {
@@ -1384,12 +1384,6 @@ sub m by m.ss01;
 sub n by n.ss01;
 sub space by space.ss01;
 ";
-labels = (
-{
-language = dflt;
-value = "";
-}
-);
 tag = ss01;
 }
 );

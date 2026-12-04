@@ -1,4 +1,5 @@
 {
+color = 4;
 glyphname = Abrevehookabove;
 kernLeft = A;
 kernRight = A;
@@ -21,7 +22,7 @@ shapes = (
 ref = A;
 },
 {
-pos = (268,194);
+pos = (260,194);
 ref = brevecomb_hookabovecomb;
 }
 );

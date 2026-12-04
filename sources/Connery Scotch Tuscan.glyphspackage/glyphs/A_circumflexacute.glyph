@@ -22,7 +22,7 @@ shapes = (
 ref = A;
 },
 {
-pos = (252,194);
+pos = (244,194);
 ref = circumflexcomb_acutecomb;
 }
 );

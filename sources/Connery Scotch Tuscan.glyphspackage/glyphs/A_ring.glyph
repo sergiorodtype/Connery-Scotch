@@ -1,4 +1,5 @@
 {
+color = 4;
 glyphname = Aring;
 kernLeft = A;
 kernRight = A;
@@ -22,7 +23,7 @@ shapes = (
 ref = A;
 },
 {
-pos = (293,194);
+pos = (285,194);
 ref = ringcomb;
 }
 );

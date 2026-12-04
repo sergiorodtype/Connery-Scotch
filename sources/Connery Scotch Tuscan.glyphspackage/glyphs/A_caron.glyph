@@ -1,4 +1,5 @@
 {
+color = 4;
 glyphname = Acaron;
 kernLeft = A;
 kernRight = A;
@@ -22,7 +23,7 @@ shapes = (
 ref = A;
 },
 {
-pos = (251,194);
+pos = (243,194);
 ref = caroncomb;
 }
 );

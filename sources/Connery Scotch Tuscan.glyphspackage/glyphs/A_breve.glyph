@@ -23,7 +23,7 @@ shapes = (
 ref = A;
 },
 {
-pos = (268,194);
+pos = (260,194);
 ref = brevecomb;
 }
 );
