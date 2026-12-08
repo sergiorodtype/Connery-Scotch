@@ -1,4 +1,5 @@
 {
+color = 4;
 glyphname = Udieresisacute;
 kernLeft = U;
 kernRight = U;
@@ -29,7 +30,7 @@ pos = (239,194);
 ref = dieresiscomb;
 },
 {
-pos = (312,369);
+pos = (326,369);
 ref = acutecomb;
 }
 );

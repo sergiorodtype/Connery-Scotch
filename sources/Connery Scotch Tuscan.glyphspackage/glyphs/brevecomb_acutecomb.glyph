@@ -21,7 +21,7 @@ alignment = 1;
 ref = brevecomb;
 },
 {
-pos = (26,173);
+pos = (40,167);
 ref = acutecomb;
 }
 );

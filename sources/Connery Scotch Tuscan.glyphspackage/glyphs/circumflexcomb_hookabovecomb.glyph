@@ -35,7 +35,7 @@ ref = circumflexcomb;
 },
 {
 anchor = topright;
-pos = (182,129);
+pos = (187,134);
 ref = hookabovecomb;
 }
 );

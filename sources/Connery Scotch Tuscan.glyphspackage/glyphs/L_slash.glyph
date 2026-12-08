@@ -1,4 +1,5 @@
 {
+color = 4;
 glyphname = Lslash;
 kernLeft = H;
 kernRight = L;

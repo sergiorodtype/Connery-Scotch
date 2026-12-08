@@ -1,4 +1,5 @@
 {
+color = 4;
 glyphname = Wacute;
 kernLeft = W;
 kernRight = V;
@@ -21,7 +22,7 @@ shapes = (
 ref = W;
 },
 {
-pos = (522,194);
+pos = (536,194);
 ref = acutecomb;
 }
 );

@@ -30,7 +30,7 @@ pos = (157,0);
 ref = breve;
 },
 {
-pos = (183,157);
+pos = (197,157);
 ref = acutecomb;
 }
 );

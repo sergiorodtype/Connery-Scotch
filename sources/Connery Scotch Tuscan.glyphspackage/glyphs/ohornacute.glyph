@@ -21,7 +21,7 @@ shapes = (
 ref = ohorn;
 },
 {
-pos = (203,0);
+pos = (217,0);
 ref = acutecomb;
 }
 );

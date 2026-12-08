@@ -1,4 +1,5 @@
 {
+color = 4;
 glyphname = Nacute;
 kernLeft = N;
 kernRight = N;
@@ -21,7 +22,7 @@ shapes = (
 ref = N;
 },
 {
-pos = (324,194);
+pos = (338,194);
 ref = acutecomb;
 }
 );

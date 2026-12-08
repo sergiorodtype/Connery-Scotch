@@ -1,4 +1,5 @@
 {
+color = 4;
 glyphname = Wdieresis;
 kernLeft = V;
 kernRight = V;

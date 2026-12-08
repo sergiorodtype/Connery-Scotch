@@ -22,7 +22,7 @@ shapes = (
 ref = e;
 },
 {
-pos = (155,-1);
+pos = (157,-1);
 ref = gravecomb;
 }
 );

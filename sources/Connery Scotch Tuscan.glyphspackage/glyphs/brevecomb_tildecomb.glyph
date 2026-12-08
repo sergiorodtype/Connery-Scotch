@@ -9,7 +9,7 @@ shapes = (
 ref = brevecomb;
 },
 {
-pos = (-36,173);
+pos = (-36,167);
 ref = tildecomb;
 }
 );
