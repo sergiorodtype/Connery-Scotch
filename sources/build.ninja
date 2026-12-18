@@ -1,0 +1,95 @@
+# buildVariable: Build a variable font from a source file
+rule buildVariable
+  command = $
+      /Users/sergio/Documents/GitHub/Connery-Scotch/.venv/bin/python3.15 -m $
+      gftools.jobrunner fontmake --output-path $out -o variable $
+      $fontmake_type $in $args $stamp
+  description = buildVariable
+
+# fix: Run gftools-fix
+rule fix
+  command = $
+      /Users/sergio/Documents/GitHub/Connery-Scotch/.venv/bin/python3.15 -m $
+      gftools.jobrunner gftools-fix-font -o $out $args $in $stamp
+  description = fix
+
+# buildFvarInstances: Run gftools-gen-fvar-instances
+rule buildFvarInstances
+  command = $
+      /Users/sergio/Documents/GitHub/Connery-Scotch/.venv/bin/python3.15 -m $
+      gftools.jobrunner gftools-gen-fvar-instances --inplace $in $args $stamp
+  description = buildFvarInstances
+
+# buildStat: Build a STAT table from one or more source files
+rule buildSTAT-operation
+  command = gftools-gen-stat --out $tempdir $args -- $in && mv $finalfile $
+      $out $stamp
+rule buildSTAT-postprocess
+  command = gftools-gen-stat --inplace $args -- $in $stamp
+
+# copy: Copy a file
+rule copy
+  command = $
+      /Users/sergio/Documents/GitHub/Connery-Scotch/.venv/bin/python3.15 -m $
+      gftools.jobrunner cp $in $out $stamp
+  description = copy
+
+# Generating /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpgamsjxnw
+build /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpgamsjxnw: $
+    buildVariable ConneryScotch.glyphspackage
+  operation = buildVariable
+  args = --filter ...  --filter FlattenComponentsFilter --filter $
+      DecomposeTransformedComponentsFilter
+  fontmake_type = -g
+  fontmake_args =  --verbose WARNING 
+# Generating /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpo_dl5o0h
+build /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpo_dl5o0h: $
+    buildVariable ConneryScotch-Italic.glyphspackage
+  operation = buildVariable
+  args = --filter ...  --filter FlattenComponentsFilter --filter $
+      DecomposeTransformedComponentsFilter
+  fontmake_type = -g
+  fontmake_args =  --verbose WARNING 
+# Postprocessing  with BuildFvarInstances
+build $
+    /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmptp3yway6.buildFvarInstancesstamp: $
+    buildFvarInstances ../fonts/variable/ConneryScotch[opsz,wght].ttf | $
+    /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpywq2oylv.buildStatstamp
+  stamp =  && touch $
+      /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmptp3yway6.buildFvarInstancesstamp
+  args = /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmp0a47_oji
+  postprocess = buildFvarInstances
+# Postprocessing  with BuildSTAT
+build $
+    /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpywq2oylv.buildStatstamp: $
+    buildSTAT-postprocess ../fonts/variable/ConneryScotch[opsz,wght].ttf $
+    ../fonts/variable/ConneryScotch-Italic[opsz,wght].ttf | $
+    ../fonts/variable/ConneryScotch[opsz,wght].ttf $
+    ../fonts/variable/ConneryScotch-Italic[opsz,wght].ttf
+  stamp =  && touch $
+      /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpywq2oylv.buildStatstamp
+  postprocess = buildStat
+  args = --src /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmp402lcz64
+# Generating ../fonts/variable/ConneryScotch[opsz,wght].ttf
+build ../fonts/variable/ConneryScotch[opsz,wght].ttf: fix $
+    /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpgamsjxnw
+  operation = fix
+  args = 
+# Generating ../fonts/variable/ConneryScotch-Italic[opsz,wght].ttf
+build ../fonts/variable/ConneryScotch-Italic[opsz,wght].ttf: fix $
+    /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpo_dl5o0h
+  operation = fix
+  args = 
+# Postprocessing  with BuildFvarInstances
+build $
+    /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmp4gtgmd65.buildFvarInstancesstamp: $
+    buildFvarInstances $
+    ../fonts/variable/ConneryScotch-Italic[opsz,wght].ttf | $
+    /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpywq2oylv.buildStatstamp
+  stamp =  && touch $
+      /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmp4gtgmd65.buildFvarInstancesstamp
+  args = /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmp0a47_oji
+  postprocess = buildFvarInstances
+default $
+    /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmptp3yway6.buildFvarInstancesstamp $
+    /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmp4gtgmd65.buildFvarInstancesstamp

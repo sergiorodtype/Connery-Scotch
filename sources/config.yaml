@@ -1,0 +1,148 @@
+sources:
+  - ConneryScotch.glyphspackage
+  - ConneryScotch-Italic.glyphspackage
+
+familyName: "Connery Scotch"
+
+buildVariable: true
+buildStatic: false
+buildOTF: false
+buildWebfont: false
+buildSmallCap: false
+
+axisOrder:
+  - opsz
+  - wght
+  - ital
+
+fvarInstances:
+  ConneryScotch[opsz,wght].ttf:
+    - name: Light
+      coordinates:
+        opsz: 10
+        wght: 300
+    - name: Regular
+      coordinates:
+        opsz: 10
+        wght: 400
+    - name: Medium
+      coordinates:
+        opsz: 10
+        wght: 500
+    - name: SemiBold
+      coordinates:
+        opsz: 10
+        wght: 600
+    - name: Bold
+      coordinates:
+        opsz: 10
+        wght: 700
+    - name: ExtraBold
+      coordinates:
+        opsz: 10
+        wght: 800
+    - name: Black
+      coordinates:
+        opsz: 10
+        wght: 900
+
+  ConneryScotch-Italic[opsz,wght].ttf:
+    - name: Light Italic
+      coordinates:
+        opsz: 10
+        wght: 300
+    - name: Italic
+      coordinates:
+        opsz: 10
+        wght: 400
+    - name: Medium Italic
+      coordinates:
+        opsz: 10
+        wght: 500
+    - name: SemiBold Italic
+      coordinates:
+        opsz: 10
+        wght: 600
+    - name: Bold Italic
+      coordinates:
+        opsz: 10
+        wght: 700
+    - name: ExtraBold Italic
+      coordinates:
+        opsz: 10
+        wght: 800
+    - name: Black Italic
+      coordinates:
+        opsz: 10
+        wght: 900
+
+stat:
+  ConneryScotch[opsz,wght].ttf:
+    - name: Optical size
+      tag: opsz
+      values:
+        - name: 10pt
+          value: 10
+          flags: 2
+        - name: 96pt
+          value: 96
+    - name: Weight
+      tag: wght
+      values:
+        - name: Light
+          value: 300
+        - name: Regular
+          value: 400
+          linkedValue: 700
+          flags: 2
+        - name: Medium
+          value: 500
+        - name: SemiBold
+          value: 600
+        - name: Bold
+          value: 700
+        - name: ExtraBold
+          value: 800
+        - name: Black
+          value: 900
+    - name: Italic
+      tag: ital
+      values:
+        - name: Roman
+          value: 0
+          linkedValue: 1
+          flags: 2
+
+  ConneryScotch-Italic[opsz,wght].ttf:
+    - name: Optical size
+      tag: opsz
+      values:
+        - name: 10pt
+          value: 10
+          flags: 2
+        - name: 96pt
+          value: 96
+    - name: Weight
+      tag: wght
+      values:
+        - name: Light
+          value: 300
+        - name: Regular
+          value: 400
+          linkedValue: 700
+          flags: 2
+        - name: Medium
+          value: 500
+        - name: SemiBold
+          value: 600
+        - name: Bold
+          value: 700
+        - name: ExtraBold
+          value: 800
+        - name: Black
+          value: 900
+    - name: Italic
+      tag: ital
+      values:
+        - name: Italic
+          value: 1

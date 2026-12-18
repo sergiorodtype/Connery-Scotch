@@ -1,1 +1,15 @@
+# macOS
 .DS_Store
+
+# Glyphs temporary UI state
+**/UIState.plist
+
+# Python / gftools / fontmake virtual environments and build intermediates
+venv/
+.venv/
+.venv*/
+__pycache__/
+*.py[cod]
+sources/master_ufo/
+sources/instance_ufo/
+build/

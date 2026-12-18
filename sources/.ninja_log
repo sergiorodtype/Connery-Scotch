@@ -1,0 +1,28 @@
+# ninja log v7
+0	7562	1797612857265551458	/var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpprlemtl3	a18f0dc52f8efc8b
+0	7461	1797612921541748312	/var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpcw69ep7t	cbb1d6d77848783c
+3	7556	1797612921544033546	/var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpqcgqog6d	a5d5f9cff1e9e600
+7461	7837	1797612929002582606	../fonts/variable/Connery Scotch Roman[opsz,wght].ttf	5cf1209e84835c28
+7556	7884	1797612929097321021	../fonts/variable/Connery Scotch Italic[opsz,wght].ttf	aeaba644a02a1aad
+2	7543	1797613041092377208	/var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmppaze6lqv	d5a81bcd0c14f6cd
+0	7544	1797613041090185619	/var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpjx6eka79	d7c5a906757aec7e
+7543	7935	1797613048633042366	../fonts/variable/ConneryScotch-Italic[opsz,wght].ttf	fd32a952af55628
+7544	7935	1797613048633881686	../fonts/variable/ConneryScotch[opsz,wght].ttf	55fbd8fdb331e44b
+7935	8220	1797613049025212965	/var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpprpb7ppz.buildFvarInstancesstamp	c126108dc091137c
+7935	8221	1797613049024808433	/var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpr4ovztl1.buildFvarInstancesstamp	b271cc33a16cae59
+8220	8638	1797613049310378849	/var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpi3caowib	7044eb6acf585fa3
+8221	8661	1797613049310604453	/var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpwht8n66p	ef31d5297ae40504
+8638	8975	1797613049727847610	/var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmplkdkri34	e1ea01d792d985be
+8661	8997	1797613049751350169	/var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmp998rnvrg	6278ef1eda1677a7
+8976	9336	1797613050065647482	../fonts/variable/ConneryScotchSC[opsz,wght].ttf	5fc3eab660443aab
+8998	9355	1797613050087733101	../fonts/variable/ConneryScotchSC-Italic[opsz,wght].ttf	efb015460b23d0d8
+9355	9691	1797613050445230297	/var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmp590cg7rc.buildStatstamp	b9adc48baf1736d0
+9691	9980	1797613050780950948	/var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmp9n2w2j8l.buildFvarInstancesstamp	866212c13cad75e4
+9691	9980	1797613050780702672	/var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpjml7q2yq.buildFvarInstancesstamp	cbd165ea3b94ea8b
+1	7344	1797613528312078885	/var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpgamsjxnw	65da0b65ad483ce4
+1	7391	1797613528312380297	/var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpo_dl5o0h	ea05b6173665d54c
+7344	7686	1797613535663600199	../fonts/variable/ConneryScotch[opsz,wght].ttf	1ac3ef5d14d25564
+7391	7725	1797613535710519951	../fonts/variable/ConneryScotch-Italic[opsz,wght].ttf	1266dce99b8dcbc8
+7725	8035	1797613536044427250	/var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpywq2oylv.buildStatstamp	887db3886cd0fe9d
+8035	8313	1797613536355611682	/var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmptp3yway6.buildFvarInstancesstamp	67664e50fb3375c8
+8036	8314	1797613536355819865	/var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmp4gtgmd65.buildFvarInstancesstamp	9d03fb3dc8c2877e
