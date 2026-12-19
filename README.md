@@ -68,7 +68,7 @@ Specimen designed by María Emilia Salomón: <a href="https://github.com/sergior
 .display-headline {
   font-family: "Connery Scotch", Georgia, serif;
   font-weight: 700;
-  font-variation-settings: "opsz" 96;
+  font-variation-settings: "opsz" 100;
 }
 ```
 
