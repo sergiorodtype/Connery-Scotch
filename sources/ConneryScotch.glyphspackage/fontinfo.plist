@@ -1,5 +1,5 @@
 {
-.appVersion = "4208";
+.appVersion = "4209";
 .formatVersion = 3;
 axes = (
 {
@@ -934,7 +934,7 @@ horn.sc
 );
 }
 );
-date = "2026-09-01 23:08:23 +0000";
+date = "2026-12-19 16:47:41 +0000";
 familyName = "Connery Scotch";
 featurePrefixes = (
 {
@@ -2454,7 +2454,7 @@ Location = 300;
 },
 {
 Axis = "Optical size";
-Location = 96;
+Location = 100;
 }
 );
 }
@@ -2566,7 +2566,7 @@ Location = 400;
 },
 {
 Axis = "Optical size";
-Location = 96;
+Location = 100;
 }
 );
 }
@@ -2677,7 +2677,7 @@ Location = 900;
 },
 {
 Axis = "Optical size";
-Location = 96;
+Location = 100;
 }
 );
 }
@@ -13598,5 +13598,5 @@ width = 81;
 hugojourdan.RainbowFontView.labelUsed = Layer;
 };
 versionMajor = 1;
-versionMinor = 15;
+versionMinor = 0;
 }

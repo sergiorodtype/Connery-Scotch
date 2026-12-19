@@ -1,5 +1,5 @@
 {
-.appVersion = "4208";
+.appVersion = "4209";
 .formatVersion = 3;
 axes = (
 {
@@ -1600,7 +1600,7 @@ Location = 300;
 },
 {
 Axis = "Optical size";
-Location = 96;
+Location = 100;
 }
 );
 }
@@ -1718,7 +1718,7 @@ Location = 400;
 },
 {
 Axis = "Optical size";
-Location = 96;
+Location = 100;
 }
 );
 }
@@ -1835,7 +1835,7 @@ Location = 900;
 },
 {
 Axis = "Optical size";
-Location = 96;
+Location = 100;
 }
 );
 }
@@ -2083,8 +2083,7 @@ Location = 400;
 }
 );
 instanceInterpolations = {
-"59504889-CB00-402A-85FD-B384B1F06D0E" = 0.06299;
-m005 = 0.93701;
+m005 = 1;
 };
 name = Italic;
 properties = (
@@ -2633,8 +2632,7 @@ Location = 400;
 }
 );
 instanceInterpolations = {
-m006 = 0.06299;
-master01 = 0.93701;
+master01 = 1;
 };
 name = Italic;
 properties = (
@@ -2770,8 +2768,8 @@ Location = 700;
 }
 );
 instanceInterpolations = {
-m006 = 0.41732;
-master01 = 0.58268;
+m006 = 0.40945;
+master01 = 0.59055;
 };
 isBold = 1;
 isItalic = 1;
@@ -13689,5 +13687,5 @@ width = 81;
 };
 };
 versionMajor = 1;
-versionMinor = 15;
+versionMinor = 0;
 }
