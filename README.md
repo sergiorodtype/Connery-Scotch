@@ -6,7 +6,7 @@ Connery Scotch is an authentic, modern reinterpretation of the classic Scotch Ro
 
 Central to the project is its structural versatility as a comprehensive editorial and display system. The family spans a 32-style variable font system, featuring 8 weights across two optical sizes (Text and Display), each with matching italics. It includes extensive Latin language coverage—supporting over 80 languages—along with small caps, multiple figure styles (proportional oldstyle, lining, tabular, fractions, superscripts, and subscripts), ligatures, and traditional fleurons.
 
-Specimen designed by María Emilia Salomón: <a href="https://github.com/sergiorodtype/Connery-Scotch/documentation/Connery-Scotch-specimen.pdf">Click here</a>.
+Specimen designed by María Emilia Salomón: <a href="https://github.com/sergiorodtype/Connery-Scotch/blob/main/documentation/Connery-Scotch-specimen.pdf">Click here</a>.
 
 | | |
 |---|---|
