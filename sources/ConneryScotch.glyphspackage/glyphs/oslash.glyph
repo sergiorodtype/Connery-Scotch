@@ -66,6 +66,9 @@ ref = o;
 layerId = "46DCCA9C-8ACC-4B7E-AA11-BF84ACA4CBBA";
 shapes = (
 {
+ref = o;
+},
+{
 closed = 1;
 nodes = (
 (179,91,o),
@@ -115,9 +118,6 @@ nodes = (
 (374,421,c),
 (406,399,l)
 );
-},
-{
-ref = o;
 }
 );
 userData = {
@@ -200,6 +200,9 @@ ref = o;
 layerId = "59504889-CB00-402A-85FD-B384B1F06D0E";
 shapes = (
 {
+ref = o;
+},
+{
 closed = 1;
 nodes = (
 (213,80,o),
@@ -249,9 +252,6 @@ nodes = (
 (374,427,c),
 (415,394,l)
 );
-},
-{
-ref = o;
 }
 );
 userData = {
@@ -334,6 +334,9 @@ ref = o;
 layerId = m004;
 shapes = (
 {
+ref = o;
+},
+{
 closed = 1;
 nodes = (
 (179,91,o),
@@ -383,9 +386,6 @@ nodes = (
 (374,421,c),
 (406,399,l)
 );
-},
-{
-ref = o;
 }
 );
 userData = {
@@ -468,6 +468,9 @@ ref = o;
 layerId = m006;
 shapes = (
 {
+ref = o;
+},
+{
 closed = 1;
 nodes = (
 (213,80,o),
@@ -517,9 +520,6 @@ nodes = (
 (374,427,c),
 (415,394,l)
 );
-},
-{
-ref = o;
 }
 );
 userData = {
@@ -544,6 +544,9 @@ width = 586;
 layerId = "04CA16E4-B033-4EBE-9215-5C79DEB94EA3";
 shapes = (
 {
+ref = o;
+},
+{
 closed = 1;
 nodes = (
 (185.637,89.435,o),
@@ -593,9 +596,6 @@ nodes = (
 (369.282,422.282,c),
 (401.79,398.718,l)
 );
-},
-{
-ref = o;
 }
 );
 userData = {
@@ -620,6 +620,9 @@ width = 520.29032;
 layerId = "F810EFBB-E4F7-48A0-B649-805841C3D9D7";
 shapes = (
 {
+ref = o;
+},
+{
 closed = 1;
 nodes = (
 (185.637,89.435,o),
@@ -669,9 +672,6 @@ nodes = (
 (369.282,422.282,c),
 (401.79,398.718,l)
 );
-},
-{
-ref = o;
 }
 );
 userData = {

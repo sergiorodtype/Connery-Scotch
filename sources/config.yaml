@@ -84,8 +84,8 @@ stat:
         - name: 10pt
           value: 10
           flags: 2
-        - name: 96pt
-          value: 96
+        - name: 100pt
+          value: 100
     - name: Weight
       tag: wght
       values:
@@ -120,8 +120,8 @@ stat:
         - name: 10pt
           value: 10
           flags: 2
-        - name: 96pt
-          value: 96
+        - name: 100pt
+          value: 100
     - name: Weight
       tag: wght
       values:

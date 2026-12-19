@@ -34,16 +34,16 @@ rule copy
       gftools.jobrunner cp $in $out $stamp
   description = copy
 
-# Generating /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpgamsjxnw
-build /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpgamsjxnw: $
+# Generating /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpm6ary75g
+build /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpm6ary75g: $
     buildVariable ConneryScotch.glyphspackage
   operation = buildVariable
   args = --filter ...  --filter FlattenComponentsFilter --filter $
       DecomposeTransformedComponentsFilter
   fontmake_type = -g
   fontmake_args =  --verbose WARNING 
-# Generating /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpo_dl5o0h
-build /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpo_dl5o0h: $
+# Generating /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpsah5tc7m
+build /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpsah5tc7m: $
     buildVariable ConneryScotch-Italic.glyphspackage
   operation = buildVariable
   args = --filter ...  --filter FlattenComponentsFilter --filter $
@@ -52,44 +52,45 @@ build /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpo_dl5o0h: $
   fontmake_args =  --verbose WARNING 
 # Postprocessing  with BuildFvarInstances
 build $
-    /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmptp3yway6.buildFvarInstancesstamp: $
+    /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpazvx4n__.buildFvarInstancesstamp: $
     buildFvarInstances ../fonts/variable/ConneryScotch[opsz,wght].ttf | $
-    /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpywq2oylv.buildStatstamp
+    /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpnl7jxpbg.buildStatstamp
   stamp =  && touch $
-      /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmptp3yway6.buildFvarInstancesstamp
-  args = /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmp0a47_oji
+      /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpazvx4n__.buildFvarInstancesstamp
+  args = /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmp5aeggb5v
   postprocess = buildFvarInstances
 # Postprocessing  with BuildSTAT
 build $
-    /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpywq2oylv.buildStatstamp: $
-    buildSTAT-postprocess ../fonts/variable/ConneryScotch[opsz,wght].ttf $
-    ../fonts/variable/ConneryScotch-Italic[opsz,wght].ttf | $
-    ../fonts/variable/ConneryScotch[opsz,wght].ttf $
-    ../fonts/variable/ConneryScotch-Italic[opsz,wght].ttf
+    /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpnl7jxpbg.buildStatstamp: $
+    buildSTAT-postprocess $
+    ../fonts/variable/ConneryScotch-Italic[opsz,wght].ttf $
+    ../fonts/variable/ConneryScotch[opsz,wght].ttf | $
+    ../fonts/variable/ConneryScotch-Italic[opsz,wght].ttf $
+    ../fonts/variable/ConneryScotch[opsz,wght].ttf
   stamp =  && touch $
-      /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpywq2oylv.buildStatstamp
+      /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpnl7jxpbg.buildStatstamp
   postprocess = buildStat
-  args = --src /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmp402lcz64
+  args = --src /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpj0mtfmos
 # Generating ../fonts/variable/ConneryScotch[opsz,wght].ttf
 build ../fonts/variable/ConneryScotch[opsz,wght].ttf: fix $
-    /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpgamsjxnw
+    /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpm6ary75g
   operation = fix
   args = 
 # Generating ../fonts/variable/ConneryScotch-Italic[opsz,wght].ttf
 build ../fonts/variable/ConneryScotch-Italic[opsz,wght].ttf: fix $
-    /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpo_dl5o0h
+    /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpsah5tc7m
   operation = fix
   args = 
 # Postprocessing  with BuildFvarInstances
 build $
-    /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmp4gtgmd65.buildFvarInstancesstamp: $
+    /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmp8r7gv575.buildFvarInstancesstamp: $
     buildFvarInstances $
     ../fonts/variable/ConneryScotch-Italic[opsz,wght].ttf | $
-    /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpywq2oylv.buildStatstamp
+    /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpnl7jxpbg.buildStatstamp
   stamp =  && touch $
-      /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmp4gtgmd65.buildFvarInstancesstamp
-  args = /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmp0a47_oji
+      /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmp8r7gv575.buildFvarInstancesstamp
+  args = /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmp5aeggb5v
   postprocess = buildFvarInstances
 default $
-    /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmptp3yway6.buildFvarInstancesstamp $
-    /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmp4gtgmd65.buildFvarInstancesstamp
+    /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpazvx4n__.buildFvarInstancesstamp $
+    /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmp8r7gv575.buildFvarInstancesstamp

@@ -51,13 +51,13 @@ hints = (
 {
 name = _corner.left.uppercase;
 options = 1;
-origin = (2,0);
+origin = (1,0);
 scale = (-1,1);
 type = Corner;
 },
 {
 name = _corner.left.uppercase;
-origin = (2,3);
+origin = (1,3);
 type = Corner;
 }
 );
@@ -77,10 +77,6 @@ nodes = (
 );
 },
 {
-pos = (366,0);
-ref = E;
-},
-{
 closed = 1;
 nodes = (
 (127,0,l),
@@ -88,6 +84,10 @@ nodes = (
 (496,674,l),
 (58,0,l)
 );
+},
+{
+pos = (366,0);
+ref = E;
 }
 );
 userData = {
@@ -155,13 +155,13 @@ hints = (
 {
 name = _corner.left.uppercase;
 options = 1;
-origin = (2,0);
+origin = (1,0);
 scale = (-1,1);
 type = Corner;
 },
 {
 name = _corner.left.uppercase;
-origin = (2,3);
+origin = (1,3);
 type = Corner;
 }
 );
@@ -181,10 +181,6 @@ nodes = (
 );
 },
 {
-pos = (361,0);
-ref = E;
-},
-{
 closed = 1;
 nodes = (
 (145,0,l),
@@ -192,6 +188,10 @@ nodes = (
 (497,672,l),
 (27,0,l)
 );
+},
+{
+pos = (361,0);
+ref = E;
 }
 );
 userData = {
@@ -259,13 +259,13 @@ hints = (
 {
 name = _corner.left.uppercase;
 options = 1;
-origin = (2,0);
+origin = (1,0);
 scale = (-1,1);
 type = Corner;
 },
 {
 name = _corner.left.uppercase;
-origin = (2,3);
+origin = (1,3);
 type = Corner;
 }
 );
@@ -285,10 +285,6 @@ nodes = (
 );
 },
 {
-pos = (364,0);
-ref = E;
-},
-{
 closed = 1;
 nodes = (
 (136,0,l),
@@ -296,6 +292,10 @@ nodes = (
 (494,674,l),
 (62,0,l)
 );
+},
+{
+pos = (364,0);
+ref = E;
 }
 );
 userData = {
@@ -363,13 +363,13 @@ hints = (
 {
 name = _corner.left.uppercase;
 options = 1;
-origin = (2,0);
+origin = (1,0);
 scale = (-1,1);
 type = Corner;
 },
 {
 name = _corner.left.uppercase;
-origin = (2,3);
+origin = (1,3);
 type = Corner;
 }
 );
@@ -389,10 +389,6 @@ nodes = (
 );
 },
 {
-pos = (336,0);
-ref = E;
-},
-{
 closed = 1;
 nodes = (
 (105,0,l),
@@ -400,6 +396,10 @@ nodes = (
 (474,674,l),
 (36,0,l)
 );
+},
+{
+pos = (336,0);
+ref = E;
 }
 );
 userData = {
@@ -425,13 +425,13 @@ hints = (
 {
 name = _corner.left.uppercase;
 options = 1;
-origin = (2,0);
+origin = (1,0);
 scale = (-1,1);
 type = Corner;
 },
 {
 name = _corner.left.uppercase;
-origin = (2,3);
+origin = (1,3);
 type = Corner;
 }
 );
@@ -451,10 +451,6 @@ nodes = (
 );
 },
 {
-pos = (358.169,0);
-ref = E;
-},
-{
 closed = 1;
 nodes = (
 (127.073,0,l),
@@ -462,6 +458,10 @@ nodes = (
 (488.508,673.887,l),
 (47.758,0,l)
 );
+},
+{
+pos = (358.169,0);
+ref = E;
 }
 );
 userData = {
@@ -487,13 +487,13 @@ hints = (
 {
 name = _corner.left.uppercase;
 options = 1;
-origin = (2,0);
+origin = (1,0);
 scale = (-1,1);
 type = Corner;
 },
 {
 name = _corner.left.uppercase;
-origin = (2,3);
+origin = (1,3);
 type = Corner;
 }
 );
@@ -513,10 +513,6 @@ nodes = (
 );
 },
 {
-pos = (361.476,0);
-ref = E;
-},
-{
 closed = 1;
 nodes = (
 (123.871,0,l),
@@ -524,6 +520,10 @@ nodes = (
 (498.532,674,l),
 (60.532,0,l)
 );
+},
+{
+pos = (361.476,0);
+ref = E;
 }
 );
 userData = {

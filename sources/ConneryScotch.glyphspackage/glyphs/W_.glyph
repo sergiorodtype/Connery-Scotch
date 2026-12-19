@@ -140,19 +140,6 @@ nodes = (
 hints = (
 {
 name = _corner.left.leg.uppercase;
-origin = (0,11);
-scale = (1.3,1);
-type = Corner;
-},
-{
-name = _corner.left.leg.uppercase;
-options = 1;
-origin = (0,12);
-scale = (-1.5,1);
-type = Corner;
-},
-{
-name = _corner.left.leg.uppercase;
 origin = (1,11);
 scale = (1.3,1);
 type = Corner;
@@ -166,41 +153,33 @@ type = Corner;
 },
 {
 name = _corner.left.leg.uppercase;
-origin = (1,3);
+origin = (0,11);
+scale = (1.3,1);
+type = Corner;
+},
+{
+name = _corner.left.leg.uppercase;
+options = 1;
+origin = (0,12);
+scale = (-1.5,1);
+type = Corner;
+},
+{
+name = _corner.left.leg.uppercase;
+origin = (0,3);
 scale = (1.7,1);
 type = Corner;
 },
 {
 name = _corner.left.leg.uppercase;
 options = 1;
-origin = (1,4);
+origin = (0,4);
 scale = (-1.3,1);
 type = Corner;
 }
 );
 layerId = "46DCCA9C-8ACC-4B7E-AA11-BF84ACA4CBBA";
 shapes = (
-{
-closed = 1;
-nodes = (
-(351,-8,l),
-(406,127,o),
-(482,305,o),
-(536,431,c),
-(518,489,l),
-(472,383,o),
-(404,226,o),
-(353,107,c),
-(367,107,l),
-(321,227,o),
-(204,534,o),
-(152,675,c),
-(78,675,l),
-(135,525,o),
-(279,159,o),
-(345,-8,c)
-);
-},
 {
 closed = 1;
 nodes = (
@@ -220,6 +199,27 @@ nodes = (
 (491,525,o),
 (628,160,o),
 (690,-8,c)
+);
+},
+{
+closed = 1;
+nodes = (
+(351,-8,l),
+(406,127,o),
+(482,305,o),
+(536,431,c),
+(518,489,l),
+(472,383,o),
+(404,226,o),
+(353,107,c),
+(367,107,l),
+(321,227,o),
+(204,534,o),
+(152,675,c),
+(78,675,l),
+(135,525,o),
+(279,159,o),
+(345,-8,c)
 );
 }
 );
@@ -344,32 +344,6 @@ nodes = (
 hints = (
 {
 name = _corner.left.leg.uppercase;
-origin = (0,11);
-scale = (1.3,1);
-type = Corner;
-},
-{
-name = _corner.left.leg.uppercase;
-options = 1;
-origin = (0,12);
-scale = (-1.5,1);
-type = Corner;
-},
-{
-name = _corner.left.leg.uppercase;
-origin = (1,3);
-scale = (1.7,1);
-type = Corner;
-},
-{
-name = _corner.left.leg.uppercase;
-options = 1;
-origin = (1,4);
-scale = (-1.3,1);
-type = Corner;
-},
-{
-name = _corner.left.leg.uppercase;
 origin = (1,11);
 scale = (1.3,1);
 type = Corner;
@@ -380,31 +354,36 @@ options = 1;
 origin = (1,12);
 scale = (-1.5,1);
 type = Corner;
+},
+{
+name = _corner.left.leg.uppercase;
+origin = (0,3);
+scale = (1.7,1);
+type = Corner;
+},
+{
+name = _corner.left.leg.uppercase;
+options = 1;
+origin = (0,4);
+scale = (-1.3,1);
+type = Corner;
+},
+{
+name = _corner.left.leg.uppercase;
+origin = (0,11);
+scale = (1.3,1);
+type = Corner;
+},
+{
+name = _corner.left.leg.uppercase;
+options = 1;
+origin = (0,12);
+scale = (-1.5,1);
+type = Corner;
 }
 );
 layerId = "59504889-CB00-402A-85FD-B384B1F06D0E";
 shapes = (
-{
-closed = 1;
-nodes = (
-(506,0,l),
-(541,97,o),
-(594,247,o),
-(645,381,c),
-(602,526,l),
-(560,368,o),
-(508,226,o),
-(478,144,c),
-(496,144,l),
-(457,240,o),
-(336,543,o),
-(292,675,c),
-(56,675,l),
-(125,523,o),
-(292,155,o),
-(358,0,c)
-);
-},
 {
 closed = 1;
 nodes = (
@@ -424,6 +403,27 @@ nodes = (
 (585,514,o),
 (736,152,o),
 (795,0,c)
+);
+},
+{
+closed = 1;
+nodes = (
+(506,0,l),
+(541,97,o),
+(594,247,o),
+(645,381,c),
+(602,526,l),
+(560,368,o),
+(508,226,o),
+(478,144,c),
+(496,144,l),
+(457,240,o),
+(336,543,o),
+(292,675,c),
+(56,675,l),
+(125,523,o),
+(292,155,o),
+(358,0,c)
 );
 }
 );
@@ -548,32 +548,6 @@ nodes = (
 hints = (
 {
 name = _corner.left.leg.uppercase;
-origin = (0,11);
-scale = (1.3,1);
-type = Corner;
-},
-{
-name = _corner.left.leg.uppercase;
-options = 1;
-origin = (0,12);
-scale = (-1.5,1);
-type = Corner;
-},
-{
-name = _corner.left.leg.uppercase;
-origin = (1,3);
-scale = (1.7,1);
-type = Corner;
-},
-{
-name = _corner.left.leg.uppercase;
-options = 1;
-origin = (1,4);
-scale = (-1.3,1);
-type = Corner;
-},
-{
-name = _corner.left.leg.uppercase;
 origin = (1,11);
 scale = (1.3,1);
 type = Corner;
@@ -584,31 +558,36 @@ options = 1;
 origin = (1,12);
 scale = (-1.5,1);
 type = Corner;
+},
+{
+name = _corner.left.leg.uppercase;
+origin = (0,3);
+scale = (1.7,1);
+type = Corner;
+},
+{
+name = _corner.left.leg.uppercase;
+options = 1;
+origin = (0,4);
+scale = (-1.3,1);
+type = Corner;
+},
+{
+name = _corner.left.leg.uppercase;
+origin = (0,11);
+scale = (1.3,1);
+type = Corner;
+},
+{
+name = _corner.left.leg.uppercase;
+options = 1;
+origin = (0,12);
+scale = (-1.5,1);
+type = Corner;
 }
 );
 layerId = m004;
 shapes = (
-{
-closed = 1;
-nodes = (
-(348,-8,l),
-(404,125,o),
-(478,295,o),
-(533,421,c),
-(521,487,l),
-(475,381,o),
-(408,226,o),
-(357,107,c),
-(363,107,l),
-(318,225,o),
-(208,526,o),
-(157,675,c),
-(80,675,l),
-(138,516,o),
-(276,159,o),
-(342,-8,c)
-);
-},
 {
 closed = 1;
 nodes = (
@@ -628,6 +607,27 @@ nodes = (
 (460,595,o),
 (623,161,o),
 (687,-8,c)
+);
+},
+{
+closed = 1;
+nodes = (
+(348,-8,l),
+(404,125,o),
+(478,295,o),
+(533,421,c),
+(521,487,l),
+(475,381,o),
+(408,226,o),
+(357,107,c),
+(363,107,l),
+(318,225,o),
+(208,526,o),
+(157,675,c),
+(80,675,l),
+(138,516,o),
+(276,159,o),
+(342,-8,c)
 );
 }
 );
@@ -752,32 +752,6 @@ nodes = (
 hints = (
 {
 name = _corner.left.leg.uppercase;
-origin = (0,11);
-scale = (1.3,1);
-type = Corner;
-},
-{
-name = _corner.left.leg.uppercase;
-options = 1;
-origin = (0,12);
-scale = (-1.5,1);
-type = Corner;
-},
-{
-name = _corner.left.leg.uppercase;
-origin = (1,3);
-scale = (1.7,1);
-type = Corner;
-},
-{
-name = _corner.left.leg.uppercase;
-options = 1;
-origin = (1,4);
-scale = (-1.3,1);
-type = Corner;
-},
-{
-name = _corner.left.leg.uppercase;
 origin = (1,11);
 scale = (1.3,1);
 type = Corner;
@@ -788,31 +762,36 @@ options = 1;
 origin = (1,12);
 scale = (-1.5,1);
 type = Corner;
+},
+{
+name = _corner.left.leg.uppercase;
+origin = (0,3);
+scale = (1.7,1);
+type = Corner;
+},
+{
+name = _corner.left.leg.uppercase;
+options = 1;
+origin = (0,4);
+scale = (-1.3,1);
+type = Corner;
+},
+{
+name = _corner.left.leg.uppercase;
+origin = (0,11);
+scale = (1.3,1);
+type = Corner;
+},
+{
+name = _corner.left.leg.uppercase;
+options = 1;
+origin = (0,12);
+scale = (-1.5,1);
+type = Corner;
 }
 );
 layerId = m006;
 shapes = (
-{
-closed = 1;
-nodes = (
-(485,0,l),
-(523,105,o),
-(580,267,o),
-(634,412,c),
-(611,514,l),
-(566,388,o),
-(510,233,o),
-(463,105,c),
-(496,114,l),
-(444,258,o),
-(351,521,o),
-(299,675,c),
-(67,675,l),
-(143,495,o),
-(282,165,o),
-(348,0,c)
-);
-},
 {
 closed = 1;
 nodes = (
@@ -832,6 +811,27 @@ nodes = (
 (600,489,o),
 (726,163,o),
 (785,0,c)
+);
+},
+{
+closed = 1;
+nodes = (
+(485,0,l),
+(523,105,o),
+(580,267,o),
+(634,412,c),
+(611,514,l),
+(566,388,o),
+(510,233,o),
+(463,105,c),
+(496,114,l),
+(444,258,o),
+(351,521,o),
+(299,675,c),
+(67,675,l),
+(143,495,o),
+(282,165,o),
+(348,0,c)
 );
 }
 );
@@ -863,19 +863,6 @@ pos = (556,675);
 hints = (
 {
 name = _corner.left.leg.uppercase;
-origin = (0,11);
-scale = (1.3,1);
-type = Corner;
-},
-{
-name = _corner.left.leg.uppercase;
-options = 1;
-origin = (0,12);
-scale = (-1.5,1);
-type = Corner;
-},
-{
-name = _corner.left.leg.uppercase;
 origin = (1,11);
 scale = (1.3,1);
 type = Corner;
@@ -889,41 +876,33 @@ type = Corner;
 },
 {
 name = _corner.left.leg.uppercase;
-origin = (1,3);
+origin = (0,11);
+scale = (1.3,1);
+type = Corner;
+},
+{
+name = _corner.left.leg.uppercase;
+options = 1;
+origin = (0,12);
+scale = (-1.5,1);
+type = Corner;
+},
+{
+name = _corner.left.leg.uppercase;
+origin = (0,3);
 scale = (1.7,1);
 type = Corner;
 },
 {
 name = _corner.left.leg.uppercase;
 options = 1;
-origin = (1,4);
+origin = (0,4);
 scale = (-1.3,1);
 type = Corner;
 }
 );
 layerId = "04CA16E4-B033-4EBE-9215-5C79DEB94EA3";
 shapes = (
-{
-closed = 1;
-nodes = (
-(401,-8,l),
-(446,105,o),
-(514,277,o),
-(577,427,c),
-(545,501,l),
-(499,376,o),
-(436,228,o),
-(400,131,c),
-(415,131,l),
-(368,239,o),
-(248,547,o),
-(200,675,c),
-(82,675,l),
-(152,516,o),
-(302,158,o),
-(368,-8,c)
-);
-},
 {
 closed = 1;
 nodes = (
@@ -943,6 +922,27 @@ nodes = (
 (539,514,o),
 (675,160,o),
 (738,-8,c)
+);
+},
+{
+closed = 1;
+nodes = (
+(401,-8,l),
+(446,105,o),
+(514,277,o),
+(577,427,c),
+(545,501,l),
+(499,376,o),
+(436,228,o),
+(400,131,c),
+(415,131,l),
+(368,239,o),
+(248,547,o),
+(200,675,c),
+(82,675,l),
+(152,516,o),
+(302,158,o),
+(368,-8,c)
 );
 }
 );
@@ -974,19 +974,6 @@ pos = (558,675);
 hints = (
 {
 name = _corner.left.leg.uppercase;
-origin = (0,11);
-scale = (1.3,1);
-type = Corner;
-},
-{
-name = _corner.left.leg.uppercase;
-options = 1;
-origin = (0,12);
-scale = (-1.5,1);
-type = Corner;
-},
-{
-name = _corner.left.leg.uppercase;
 origin = (1,11);
 scale = (1.3,1);
 type = Corner;
@@ -1000,41 +987,33 @@ type = Corner;
 },
 {
 name = _corner.left.leg.uppercase;
-origin = (1,3);
+origin = (0,11);
+scale = (1.3,1);
+type = Corner;
+},
+{
+name = _corner.left.leg.uppercase;
+options = 1;
+origin = (0,12);
+scale = (-1.5,1);
+type = Corner;
+},
+{
+name = _corner.left.leg.uppercase;
+origin = (0,3);
 scale = (1.7,1);
 type = Corner;
 },
 {
 name = _corner.left.leg.uppercase;
 options = 1;
-origin = (1,4);
+origin = (0,4);
 scale = (-1.3,1);
 type = Corner;
 }
 );
 layerId = "F810EFBB-E4F7-48A0-B649-805841C3D9D7";
 shapes = (
-{
-closed = 1;
-nodes = (
-(402,-8,l),
-(449,106,o),
-(515,281,o),
-(583,433,c),
-(567,506,l),
-(518,380,o),
-(454,225,o),
-(414,124,c),
-(422,124,l),
-(375,240,o),
-(258,541,o),
-(206,675,c),
-(87,675,l),
-(159,512,o),
-(299,163,o),
-(365,-8,c)
-);
-},
 {
 closed = 1;
 nodes = (
@@ -1054,6 +1033,27 @@ nodes = (
 (541,509,o),
 (672,166,o),
 (736,-8,c)
+);
+},
+{
+closed = 1;
+nodes = (
+(402,-8,l),
+(449,106,o),
+(515,281,o),
+(583,433,c),
+(567,506,l),
+(518,380,o),
+(454,225,o),
+(414,124,c),
+(422,124,l),
+(375,240,o),
+(258,541,o),
+(206,675,c),
+(87,675,l),
+(159,512,o),
+(299,163,o),
+(365,-8,c)
 );
 }
 );
