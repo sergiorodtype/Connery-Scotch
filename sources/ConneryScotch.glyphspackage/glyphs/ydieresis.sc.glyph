@@ -102,7 +102,7 @@ shapes = (
 ref = y.sc;
 },
 {
-pos = (182,46);
+pos = (188,46);
 ref = dieresis.sc;
 }
 );
@@ -122,7 +122,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 552;
+width = 564;
 },
 {
 background = {

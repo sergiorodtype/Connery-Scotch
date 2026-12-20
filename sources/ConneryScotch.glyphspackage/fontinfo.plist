@@ -2146,7 +2146,6 @@ stemValues = (
 56,
 81
 );
-visible = 1;
 },
 {
 axesValues = (
@@ -4275,6 +4274,7 @@ bracketright = 60;
 "@MMK_R_i" = 24;
 "@MMK_R_l" = 10;
 "@MMK_R_o" = -4;
+"@MMK_R_v" = 30;
 "@MMK_R_y" = 40;
 };
 "@MMK_L_k.sc" = {
@@ -5036,7 +5036,7 @@ bracketright = 60;
 "@MMK_R_i" = 17;
 "@MMK_R_l" = 0;
 "@MMK_R_o" = -10;
-"@MMK_R_v" = 1;
+"@MMK_R_v" = 11;
 "@MMK_R_x" = 1;
 "@MMK_R_y" = 19;
 };
@@ -6591,6 +6591,7 @@ bracketright = 60;
 "@MMK_R_d" = 0;
 "@MMK_R_i" = 24;
 "@MMK_R_o" = -4;
+"@MMK_R_v" = 40;
 "@MMK_R_y" = 40;
 };
 "@MMK_L_k.sc" = {

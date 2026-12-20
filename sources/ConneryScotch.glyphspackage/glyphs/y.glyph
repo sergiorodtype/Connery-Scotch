@@ -84,28 +84,15 @@ nodes = (
 };
 hints = (
 {
-name = _corner.left.lowercase;
-origin = (0,4);
-scale = (0.95,1);
-type = Corner;
-},
-{
 name = _corner.left.leg.lowercase;
-options = 1;
-origin = (0,5);
-scale = (-0.8,1);
-type = Corner;
-},
-{
-name = _corner.left.leg.lowercase;
-origin = (0,8);
+origin = (0,18);
 scale = (0.84,1);
 type = Corner;
 },
 {
 name = _corner.left.lowercase;
 options = 1;
-origin = (0,9);
+origin = (0,19);
 scale = (-0.9,1);
 type = Corner;
 }
@@ -119,8 +106,18 @@ nodes = (
 (400,-140,o),
 (423,-25,cs),
 (428,0,l),
-(629,481,l),
-(542,481,l),
+(575,352,ls),
+(592,392,o),
+(611,398,o),
+(653,398,cs),
+(676,398,l),
+(676,481,l),
+(420,481,l),
+(420,398,l),
+(445,398,ls),
+(476,398,o),
+(506,387,o),
+(478,313,cs),
 (413,140,l),
 (410,140,l),
 (273,481,l),
@@ -343,28 +340,15 @@ nodes = (
 };
 hints = (
 {
-name = _corner.left.lowercase;
-origin = (0,4);
-scale = (0.95,1);
-type = Corner;
-},
-{
 name = _corner.left.leg.lowercase;
-options = 1;
-origin = (0,5);
-scale = (-0.9,1);
-type = Corner;
-},
-{
-name = _corner.left.leg.lowercase;
-origin = (0,8);
+origin = (0,18);
 scale = (0.98,1);
 type = Corner;
 },
 {
 name = _corner.left.lowercase;
 options = 1;
-origin = (0,9);
+origin = (0,19);
 scale = (-0.9,1);
 type = Corner;
 }
@@ -378,8 +362,18 @@ nodes = (
 (266,-158,o),
 (281,-67,cs),
 (292,-3,l),
-(475,481,l),
-(424,481,l),
+(419,332,ls),
+(455,428,o),
+(470,439,o),
+(504,439,cs),
+(529,439,l),
+(529,481,l),
+(325,481,l),
+(325,439,l),
+(350,439,ls),
+(384,439,o),
+(401,419,o),
+(381,363,cs),
 (286,97,l),
 (280,97,l),
 (108,481,l),
@@ -602,28 +596,15 @@ nodes = (
 };
 hints = (
 {
-name = _corner.left.lowercase;
-origin = (0,4);
-scale = (0.95,1);
-type = Corner;
-},
-{
 name = _corner.left.leg.lowercase;
-options = 1;
-origin = (0,5);
-scale = (-0.9,1);
-type = Corner;
-},
-{
-name = _corner.left.leg.lowercase;
-origin = (0,8);
+origin = (0,18);
 scale = (0.98,1);
 type = Corner;
 },
 {
 name = _corner.left.lowercase;
 options = 1;
-origin = (0,9);
+origin = (0,19);
 scale = (-0.9,1);
 type = Corner;
 }
@@ -637,8 +618,18 @@ nodes = (
 (259,-158,o),
 (277,-67,cs),
 (290,-3,l),
-(462,481,l),
-(418,481,l),
+(437,411,ls),
+(448,442,o),
+(457,451,o),
+(502,451,cs),
+(517,451,l),
+(517,481,l),
+(321,481,l),
+(321,451,l),
+(340,451,ls),
+(376,451,o),
+(402,432,o),
+(382,373,cs),
 (283,75,l),
 (277,75,l),
 (114,481,l),
@@ -762,28 +753,15 @@ nodes = (
 };
 hints = (
 {
-name = _corner.left.lowercase;
-origin = (0,4);
-scale = (0.95,1);
-type = Corner;
-},
-{
 name = _corner.left.leg.lowercase;
-options = 1;
-origin = (0,5);
-scale = (-0.9,1);
-type = Corner;
-},
-{
-name = _corner.left.leg.lowercase;
-origin = (0,8);
+origin = (0,18);
 scale = (0.98,1);
 type = Corner;
 },
 {
 name = _corner.left.lowercase;
 options = 1;
-origin = (0,9);
+origin = (0,19);
 scale = (-0.9,1);
 type = Corner;
 }
@@ -797,8 +775,18 @@ nodes = (
 (391,-135,o),
 (411,-27,cs),
 (416,0,l),
-(585,481,l),
-(521,481,l),
+(546,371,ls),
+(568,433,o),
+(591,440,o),
+(633,440,cs),
+(649,440,l),
+(649,481,l),
+(416,481,l),
+(416,440,l),
+(432,440,ls),
+(469,440,o),
+(502,420,o),
+(486,367,cs),
 (416,139,l),
 (412,139,l),
 (284,481,l),
@@ -855,28 +843,15 @@ pos = (324,481);
 );
 hints = (
 {
-name = _corner.left.lowercase;
-origin = (0,4);
-scale = (0.95,1);
-type = Corner;
-},
-{
 name = _corner.left.leg.lowercase;
-options = 1;
-origin = (0,5);
-scale = (-0.9,1);
-type = Corner;
-},
-{
-name = _corner.left.leg.lowercase;
-origin = (0,8);
+origin = (0,18);
 scale = (0.98,1);
 type = Corner;
 },
 {
 name = _corner.left.lowercase;
 options = 1;
-origin = (0,9);
+origin = (0,19);
 scale = (-0.9,1);
 type = Corner;
 }
@@ -890,8 +865,18 @@ nodes = (
 (315,-144,o),
 (332,-44,cs),
 (339,-5,l),
-(528,481,l),
-(467,481,l),
+(483,366,ls),
+(503,418,o),
+(512,428,o),
+(552,428,cs),
+(580,428,l),
+(580,481,l),
+(356,481,l),
+(356,428,l),
+(378,428,ls),
+(412,428,o),
+(439,404,o),
+(420,351,cs),
 (334,113,l),
 (327,113,l),
 (159,481,l),
@@ -948,28 +933,15 @@ pos = (320,481);
 );
 hints = (
 {
-name = _corner.left.lowercase;
-origin = (0,4);
-scale = (0.95,1);
-type = Corner;
-},
-{
 name = _corner.left.leg.lowercase;
-options = 1;
-origin = (0,5);
-scale = (-0.9,1);
-type = Corner;
-},
-{
-name = _corner.left.leg.lowercase;
-origin = (0,8);
+origin = (0,18);
 scale = (0.98,1);
 type = Corner;
 },
 {
 name = _corner.left.lowercase;
 options = 1;
-origin = (0,9);
+origin = (0,19);
 scale = (-0.9,1);
 type = Corner;
 }
@@ -983,8 +955,18 @@ nodes = (
 (312,-144,o),
 (329,-44,cs),
 (336,-5,l),
-(509,481,l),
-(457,481,l),
+(480,398,ls),
+(492,431,o),
+(511,445,o),
+(553,445,cs),
+(574,445,l),
+(574,481,l),
+(352,481,l),
+(352,445,l),
+(367,445,ls),
+(407,445,o),
+(440,427,o),
+(419,362,cs),
 (332,90,l),
 (326,90,l),
 (166,481,l),

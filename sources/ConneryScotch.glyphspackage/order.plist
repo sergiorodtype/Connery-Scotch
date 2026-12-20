@@ -886,5 +886,6 @@ _part.shoulder,
 _corner.left.lowercase,
 _corner.left.uppercase,
 _corner.left.leg.lowercase,
-_corner.left.leg.uppercase
+_corner.left.leg.uppercase,
+_corner.right.leg.uppercase
 )
