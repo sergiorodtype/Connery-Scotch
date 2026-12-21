@@ -144,7 +144,7 @@ shapes = (
 ref = L;
 },
 {
-pos = (514,-30);
+pos = (513,-30);
 ref = caroncomb.alt;
 }
 );
@@ -164,7 +164,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 603;
+width = 602;
 },
 {
 background = {

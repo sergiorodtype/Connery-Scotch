@@ -144,7 +144,7 @@ shapes = (
 ref = L;
 },
 {
-pos = (241,0);
+pos = (240,0);
 ref = commaaccentcomb;
 }
 );
@@ -164,7 +164,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 603;
+width = 602;
 },
 {
 background = {

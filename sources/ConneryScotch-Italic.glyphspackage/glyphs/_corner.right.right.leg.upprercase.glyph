@@ -7,7 +7,7 @@ layers = (
 anchors = (
 {
 name = left;
-pos = (-33,0);
+pos = (-11,0);
 },
 {
 name = origin;
@@ -22,7 +22,7 @@ shapes = (
 {
 closed = 0;
 nodes = (
-(-53,0,l),
+(-18,0,l),
 (85,0,l),
 (93,41,l),
 (80,41,ls),
@@ -55,7 +55,7 @@ width = 85;
 anchors = (
 {
 name = left;
-pos = (-36,0);
+pos = (-13,0);
 },
 {
 name = origin;
@@ -99,7 +99,7 @@ shapes = (
 {
 closed = 0;
 nodes = (
-(-51,0,l),
+(-20,0,l),
 (87,0,l),
 (97,51,l),
 (72,51,ls),
@@ -131,7 +131,7 @@ width = 87;
 anchors = (
 {
 name = left;
-pos = (-36,0);
+pos = (-12,0);
 },
 {
 name = origin;
@@ -175,7 +175,7 @@ shapes = (
 {
 closed = 0;
 nodes = (
-(-51,0,l),
+(-19,0,l),
 (87,0,l),
 (100,82,l),
 (91,82,ls),
@@ -207,7 +207,7 @@ width = 88;
 anchors = (
 {
 name = left;
-pos = (-68,0);
+pos = (-7,0);
 },
 {
 name = origin;
@@ -237,7 +237,7 @@ shapes = (
 {
 closed = 0;
 nodes = (
-(-82,0,l),
+(-16,0,l),
 (80,0,l),
 (86,33,l),
 (63,33,ls),
@@ -269,11 +269,10 @@ width = 80;
 anchors = (
 {
 name = left;
-pos = (-32,0);
+pos = (-8,0);
 },
 {
 name = origin;
-pos = (1,0);
 },
 {
 name = right;
@@ -285,7 +284,7 @@ shapes = (
 {
 closed = 0;
 nodes = (
-(-52,0,l),
+(-16,0,l),
 (76,0,l),
 (83,36,l),
 (64,36,ls),
@@ -317,7 +316,7 @@ width = 86;
 anchors = (
 {
 name = left;
-pos = (-36,0);
+pos = (-11,0);
 },
 {
 name = origin;
@@ -353,7 +352,7 @@ shapes = (
 {
 closed = 0;
 nodes = (
-(-51,0,l),
+(-18,0,l),
 (87,0,l),
 (95,41,l),
 (76,41,ls),

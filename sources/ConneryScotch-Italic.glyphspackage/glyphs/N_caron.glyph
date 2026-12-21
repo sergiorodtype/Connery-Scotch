@@ -224,7 +224,7 @@ shapes = (
 ref = N;
 },
 {
-pos = (304,194);
+pos = (303,194);
 ref = caroncomb;
 }
 );
@@ -244,7 +244,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 766;
+width = 764;
 }
 );
 unicode = 327;
