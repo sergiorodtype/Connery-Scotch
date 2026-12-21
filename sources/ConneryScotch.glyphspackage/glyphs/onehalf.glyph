@@ -55,15 +55,15 @@ width = 682;
 background = {
 shapes = (
 {
-pos = (56,0);
+pos = (80,0);
 ref = one.numr;
 },
 {
-pos = (426,0);
+pos = (450,0);
 ref = fraction;
 },
 {
-pos = (567,0);
+pos = (591,0);
 ref = two.dnom;
 }
 );
@@ -104,15 +104,15 @@ width = 891;
 background = {
 shapes = (
 {
-pos = (-2032,0);
+pos = (-2024,0);
 ref = one.numr;
 },
 {
-pos = (-1790,0);
+pos = (-1782,0);
 ref = fraction;
 },
 {
-pos = (-1661,0);
+pos = (-1653,0);
 ref = two.dnom;
 }
 );
@@ -153,15 +153,15 @@ width = 682;
 background = {
 shapes = (
 {
-pos = (-3832,0);
+pos = (-3896,0);
 ref = one.numr;
 },
 {
-pos = (-3462,0);
+pos = (-3526,0);
 ref = fraction;
 },
 {
-pos = (-3321,0);
+pos = (-3385,0);
 ref = two.dnom;
 }
 );

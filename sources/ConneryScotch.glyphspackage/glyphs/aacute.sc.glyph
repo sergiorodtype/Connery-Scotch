@@ -62,7 +62,7 @@ shapes = (
 ref = a.sc;
 },
 {
-pos = (274,46);
+pos = (278,46);
 ref = acutecomb.sc;
 }
 );
@@ -102,7 +102,7 @@ shapes = (
 ref = a.sc;
 },
 {
-pos = (253,46);
+pos = (255,46);
 ref = acutecomb.sc;
 }
 );
@@ -142,7 +142,7 @@ shapes = (
 ref = a.sc;
 },
 {
-pos = (285,46);
+pos = (287,46);
 ref = acutecomb.sc;
 }
 );
@@ -171,7 +171,7 @@ shapes = (
 ref = a.sc;
 },
 {
-pos = (252,46);
+pos = (255,46);
 ref = acutecomb.sc;
 }
 );
@@ -200,7 +200,7 @@ shapes = (
 ref = a.sc;
 },
 {
-pos = (261,46);
+pos = (263,46);
 ref = acutecomb.sc;
 }
 );

@@ -25,7 +25,13 @@ fontbakery version: 1.1.0
 
 
 * ⚠️ **WARN** <p>Interpolation issues were found in the font:</p>
-<pre><code>- Contour 0 point 36 in glyph 'six' has a kink between location wght=400,opsz=96 and location wght=300,opsz=10
+<pre><code>- Contour order differs in glyph 'asterisk': [0, 1, 2, 3] in wght=300,opsz=96, [1, 0, 2, 3] in wght=900,opsz=96.
+
+- Contour 1 start point differs in glyph 'd.sc' between location wght=300,opsz=96 and location wght=900,opsz=96
+
+- Contour 1 in glyph 'd.sc': becomes underweight between wght=300,opsz=96 and wght=900,opsz=96.
+
+- Contour 1 point 22 in glyph 'd.sc' has a kink between location wght=300,opsz=96 and location wght=900,opsz=96
 
 - Contour order differs in glyph 'daggerdbl': [0, 1, 2] in wght=400,opsz=96, [0, 2, 1] in wght=300,opsz=10.
 
@@ -34,7 +40,14 @@ fontbakery version: 1.1.0
 - Contour order differs in glyph 'daggerdbl': [0, 1, 2] in wght=900,opsz=10, [0, 2, 1] in wght=300,opsz=96.
 
 - Contour order differs in glyph 'daggerdbl': [0, 1, 2] in wght=300,opsz=96, [0, 2, 1] in wght=900,opsz=96.
+
+- Contour order differs in glyph 'infinity': [0, 1] in wght=300,opsz=96, [1, 0] in wght=900,opsz=96.
+
+- Contour order differs in glyph 'Hbar': [0, 1, 2, 3] in wght=300,opsz=96, [0, 2, 1, 3] in wght=900,opsz=96.
+
+- 21 more.
 </code></pre>
+<p>Use -F or --full-lists to disable shortening of long lists.</p>
  [code: interpolation-issues]
 
 
@@ -75,7 +88,7 @@ The following math glyphs have a different width, though:</p>
 <p>Width = 465:
 plus</p>
 <p>Width = 353:
-greater, less</p>
+less, greater</p>
 <p>Width = 386:
 equal, logicalnot</p>
 <p>Width = 358:
@@ -162,7 +175,7 @@ notequal</p>
 
 - circumflexc_hookabove.sc
 
-- 6 more.
+- 8 more.
 </code></pre>
 <p>Use -F or --full-lists to disable shortening of long lists.</p>
  [code: unreachable-glyphs]
@@ -206,15 +219,15 @@ be served. You can solve this by either manually adding additional
 subset declarations to METADATA.pb, or by editing the glyphset
 definitions.</p>
 <ul>
-<li>U+02D8 BREVE: try adding one of: yi, canadian-aboriginal</li>
-<li>U+02D9 DOT ABOVE: try adding one of: yi, canadian-aboriginal</li>
-<li>U+02DB OGONEK: try adding one of: yi, canadian-aboriginal</li>
-<li>U+0302 COMBINING CIRCUMFLEX ACCENT: try adding one of: math, cherokee, coptic, tifinagh</li>
-<li>U+0306 COMBINING BREVE: try adding one of: old-permic, tifinagh</li>
-<li>U+0307 COMBINING DOT ABOVE: try adding one of: tifinagh, malayalam, tai-le, math, todhri, duployan, syriac, old-permic, canadian-aboriginal, hebrew, coptic</li>
-<li>U+030A COMBINING RING ABOVE: try adding one of: syriac, duployan</li>
-<li>U+030B COMBINING DOUBLE ACUTE ACCENT: try adding one of: osage, cherokee</li>
-<li>U+030C COMBINING CARON: try adding one of: tai-le, cherokee</li>
+<li>U+02D8 BREVE: try adding one of: canadian-aboriginal, yi</li>
+<li>U+02D9 DOT ABOVE: try adding one of: canadian-aboriginal, yi</li>
+<li>U+02DB OGONEK: try adding one of: canadian-aboriginal, yi</li>
+<li>U+0302 COMBINING CIRCUMFLEX ACCENT: try adding one of: tifinagh, cherokee, coptic, math</li>
+<li>U+0306 COMBINING BREVE: try adding one of: tifinagh, old-permic</li>
+<li>U+0307 COMBINING DOT ABOVE: try adding one of: hebrew, tifinagh, duployan, canadian-aboriginal, coptic, syriac, math, old-permic, malayalam, tai-le, todhri</li>
+<li>U+030A COMBINING RING ABOVE: try adding one of: duployan, syriac</li>
+<li>U+030B COMBINING DOUBLE ACUTE ACCENT: try adding one of: cherokee, osage</li>
+<li>U+030C COMBINING CARON: try adding one of: cherokee, tai-le</li>
 <li>U+0312 COMBINING TURNED COMMA ABOVE: try adding math
 55 more.</li>
 </ul>
@@ -559,7 +572,9 @@ definitions.</p>
 
 
 * ⚠️ **WARN** <p>Interpolation issues were found in the font:</p>
-<pre><code>- Contour 2 start point differs in glyph 'numbersign' between location wght=300,opsz=10 and location wght=900,opsz=10
+<pre><code>- Contour 1 in glyph 'x.smcp': becomes underweight between wght=300,opsz=10 and wght=900,opsz=10.
+
+- Contour 2 start point differs in glyph 'numbersign' between location wght=300,opsz=10 and location wght=900,opsz=10
 
 - Contour 2 in glyph 'numbersign': becomes underweight between wght=300,opsz=10 and wght=900,opsz=10.
 
@@ -577,9 +592,7 @@ definitions.</p>
 
 - Contour 2 start point differs in glyph 'numbersign' between location wght=900,opsz=10 and location wght=300,opsz=96
 
-- Contour 2 in glyph 'numbersign': becomes underweight between wght=900,opsz=10 and wght=300,opsz=96.
-
-- 7 more.
+- 8 more.
 </code></pre>
 <p>Use -F or --full-lists to disable shortening of long lists.</p>
  [code: interpolation-issues]
@@ -620,9 +633,9 @@ definitions.</p>
 * ⚠️ **WARN** <p>The most common width is 524 among a set of 3 math glyphs.
 The following math glyphs have a different width, though:</p>
 <p>Width = 400:
-greater, less</p>
+less, greater</p>
 <p>Width = 528:
-equal, notequal</p>
+notequal, equal</p>
 <p>Width = 425:
 logicalnot</p>
 <p>Width = 526:
@@ -772,15 +785,15 @@ be served. You can solve this by either manually adding additional
 subset declarations to METADATA.pb, or by editing the glyphset
 definitions.</p>
 <ul>
-<li>U+02D8 BREVE: try adding one of: yi, canadian-aboriginal</li>
-<li>U+02D9 DOT ABOVE: try adding one of: yi, canadian-aboriginal</li>
-<li>U+02DB OGONEK: try adding one of: yi, canadian-aboriginal</li>
-<li>U+0302 COMBINING CIRCUMFLEX ACCENT: try adding one of: math, cherokee, coptic, tifinagh</li>
-<li>U+0306 COMBINING BREVE: try adding one of: old-permic, tifinagh</li>
-<li>U+0307 COMBINING DOT ABOVE: try adding one of: tifinagh, malayalam, tai-le, math, todhri, duployan, syriac, old-permic, canadian-aboriginal, hebrew, coptic</li>
-<li>U+030A COMBINING RING ABOVE: try adding one of: syriac, duployan</li>
-<li>U+030B COMBINING DOUBLE ACUTE ACCENT: try adding one of: osage, cherokee</li>
-<li>U+030C COMBINING CARON: try adding one of: tai-le, cherokee</li>
+<li>U+02D8 BREVE: try adding one of: canadian-aboriginal, yi</li>
+<li>U+02D9 DOT ABOVE: try adding one of: canadian-aboriginal, yi</li>
+<li>U+02DB OGONEK: try adding one of: canadian-aboriginal, yi</li>
+<li>U+0302 COMBINING CIRCUMFLEX ACCENT: try adding one of: tifinagh, cherokee, coptic, math</li>
+<li>U+0306 COMBINING BREVE: try adding one of: tifinagh, old-permic</li>
+<li>U+0307 COMBINING DOT ABOVE: try adding one of: hebrew, tifinagh, duployan, canadian-aboriginal, coptic, syriac, math, old-permic, malayalam, tai-le, todhri</li>
+<li>U+030A COMBINING RING ABOVE: try adding one of: duployan, syriac</li>
+<li>U+030B COMBINING DOUBLE ACUTE ACCENT: try adding one of: cherokee, osage</li>
+<li>U+030C COMBINING CARON: try adding one of: cherokee, tai-le</li>
 <li>U+0312 COMBINING TURNED COMMA ABOVE: try adding math
 55 more.</li>
 </ul>

@@ -62,7 +62,7 @@ shapes = (
 ref = a.sc;
 },
 {
-pos = (266,46);
+pos = (270,46);
 ref = grave.sc;
 }
 );
@@ -102,7 +102,7 @@ shapes = (
 ref = a.sc;
 },
 {
-pos = (234,46);
+pos = (236,46);
 ref = grave.sc;
 }
 );
@@ -142,7 +142,7 @@ shapes = (
 ref = a.sc;
 },
 {
-pos = (269,46);
+pos = (271,46);
 ref = grave.sc;
 }
 );
@@ -171,7 +171,7 @@ shapes = (
 ref = a.sc;
 },
 {
-pos = (239,46);
+pos = (241,46);
 ref = grave.sc;
 }
 );
@@ -200,7 +200,7 @@ shapes = (
 ref = a.sc;
 },
 {
-pos = (242,46);
+pos = (243,46);
 ref = grave.sc;
 }
 );

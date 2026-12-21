@@ -74,11 +74,11 @@ shapes = (
 ref = a.sc;
 },
 {
-pos = (202,46);
+pos = (206,46);
 ref = dieresis.sc;
 },
 {
-pos = (253,202);
+pos = (257,202);
 ref = macron.sc;
 }
 );
@@ -122,11 +122,11 @@ shapes = (
 ref = a.sc;
 },
 {
-pos = (197,46);
+pos = (199,46);
 ref = dieresis.sc;
 },
 {
-pos = (215,146);
+pos = (217,146);
 ref = macron.sc;
 }
 );
@@ -170,11 +170,11 @@ shapes = (
 ref = a.sc;
 },
 {
-pos = (211,46);
+pos = (213,46);
 ref = dieresis.sc;
 },
 {
-pos = (262,202);
+pos = (264,202);
 ref = macron.sc;
 }
 );
@@ -203,11 +203,11 @@ shapes = (
 ref = a.sc;
 },
 {
-pos = (187,46);
+pos = (189,46);
 ref = dieresis.sc;
 },
 {
-pos = (225,161);
+pos = (227,161);
 ref = macron.sc;
 }
 );
@@ -236,11 +236,11 @@ shapes = (
 ref = a.sc;
 },
 {
-pos = (196,46);
+pos = (197,46);
 ref = dieresis.sc;
 },
 {
-pos = (234,161);
+pos = (235,161);
 ref = macron.sc;
 }
 );

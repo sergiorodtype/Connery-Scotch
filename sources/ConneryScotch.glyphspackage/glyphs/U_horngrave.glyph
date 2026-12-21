@@ -51,11 +51,11 @@ width = 768;
 background = {
 shapes = (
 {
-pos = (3292,0);
+pos = (3316,0);
 ref = Uhorn;
 },
 {
-pos = (3594,194);
+pos = (3618,194);
 ref = gravecomb;
 }
 );
@@ -136,11 +136,11 @@ width = 767;
 background = {
 shapes = (
 {
-pos = (5520,0);
+pos = (5560,0);
 ref = Uhorn;
 },
 {
-pos = (5822,194);
+pos = (5862,194);
 ref = gravecomb;
 }
 );
@@ -172,7 +172,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 867;
+width = 865;
 },
 {
 layerId = "04CA16E4-B033-4EBE-9215-5C79DEB94EA3";

@@ -2149,7 +2149,7 @@ stemValues = (
 },
 {
 axesValues = (
-88,
+84,
 10
 );
 customParameters = (
@@ -2260,7 +2260,7 @@ stemValues = (
 },
 {
 axesValues = (
-205,
+190,
 10
 );
 customParameters = (
@@ -2434,7 +2434,7 @@ Location = 300;
 },
 {
 Axis = "Optical size";
-Location = 100;
+Location = 96;
 }
 );
 }
@@ -2484,7 +2484,7 @@ stemValues = (
 },
 {
 axesValues = (
-88,
+84,
 100
 );
 customParameters = (
@@ -2546,7 +2546,7 @@ Location = 400;
 },
 {
 Axis = "Optical size";
-Location = 100;
+Location = 96;
 }
 );
 }
@@ -2595,7 +2595,7 @@ stemValues = (
 },
 {
 axesValues = (
-205,
+190,
 100
 );
 customParameters = (
@@ -2657,7 +2657,7 @@ Location = 900;
 },
 {
 Axis = "Optical size";
-Location = 100;
+Location = 96;
 }
 );
 }
@@ -2768,6 +2768,10 @@ value = (
 {
 Axis = Weight;
 Location = 300;
+},
+{
+Axis = "Optical size";
+Location = 10;
 }
 );
 }
@@ -2822,7 +2826,7 @@ weightClass = 300;
 },
 {
 axesValues = (
-70,
+68,
 10
 );
 customParameters = (
@@ -2836,13 +2840,17 @@ value = (
 {
 Axis = Weight;
 Location = 350;
+},
+{
+Axis = "Optical size";
+Location = 10;
 }
 );
 }
 );
 instanceInterpolations = {
-"04CA16E4-B033-4EBE-9215-5C79DEB94EA3" = 0.4375;
-"46DCCA9C-8ACC-4B7E-AA11-BF84ACA4CBBA" = 0.5625;
+"04CA16E4-B033-4EBE-9215-5C79DEB94EA3" = 0.375;
+"46DCCA9C-8ACC-4B7E-AA11-BF84ACA4CBBA" = 0.625;
 };
 name = Book;
 properties = (
@@ -2894,7 +2902,7 @@ weightClass = 350;
 },
 {
 axesValues = (
-88,
+84,
 10
 );
 customParameters = (
@@ -2908,12 +2916,17 @@ value = (
 {
 Axis = Weight;
 Location = 400;
+},
+{
+Axis = "Optical size";
+Location = 10;
 }
 );
 }
 );
 instanceInterpolations = {
-"04CA16E4-B033-4EBE-9215-5C79DEB94EA3" = 1;
+"04CA16E4-B033-4EBE-9215-5C79DEB94EA3" = 0.875;
+"46DCCA9C-8ACC-4B7E-AA11-BF84ACA4CBBA" = 0.125;
 };
 name = Regular;
 properties = (
@@ -2964,7 +2977,7 @@ fpID = "C1622B2C-3F88-4A04-96D6-B6D230DB9130";
 },
 {
 axesValues = (
-112,
+103,
 10
 );
 customParameters = (
@@ -2978,13 +2991,17 @@ value = (
 {
 Axis = Weight;
 Location = 600;
+},
+{
+Axis = "Optical size";
+Location = 10;
 }
 );
 }
 );
 instanceInterpolations = {
-"04CA16E4-B033-4EBE-9215-5C79DEB94EA3" = 0.79487;
-"59504889-CB00-402A-85FD-B384B1F06D0E" = 0.20513;
+"04CA16E4-B033-4EBE-9215-5C79DEB94EA3" = 0.85294;
+"59504889-CB00-402A-85FD-B384B1F06D0E" = 0.14706;
 };
 name = Semibold;
 properties = (
@@ -3036,7 +3053,7 @@ weightClass = 600;
 },
 {
 axesValues = (
-136,
+124,
 10
 );
 customParameters = (
@@ -3050,13 +3067,17 @@ value = (
 {
 Axis = Weight;
 Location = 700;
+},
+{
+Axis = "Optical size";
+Location = 10;
 }
 );
 }
 );
 instanceInterpolations = {
-"04CA16E4-B033-4EBE-9215-5C79DEB94EA3" = 0.58974;
-"59504889-CB00-402A-85FD-B384B1F06D0E" = 0.41026;
+"04CA16E4-B033-4EBE-9215-5C79DEB94EA3" = 0.64706;
+"59504889-CB00-402A-85FD-B384B1F06D0E" = 0.35294;
 };
 isBold = 1;
 linkStyle = Roman;
@@ -3110,7 +3131,7 @@ weightClass = 700;
 },
 {
 axesValues = (
-162,
+147,
 10
 );
 customParameters = (
@@ -3124,13 +3145,17 @@ value = (
 {
 Axis = Weight;
 Location = 800;
+},
+{
+Axis = "Optical size";
+Location = 10;
 }
 );
 }
 );
 instanceInterpolations = {
-"04CA16E4-B033-4EBE-9215-5C79DEB94EA3" = 0.36752;
-"59504889-CB00-402A-85FD-B384B1F06D0E" = 0.63248;
+"04CA16E4-B033-4EBE-9215-5C79DEB94EA3" = 0.42157;
+"59504889-CB00-402A-85FD-B384B1F06D0E" = 0.57843;
 };
 name = Extrabold;
 properties = (
@@ -3182,7 +3207,7 @@ weightClass = 800;
 },
 {
 axesValues = (
-186,
+169,
 10
 );
 customParameters = (
@@ -3196,13 +3221,17 @@ value = (
 {
 Axis = Weight;
 Location = 850;
+},
+{
+Axis = "Optical size";
+Location = 10;
 }
 );
 }
 );
 instanceInterpolations = {
-"04CA16E4-B033-4EBE-9215-5C79DEB94EA3" = 0.16239;
-"59504889-CB00-402A-85FD-B384B1F06D0E" = 0.83761;
+"04CA16E4-B033-4EBE-9215-5C79DEB94EA3" = 0.20588;
+"59504889-CB00-402A-85FD-B384B1F06D0E" = 0.79412;
 };
 name = Heavy;
 properties = (
@@ -3254,7 +3283,7 @@ weightClass = 850;
 },
 {
 axesValues = (
-205,
+190,
 10
 );
 customParameters = (
@@ -3268,6 +3297,10 @@ value = (
 {
 Axis = Weight;
 Location = 900;
+},
+{
+Axis = "Optical size";
+Location = 10;
 }
 );
 }
@@ -3339,6 +3372,10 @@ value = (
 {
 Axis = Weight;
 Location = 300;
+},
+{
+Axis = "Optical size";
+Location = 96;
 }
 );
 }
@@ -3393,7 +3430,7 @@ weightClass = 300;
 },
 {
 axesValues = (
-70,
+68,
 100
 );
 customParameters = (
@@ -3407,13 +3444,17 @@ value = (
 {
 Axis = Weight;
 Location = 350;
+},
+{
+Axis = "Optical size";
+Location = 96;
 }
 );
 }
 );
 instanceInterpolations = {
-"F810EFBB-E4F7-48A0-B649-805841C3D9D7" = 0.4375;
-m004 = 0.5625;
+"F810EFBB-E4F7-48A0-B649-805841C3D9D7" = 0.375;
+m004 = 0.625;
 };
 name = Book;
 properties = (
@@ -3462,7 +3503,7 @@ weightClass = 350;
 },
 {
 axesValues = (
-88,
+84,
 100
 );
 customParameters = (
@@ -3476,12 +3517,17 @@ value = (
 {
 Axis = Weight;
 Location = 400;
+},
+{
+Axis = "Optical size";
+Location = 96;
 }
 );
 }
 );
 instanceInterpolations = {
-"F810EFBB-E4F7-48A0-B649-805841C3D9D7" = 1;
+"F810EFBB-E4F7-48A0-B649-805841C3D9D7" = 0.875;
+m004 = 0.125;
 };
 name = Regular;
 properties = (
@@ -3529,7 +3575,7 @@ value = "Connery Scotch Display Regular";
 },
 {
 axesValues = (
-112,
+103,
 100
 );
 customParameters = (
@@ -3543,13 +3589,17 @@ value = (
 {
 Axis = Weight;
 Location = 600;
+},
+{
+Axis = "Optical size";
+Location = 96;
 }
 );
 }
 );
 instanceInterpolations = {
-"F810EFBB-E4F7-48A0-B649-805841C3D9D7" = 0.79487;
-m006 = 0.20513;
+"F810EFBB-E4F7-48A0-B649-805841C3D9D7" = 0.85294;
+m006 = 0.14706;
 };
 name = Semibold;
 properties = (
@@ -3598,7 +3648,7 @@ weightClass = 600;
 },
 {
 axesValues = (
-136,
+124,
 100
 );
 customParameters = (
@@ -3612,13 +3662,17 @@ value = (
 {
 Axis = Weight;
 Location = 700;
+},
+{
+Axis = "Optical size";
+Location = 96;
 }
 );
 }
 );
 instanceInterpolations = {
-"F810EFBB-E4F7-48A0-B649-805841C3D9D7" = 0.58974;
-m006 = 0.41026;
+"F810EFBB-E4F7-48A0-B649-805841C3D9D7" = 0.64706;
+m006 = 0.35294;
 };
 isBold = 1;
 linkStyle = Roman;
@@ -3669,7 +3723,7 @@ weightClass = 700;
 },
 {
 axesValues = (
-162,
+147,
 100
 );
 customParameters = (
@@ -3683,13 +3737,17 @@ value = (
 {
 Axis = Weight;
 Location = 800;
+},
+{
+Axis = "Optical size";
+Location = 96;
 }
 );
 }
 );
 instanceInterpolations = {
-"F810EFBB-E4F7-48A0-B649-805841C3D9D7" = 0.36752;
-m006 = 0.63248;
+"F810EFBB-E4F7-48A0-B649-805841C3D9D7" = 0.42157;
+m006 = 0.57843;
 };
 name = Extrabold;
 properties = (
@@ -3738,7 +3796,7 @@ weightClass = 800;
 },
 {
 axesValues = (
-186,
+169,
 100
 );
 customParameters = (
@@ -3752,13 +3810,17 @@ value = (
 {
 Axis = Weight;
 Location = 850;
+},
+{
+Axis = "Optical size";
+Location = 96;
 }
 );
 }
 );
 instanceInterpolations = {
-"F810EFBB-E4F7-48A0-B649-805841C3D9D7" = 0.16239;
-m006 = 0.83761;
+"F810EFBB-E4F7-48A0-B649-805841C3D9D7" = 0.20588;
+m006 = 0.79412;
 };
 name = Heavy;
 properties = (
@@ -3807,7 +3869,7 @@ weightClass = 850;
 },
 {
 axesValues = (
-205,
+190,
 100
 );
 customParameters = (
@@ -3821,6 +3883,10 @@ value = (
 {
 Axis = Weight;
 Location = 900;
+},
+{
+Axis = "Optical size";
+Location = 96;
 }
 );
 }

@@ -62,7 +62,7 @@ shapes = (
 ref = a.sc;
 },
 {
-pos = (274,46);
+pos = (278,46);
 ref = breve_tilde.sc;
 }
 );
@@ -102,7 +102,7 @@ shapes = (
 ref = a.sc;
 },
 {
-pos = (221,46);
+pos = (223,46);
 ref = breve_tilde.sc;
 }
 );
@@ -142,7 +142,7 @@ shapes = (
 ref = a.sc;
 },
 {
-pos = (283,46);
+pos = (285,46);
 ref = breve_tilde.sc;
 }
 );
@@ -171,7 +171,7 @@ shapes = (
 ref = a.sc;
 },
 {
-pos = (229,46);
+pos = (231,46);
 ref = breve_tilde.sc;
 }
 );
@@ -200,7 +200,7 @@ shapes = (
 ref = a.sc;
 },
 {
-pos = (238,46);
+pos = (239,46);
 ref = breve_tilde.sc;
 }
 );

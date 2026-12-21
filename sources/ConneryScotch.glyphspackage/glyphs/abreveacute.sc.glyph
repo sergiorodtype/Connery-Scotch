@@ -74,11 +74,11 @@ shapes = (
 ref = a.sc;
 },
 {
-pos = (274,46);
+pos = (278,46);
 ref = breve.sc;
 },
 {
-pos = (274,204);
+pos = (278,204);
 ref = acutecomb.sc;
 }
 );
@@ -122,11 +122,11 @@ shapes = (
 ref = a.sc;
 },
 {
-pos = (221,46);
+pos = (223,46);
 ref = breve.sc;
 },
 {
-pos = (253,177);
+pos = (255,177);
 ref = acutecomb.sc;
 }
 );
@@ -170,11 +170,11 @@ shapes = (
 ref = a.sc;
 },
 {
-pos = (283,46);
+pos = (285,46);
 ref = breve.sc;
 },
 {
-pos = (285,194);
+pos = (287,194);
 ref = acutecomb.sc;
 }
 );
@@ -203,11 +203,11 @@ shapes = (
 ref = a.sc;
 },
 {
-pos = (228,46);
+pos = (230,46);
 ref = breve.sc;
 },
 {
-pos = (252,188);
+pos = (255,188);
 ref = acutecomb.sc;
 }
 );
@@ -236,11 +236,11 @@ shapes = (
 ref = a.sc;
 },
 {
-pos = (237,46);
+pos = (238,46);
 ref = breve.sc;
 },
 {
-pos = (261,187);
+pos = (263,187);
 ref = acutecomb.sc;
 }
 );

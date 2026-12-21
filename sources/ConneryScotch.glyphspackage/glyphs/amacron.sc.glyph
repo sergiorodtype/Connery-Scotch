@@ -62,7 +62,7 @@ shapes = (
 ref = a.sc;
 },
 {
-pos = (253,46);
+pos = (257,46);
 ref = macron.sc;
 }
 );
@@ -102,7 +102,7 @@ shapes = (
 ref = a.sc;
 },
 {
-pos = (215,46);
+pos = (217,46);
 ref = macron.sc;
 }
 );
@@ -142,7 +142,7 @@ shapes = (
 ref = a.sc;
 },
 {
-pos = (262,46);
+pos = (264,46);
 ref = macron.sc;
 }
 );
@@ -171,7 +171,7 @@ shapes = (
 ref = a.sc;
 },
 {
-pos = (225,46);
+pos = (227,46);
 ref = macron.sc;
 }
 );
@@ -200,7 +200,7 @@ shapes = (
 ref = a.sc;
 },
 {
-pos = (234,46);
+pos = (235,46);
 ref = macron.sc;
 }
 );

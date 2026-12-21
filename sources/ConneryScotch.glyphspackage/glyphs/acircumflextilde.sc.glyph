@@ -62,7 +62,7 @@ shapes = (
 ref = a.sc;
 },
 {
-pos = (241,46);
+pos = (245,46);
 ref = circumflexc_tilde.sc;
 }
 );
@@ -102,7 +102,7 @@ shapes = (
 ref = a.sc;
 },
 {
-pos = (206,46);
+pos = (208,46);
 ref = circumflexc_tilde.sc;
 }
 );
@@ -142,7 +142,7 @@ shapes = (
 ref = a.sc;
 },
 {
-pos = (251,46);
+pos = (253,46);
 ref = circumflexc_tilde.sc;
 }
 );
@@ -171,7 +171,7 @@ shapes = (
 ref = a.sc;
 },
 {
-pos = (209,46);
+pos = (211,46);
 ref = circumflexc_tilde.sc;
 }
 );
@@ -200,7 +200,7 @@ shapes = (
 ref = a.sc;
 },
 {
-pos = (218,46);
+pos = (219,46);
 ref = circumflexc_tilde.sc;
 }
 );

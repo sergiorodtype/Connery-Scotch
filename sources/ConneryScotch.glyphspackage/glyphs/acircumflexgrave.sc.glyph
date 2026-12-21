@@ -62,7 +62,7 @@ shapes = (
 ref = a.sc;
 },
 {
-pos = (241,46);
+pos = (245,46);
 ref = circumflex_grave.sc;
 }
 );
@@ -102,7 +102,7 @@ shapes = (
 ref = a.sc;
 },
 {
-pos = (212,46);
+pos = (214,46);
 ref = circumflex_grave.sc;
 }
 );
@@ -142,7 +142,7 @@ shapes = (
 ref = a.sc;
 },
 {
-pos = (250,46);
+pos = (252,46);
 ref = circumflex_grave.sc;
 }
 );
@@ -171,7 +171,7 @@ shapes = (
 ref = a.sc;
 },
 {
-pos = (208,46);
+pos = (210,46);
 ref = circumflex_grave.sc;
 }
 );
@@ -200,7 +200,7 @@ shapes = (
 ref = a.sc;
 },
 {
-pos = (217,46);
+pos = (218,46);
 ref = circumflex_grave.sc;
 }
 );

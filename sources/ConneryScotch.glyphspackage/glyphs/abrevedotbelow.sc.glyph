@@ -78,7 +78,7 @@ pos = (239,0);
 ref = dotbelow.sc;
 },
 {
-pos = (274,46);
+pos = (278,46);
 ref = breve.sc;
 }
 );
@@ -126,7 +126,7 @@ pos = (252,0);
 ref = dotbelow.sc;
 },
 {
-pos = (221,46);
+pos = (223,46);
 ref = breve.sc;
 }
 );
@@ -174,7 +174,7 @@ pos = (239,0);
 ref = dotbelow.sc;
 },
 {
-pos = (283,46);
+pos = (285,46);
 ref = breve.sc;
 }
 );
@@ -207,7 +207,7 @@ pos = (246,0);
 ref = dotbelow.sc;
 },
 {
-pos = (228,46);
+pos = (230,46);
 ref = breve.sc;
 }
 );
@@ -240,7 +240,7 @@ pos = (253,0);
 ref = dotbelow.sc;
 },
 {
-pos = (237,46);
+pos = (238,46);
 ref = breve.sc;
 }
 );

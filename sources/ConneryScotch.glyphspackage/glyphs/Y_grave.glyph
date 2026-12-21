@@ -142,7 +142,7 @@ shapes = (
 ref = Y;
 },
 {
-pos = (277,194);
+pos = (288,194);
 ref = gravecomb;
 }
 );
@@ -162,7 +162,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 718;
+width = 739;
 },
 {
 layerId = "04CA16E4-B033-4EBE-9215-5C79DEB94EA3";

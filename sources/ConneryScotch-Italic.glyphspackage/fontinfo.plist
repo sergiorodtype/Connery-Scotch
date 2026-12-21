@@ -1303,7 +1303,7 @@ GSSlanterRotate = 0;
 },
 {
 axesValues = (
-78,
+84,
 10
 );
 customParameters = (
@@ -1420,7 +1420,7 @@ GSSlanterRotate = 0;
 },
 {
 axesValues = (
-205,
+190,
 10
 );
 customParameters = (
@@ -1600,7 +1600,7 @@ Location = 300;
 },
 {
 Axis = "Optical size";
-Location = 100;
+Location = 96;
 }
 );
 }
@@ -1656,7 +1656,7 @@ GSSlanterRotate = 0;
 },
 {
 axesValues = (
-78,
+84,
 100
 );
 customParameters = (
@@ -1718,7 +1718,7 @@ Location = 400;
 },
 {
 Axis = "Optical size";
-Location = 100;
+Location = 96;
 }
 );
 }
@@ -1773,7 +1773,7 @@ GSSlanterRotate = 0;
 },
 {
 axesValues = (
-205,
+190,
 100
 );
 customParameters = (
@@ -1835,7 +1835,7 @@ Location = 900;
 },
 {
 Axis = "Optical size";
-Location = 100;
+Location = 96;
 }
 );
 }
@@ -1941,6 +1941,10 @@ value = (
 {
 Axis = Weight;
 Location = 300;
+},
+{
+Axis = "Optical size";
+Location = 10;
 }
 );
 }
@@ -1991,11 +1995,11 @@ value = "Connery Scotch Text Light Italic";
 );
 }
 );
-weightClass = 200;
+weightClass = 300;
 },
 {
 axesValues = (
-69,
+68,
 10
 );
 customParameters = (
@@ -2009,13 +2013,17 @@ value = (
 {
 Axis = Weight;
 Location = 350;
+},
+{
+Axis = "Optical size";
+Location = 10;
 }
 );
 }
 );
 instanceInterpolations = {
-"46DCCA9C-8ACC-4B7E-AA11-BF84ACA4CBBA" = 0.40909;
-m005 = 0.59091;
+"46DCCA9C-8ACC-4B7E-AA11-BF84ACA4CBBA" = 0.45455;
+m005 = 0.54545;
 };
 name = "Book Italic";
 properties = (
@@ -2060,11 +2068,11 @@ value = "Connery Scotch Text Book Italic";
 );
 }
 );
-weightClass = 300;
+weightClass = 350;
 },
 {
 axesValues = (
-78,
+84,
 10
 );
 customParameters = (
@@ -2078,12 +2086,17 @@ value = (
 {
 Axis = Weight;
 Location = 400;
+},
+{
+Axis = "Optical size";
+Location = 10;
 }
 );
 }
 );
 instanceInterpolations = {
-m005 = 1;
+"59504889-CB00-402A-85FD-B384B1F06D0E" = 0.05357;
+m005 = 0.94643;
 };
 name = Italic;
 properties = (
@@ -2131,7 +2144,7 @@ value = "Connery Scotch Text Italic";
 },
 {
 axesValues = (
-107,
+103,
 10
 );
 customParameters = (
@@ -2145,13 +2158,17 @@ value = (
 {
 Axis = Weight;
 Location = 600;
+},
+{
+Axis = "Optical size";
+Location = 10;
 }
 );
 }
 );
 instanceInterpolations = {
-"59504889-CB00-402A-85FD-B384B1F06D0E" = 0.22835;
-m005 = 0.77165;
+"59504889-CB00-402A-85FD-B384B1F06D0E" = 0.22321;
+m005 = 0.77679;
 };
 name = "Semibold Italic";
 properties = (
@@ -2200,7 +2217,7 @@ weightClass = 600;
 },
 {
 axesValues = (
-130,
+124,
 10
 );
 customParameters = (
@@ -2214,13 +2231,17 @@ value = (
 {
 Axis = Weight;
 Location = 700;
+},
+{
+Axis = "Optical size";
+Location = 10;
 }
 );
 }
 );
 instanceInterpolations = {
-"59504889-CB00-402A-85FD-B384B1F06D0E" = 0.40945;
-m005 = 0.59055;
+"59504889-CB00-402A-85FD-B384B1F06D0E" = 0.41071;
+m005 = 0.58929;
 };
 isBold = 1;
 name = "Bold Italic";
@@ -2270,7 +2291,7 @@ weightClass = 700;
 },
 {
 axesValues = (
-156,
+147,
 10
 );
 customParameters = (
@@ -2284,13 +2305,17 @@ value = (
 {
 Axis = Weight;
 Location = 800;
+},
+{
+Axis = "Optical size";
+Location = 10;
 }
 );
 }
 );
 instanceInterpolations = {
-"59504889-CB00-402A-85FD-B384B1F06D0E" = 0.61417;
-m005 = 0.38583;
+"59504889-CB00-402A-85FD-B384B1F06D0E" = 0.61607;
+m005 = 0.38393;
 };
 name = "Extrabold Italic";
 properties = (
@@ -2339,7 +2364,7 @@ weightClass = 800;
 },
 {
 axesValues = (
-182,
+169,
 10
 );
 customParameters = (
@@ -2353,13 +2378,17 @@ value = (
 {
 Axis = Weight;
 Location = 850;
+},
+{
+Axis = "Optical size";
+Location = 10;
 }
 );
 }
 );
 instanceInterpolations = {
-"59504889-CB00-402A-85FD-B384B1F06D0E" = 0.8189;
-m005 = 0.1811;
+"59504889-CB00-402A-85FD-B384B1F06D0E" = 0.8125;
+m005 = 0.1875;
 };
 name = "Heavy Italic";
 properties = (
@@ -2408,7 +2437,7 @@ weightClass = 850;
 },
 {
 axesValues = (
-205,
+190,
 10
 );
 customParameters = (
@@ -2422,6 +2451,10 @@ value = (
 {
 Axis = Weight;
 Location = 900;
+},
+{
+Axis = "Optical size";
+Location = 10;
 }
 );
 }
@@ -2490,6 +2523,10 @@ value = (
 {
 Axis = Weight;
 Location = 300;
+},
+{
+Axis = "Optical size";
+Location = 96;
 }
 );
 }
@@ -2540,11 +2577,11 @@ value = "Connery Scotch Display Light Italic";
 );
 }
 );
-weightClass = 200;
+weightClass = 300;
 },
 {
 axesValues = (
-69,
+68,
 100
 );
 customParameters = (
@@ -2558,13 +2595,17 @@ value = (
 {
 Axis = Weight;
 Location = 350;
+},
+{
+Axis = "Optical size";
+Location = 96;
 }
 );
 }
 );
 instanceInterpolations = {
-m004 = 0.40909;
-master01 = 0.59091;
+m004 = 0.45455;
+master01 = 0.54545;
 };
 name = "Book Italic";
 properties = (
@@ -2609,11 +2650,11 @@ value = "Connery Scotch Display Book Italic";
 );
 }
 );
-weightClass = 300;
+weightClass = 350;
 },
 {
 axesValues = (
-78,
+84,
 100
 );
 customParameters = (
@@ -2627,12 +2668,17 @@ value = (
 {
 Axis = Weight;
 Location = 400;
+},
+{
+Axis = "Optical size";
+Location = 96;
 }
 );
 }
 );
 instanceInterpolations = {
-master01 = 1;
+m006 = 0.05357;
+master01 = 0.94643;
 };
 name = Italic;
 properties = (
@@ -2680,7 +2726,7 @@ value = "Connery Scotch Display Italic";
 },
 {
 axesValues = (
-107,
+103,
 100
 );
 customParameters = (
@@ -2694,13 +2740,17 @@ value = (
 {
 Axis = Weight;
 Location = 600;
+},
+{
+Axis = "Optical size";
+Location = 96;
 }
 );
 }
 );
 instanceInterpolations = {
-m006 = 0.22835;
-master01 = 0.77165;
+m006 = 0.22321;
+master01 = 0.77679;
 };
 name = "Semibold Italic";
 properties = (
@@ -2749,7 +2799,7 @@ weightClass = 600;
 },
 {
 axesValues = (
-130,
+124,
 100
 );
 customParameters = (
@@ -2763,13 +2813,17 @@ value = (
 {
 Axis = Weight;
 Location = 700;
+},
+{
+Axis = "Optical size";
+Location = 96;
 }
 );
 }
 );
 instanceInterpolations = {
-m006 = 0.40945;
-master01 = 0.59055;
+m006 = 0.41071;
+master01 = 0.58929;
 };
 isBold = 1;
 isItalic = 1;
@@ -2820,7 +2874,7 @@ weightClass = 700;
 },
 {
 axesValues = (
-156,
+147,
 100
 );
 customParameters = (
@@ -2834,13 +2888,17 @@ value = (
 {
 Axis = Weight;
 Location = 800;
+},
+{
+Axis = "Optical size";
+Location = 96;
 }
 );
 }
 );
 instanceInterpolations = {
-m006 = 0.61417;
-master01 = 0.38583;
+m006 = 0.61607;
+master01 = 0.38393;
 };
 name = "Extrabold Italic";
 properties = (
@@ -2889,7 +2947,7 @@ weightClass = 800;
 },
 {
 axesValues = (
-182,
+169,
 100
 );
 customParameters = (
@@ -2903,13 +2961,17 @@ value = (
 {
 Axis = Weight;
 Location = 850;
+},
+{
+Axis = "Optical size";
+Location = 96;
 }
 );
 }
 );
 instanceInterpolations = {
-m006 = 0.8189;
-master01 = 0.1811;
+m006 = 0.8125;
+master01 = 0.1875;
 };
 name = "Heavy Italic";
 properties = (
@@ -2958,7 +3020,7 @@ weightClass = 850;
 },
 {
 axesValues = (
-205,
+190,
 100
 );
 customParameters = (
@@ -2972,6 +3034,10 @@ value = (
 {
 Axis = Weight;
 Location = 900;
+},
+{
+Axis = "Optical size";
+Location = 96;
 }
 );
 }
@@ -3047,9 +3113,6 @@ kerningLTR = {
 a.smcp = 20;
 b.smcp = -10;
 };
-"@MMK_L_A.sc" = {
-"@MMK_R_A.sc" = 19;
-};
 "@MMK_L_B" = {
 "@MMK_R_A" = -5;
 "@MMK_R_V" = -21;
@@ -3070,9 +3133,6 @@ a.smcp = -13;
 "@MMK_L_E" = {
 "@MMK_R_H" = 0;
 "@MMK_R_j.smcp" = -6;
-};
-"@MMK_L_E.sc" = {
-"@MMK_R_H.sc" = 0;
 };
 "@MMK_L_F" = {
 "@MMK_R_A" = -79;
@@ -3290,7 +3350,6 @@ b.smcp = -10;
 "@MMK_R_o.smcp" = -68;
 "@MMK_R_period" = -84;
 "@MMK_R_quotedblleft" = 20;
-"@MMK_R_r" = -61;
 "@MMK_R_s.smcp" = -40;
 "@MMK_R_t.smcp" = -23;
 "@MMK_R_u.smcp" = -10;
@@ -3299,9 +3358,6 @@ b.smcp = -10;
 "@MMK_R_y.smcp" = -10;
 a.smcp = -120;
 b.smcp = -28;
-};
-"@MMK_L_V.sc" = {
-"@MMK_R_V.sc" = 20;
 };
 "@MMK_L_X" = {
 "@MMK_R_A" = -8;
@@ -3347,9 +3403,7 @@ b.smcp = -11;
 "@MMK_R_y" = -5;
 };
 "@MMK_L_a.smcp" = {
-"@MMK_R_O.smcp" = -30;
 "@MMK_R_a.smcp" = 19;
-"@MMK_R_f.smcp" = -4;
 "@MMK_R_o.smcp" = -25;
 "@MMK_R_s.smcp" = -10;
 "@MMK_R_t.smcp" = -55;
@@ -3436,7 +3490,6 @@ f = -15;
 "@MMK_R_o" = -42;
 "@MMK_R_parenright" = 35;
 "@MMK_R_period" = -10;
-"@MMK_R_q" = -60;
 "@MMK_R_ring" = 20;
 "@MMK_R_s" = -27;
 "@MMK_R_t" = -24;
@@ -3492,7 +3545,6 @@ a.smcp = -70;
 "@MMK_R_a.smcp" = -20;
 "@MMK_R_h.smcp" = -17;
 "@MMK_R_j.smcp" = -21;
-"@MMK_R_m.smcp" = -20;
 "@MMK_R_o.smcp" = -3;
 "@MMK_R_v.smcp" = -28;
 a.smcp = -10;
@@ -3581,9 +3633,6 @@ a.smcp = -19;
 "@MMK_L_lcaron" = {
 "@MMK_R_h" = 40;
 };
-"@MMK_L_m.smcp" = {
-"@MMK_R_o.smcp" = -10;
-};
 "@MMK_L_n" = {
 "@MMK_R_a" = -20;
 "@MMK_R_g" = -19;
@@ -3657,9 +3706,6 @@ a.smcp = -43;
 "@MMK_R_one.numr" = 5;
 "@MMK_R_seven.numr" = -6;
 };
-"@MMK_L_onesuperior" = {
-"@MMK_R_onesuperior" = 6;
-};
 "@MMK_L_p.smcp" = {
 "@MMK_R_a.smcp" = -35;
 "@MMK_R_h.smcp" = -8;
@@ -3669,10 +3715,8 @@ a.smcp = -46;
 };
 "@MMK_L_parenleft" = {
 "@MMK_R_b" = 10;
-"@MMK_R_d" = -20;
 "@MMK_R_h" = 27;
 "@MMK_R_j" = 40;
-"@MMK_R_k" = 21;
 "@MMK_R_l" = 30;
 "@MMK_R_o" = -18;
 "@MMK_R_s" = 0;
@@ -3826,7 +3870,6 @@ f_f = -25;
 };
 "@MMK_L_u.smcp" = {
 "@MMK_R_a.smcp" = -30;
-"@MMK_R_f.smcp" = -10;
 "@MMK_R_v.smcp" = 10;
 a.smcp = -27;
 };
@@ -3848,7 +3891,6 @@ a.smcp = -27;
 ytilde = 20;
 };
 "@MMK_L_v.smcp" = {
-"@MMK_R_O.smcp" = -32;
 "@MMK_R_a.smcp" = -116;
 "@MMK_R_h.smcp" = -15;
 "@MMK_R_j.smcp" = -69;
@@ -3879,7 +3921,6 @@ b.smcp = -10;
 "@MMK_R_f" = 16;
 "@MMK_R_i" = -4;
 "@MMK_R_j" = -7;
-"@MMK_R_k" = -30;
 "@MMK_R_m" = -13;
 "@MMK_R_period" = -43;
 "@MMK_R_s" = -4;
@@ -4015,15 +4056,11 @@ a.smcp = -10;
 "@MMK_R_j" = 30;
 "@MMK_R_j.smcp" = -6;
 };
-"@MMK_L_E.sc" = {
-"@MMK_R_H.sc" = 0;
-};
 "@MMK_L_F" = {
 "@MMK_R_A" = -75;
 "@MMK_R_O" = -2;
 "@MMK_R_V" = 14;
 "@MMK_R_a" = -29;
-"@MMK_R_d" = -40;
 "@MMK_R_g" = -60;
 "@MMK_R_h.smcp" = -14;
 "@MMK_R_j.smcp" = -45;
@@ -4236,7 +4273,6 @@ b.smcp = -10;
 "@MMK_R_o.smcp" = -62;
 "@MMK_R_period" = -84;
 "@MMK_R_quotedblleft" = 20;
-"@MMK_R_r" = -61;
 "@MMK_R_s.smcp" = -38;
 "@MMK_R_t.smcp" = -22;
 "@MMK_R_u.smcp" = -10;
@@ -4245,9 +4281,6 @@ b.smcp = -10;
 "@MMK_R_y.smcp" = -8;
 a.smcp = -99;
 b.smcp = -23;
-};
-"@MMK_L_V.sc" = {
-"@MMK_R_V.sc" = 20;
 };
 "@MMK_L_X" = {
 "@MMK_R_A" = -11;
@@ -4296,7 +4329,6 @@ b.smcp = -10;
 "@MMK_R_y" = -11;
 };
 "@MMK_L_a.smcp" = {
-"@MMK_R_O.smcp" = -26;
 "@MMK_R_o.smcp" = -21;
 "@MMK_R_s.smcp" = -2;
 "@MMK_R_t.smcp" = -28;
@@ -4306,7 +4338,6 @@ b.smcp = -10;
 "@MMK_R_a" = -19;
 "@MMK_R_g" = -28;
 "@MMK_R_h" = 20;
-"@MMK_R_k" = 0;
 "@MMK_R_l" = -19;
 "@MMK_R_m" = -10;
 "@MMK_R_o" = -19;
@@ -4378,7 +4409,6 @@ a.smcp = 4;
 "@MMK_R_h" = 29;
 "@MMK_R_i" = -11;
 "@MMK_R_j" = 0;
-"@MMK_R_k" = 29;
 "@MMK_R_l" = 23;
 "@MMK_R_m" = -10;
 "@MMK_R_o" = -30;
@@ -4439,7 +4469,6 @@ a.smcp = -66;
 "@MMK_R_a.smcp" = -13;
 "@MMK_R_h.smcp" = -20;
 "@MMK_R_j.smcp" = -21;
-"@MMK_R_m.smcp" = -20;
 "@MMK_R_o.smcp" = -8;
 "@MMK_R_v.smcp" = -31;
 a.smcp = -14;
@@ -4484,7 +4513,6 @@ a.smcp = -10;
 "@MMK_R_f" = 20;
 "@MMK_R_h" = -17;
 "@MMK_R_j" = 11;
-"@MMK_R_k" = -4;
 "@MMK_R_l" = -17;
 "@MMK_R_o" = -13;
 "@MMK_R_s" = -10;
@@ -4532,9 +4560,6 @@ a.smcp = -16;
 };
 "@MMK_L_lcaron" = {
 "@MMK_R_h" = 36;
-};
-"@MMK_L_m.smcp" = {
-"@MMK_R_o.smcp" = -6;
 };
 "@MMK_L_n" = {
 "@MMK_R_a" = -20;
@@ -4611,11 +4636,7 @@ a.smcp = -45;
 "@MMK_L_one.tf" = {
 "@MMK_R_two" = 0;
 };
-"@MMK_L_onesuperior" = {
-"@MMK_R_onesuperior" = 6;
-};
 "@MMK_L_p" = {
-"@MMK_R_k" = -3;
 "@MMK_R_o" = -24;
 };
 "@MMK_L_p.smcp" = {
@@ -4628,10 +4649,8 @@ a.smcp = -37;
 "@MMK_L_parenleft" = {
 "@MMK_R_J" = -28;
 "@MMK_R_b" = 16;
-"@MMK_R_d" = -20;
 "@MMK_R_h" = 0;
 "@MMK_R_j" = 45;
-"@MMK_R_k" = 23;
 "@MMK_R_l" = 30;
 "@MMK_R_parenright" = 0;
 "@MMK_R_s" = 0;
@@ -4649,7 +4668,6 @@ a.smcp = -37;
 "@MMK_R_m" = -8;
 "@MMK_R_o" = -21;
 "@MMK_R_parenright" = 38;
-"@MMK_R_r" = 8;
 "@MMK_R_slash" = 20;
 "@MMK_R_t" = -11;
 "@MMK_R_v" = 3;
@@ -4790,7 +4808,6 @@ f_f = -19;
 };
 "@MMK_L_u.smcp" = {
 "@MMK_R_a.smcp" = -28;
-"@MMK_R_f.smcp" = -10;
 "@MMK_R_period" = -30;
 "@MMK_R_v.smcp" = 10;
 a.smcp = -20;
@@ -4799,7 +4816,6 @@ a.smcp = -20;
 "@MMK_R_a" = -2;
 "@MMK_R_f" = -13;
 "@MMK_R_g" = -25;
-"@MMK_R_k" = 0;
 "@MMK_R_l" = -6;
 "@MMK_R_o" = -19;
 "@MMK_R_period" = -71;
@@ -4810,7 +4826,6 @@ a.smcp = -20;
 ytilde = 20;
 };
 "@MMK_L_v.smcp" = {
-"@MMK_R_O.smcp" = -30;
 "@MMK_R_a.smcp" = -106;
 "@MMK_R_h.smcp" = -15;
 "@MMK_R_j.smcp" = -68;
@@ -4824,7 +4839,6 @@ a.smcp = -83;
 "@MMK_R_a" = -35;
 "@MMK_R_i" = -4;
 "@MMK_R_j" = 16;
-"@MMK_R_k" = -6;
 "@MMK_R_l" = -7;
 "@MMK_R_o" = -47;
 "@MMK_R_period" = -30;
@@ -4844,7 +4858,6 @@ b.smcp = -10;
 "@MMK_R_a" = -28;
 "@MMK_R_f" = 20;
 "@MMK_R_i" = 1;
-"@MMK_R_k" = -30;
 "@MMK_R_m" = -10;
 "@MMK_R_period" = -39;
 "@MMK_R_s" = -2;
@@ -4883,7 +4896,6 @@ a.smcp = -54;
 "@MMK_R_fraction" = 46;
 };
 a.smcp = {
-"@MMK_R_f.smcp" = 0;
 "@MMK_R_j.smcp" = -7;
 "@MMK_R_n.smcp" = -21;
 "@MMK_R_o.smcp" = -51;
@@ -4971,9 +4983,6 @@ a.smcp = -2;
 "@MMK_L_E" = {
 "@MMK_R_H" = 0;
 "@MMK_R_j.smcp" = -2;
-};
-"@MMK_L_E.sc" = {
-"@MMK_R_H.sc" = 0;
 };
 "@MMK_L_F" = {
 "@MMK_R_A" = -67;
@@ -5191,7 +5200,6 @@ b.smcp = -10;
 "@MMK_R_o.smcp" = -50;
 "@MMK_R_period" = -84;
 "@MMK_R_quotedblleft" = 20;
-"@MMK_R_r" = -61;
 "@MMK_R_s.smcp" = -32;
 "@MMK_R_t.smcp" = -21;
 "@MMK_R_u.smcp" = -10;
@@ -5200,9 +5208,6 @@ b.smcp = -10;
 "@MMK_R_y.smcp" = -1;
 a.smcp = -57;
 b.smcp = -10;
-};
-"@MMK_L_V.sc" = {
-"@MMK_R_V.sc" = 20;
 };
 "@MMK_L_X" = {
 "@MMK_R_A" = -11;
@@ -5250,7 +5255,6 @@ b.smcp = -5;
 "@MMK_R_y" = -12;
 };
 "@MMK_L_a.smcp" = {
-"@MMK_R_O.smcp" = -11;
 "@MMK_R_o.smcp" = -31;
 "@MMK_R_t.smcp" = -62;
 "@MMK_R_v.smcp" = -89;
@@ -5286,16 +5290,6 @@ b.smcp = -10;
 };
 "@MMK_L_d" = {
 "@MMK_R_h" = 10;
-};
-"@MMK_L_dcaron" = {
-"@MMK_R_b" = 70;
-"@MMK_R_h" = 40;
-"@MMK_R_i" = 20;
-"@MMK_R_k" = 40;
-"@MMK_R_l" = 60;
-"@MMK_R_p" = 30;
-"@MMK_R_parenright" = 51;
-itilde = 10;
 };
 "@MMK_L_e" = {
 "@MMK_R_a" = -3;
@@ -5333,7 +5327,6 @@ a.smcp = 11;
 "@MMK_R_h" = 83;
 "@MMK_R_i" = 1;
 "@MMK_R_j" = 12;
-"@MMK_R_k" = 44;
 "@MMK_R_l" = 74;
 "@MMK_R_m" = -1;
 "@MMK_R_o" = -20;
@@ -5397,7 +5390,6 @@ a.smcp = -59;
 "@MMK_R_a.smcp" = -1;
 "@MMK_R_h.smcp" = -20;
 "@MMK_R_j.smcp" = -20;
-"@MMK_R_m.smcp" = -20;
 "@MMK_R_o.smcp" = -21;
 "@MMK_R_v.smcp" = -42;
 a.smcp = -20;
@@ -5492,14 +5484,10 @@ a.smcp = 10;
 "@MMK_R_b" = 50;
 "@MMK_R_h" = 34;
 "@MMK_R_i" = 20;
-"@MMK_R_k" = 60;
 "@MMK_R_l" = 60;
 "@MMK_R_lslash" = 90;
 "@MMK_R_parenright" = 90;
 itilde = 10;
-};
-"@MMK_L_m.smcp" = {
-"@MMK_R_o.smcp" = -5;
 };
 "@MMK_L_n" = {
 "@MMK_R_a" = -20;
@@ -5568,9 +5556,6 @@ a.smcp = -39;
 "@MMK_R_one.numr" = 5;
 "@MMK_R_seven.numr" = -6;
 };
-"@MMK_L_onesuperior" = {
-"@MMK_R_onesuperior" = 6;
-};
 "@MMK_L_p" = {
 "@MMK_R_o" = 0;
 };
@@ -5583,10 +5568,8 @@ a.smcp = -40;
 };
 "@MMK_L_parenleft" = {
 "@MMK_R_b" = 30;
-"@MMK_R_d" = -23;
 "@MMK_R_h" = 50;
 "@MMK_R_j" = 80;
-"@MMK_R_k" = 31;
 "@MMK_R_l" = 30;
 "@MMK_R_o" = -23;
 "@MMK_R_s" = 0;
@@ -5728,7 +5711,6 @@ f_f = -11;
 };
 "@MMK_L_u.smcp" = {
 "@MMK_R_a.smcp" = -24;
-"@MMK_R_f.smcp" = -2;
 "@MMK_R_v.smcp" = 4;
 a.smcp = -11;
 };
@@ -5736,7 +5718,6 @@ a.smcp = -11;
 "@MMK_R_a" = -7;
 "@MMK_R_f" = -30;
 "@MMK_R_g" = -20;
-"@MMK_R_k" = -20;
 "@MMK_R_l" = -10;
 "@MMK_R_o" = -17;
 "@MMK_R_period" = -78;
@@ -5747,7 +5728,6 @@ a.smcp = -11;
 ytilde = 20;
 };
 "@MMK_L_v.smcp" = {
-"@MMK_R_O.smcp" = -24;
 "@MMK_R_a.smcp" = -98;
 "@MMK_R_h.smcp" = -12;
 "@MMK_R_j.smcp" = -57;
@@ -5778,7 +5758,6 @@ a.smcp = -7;
 "@MMK_R_f" = 36;
 "@MMK_R_i" = 20;
 "@MMK_R_j" = 60;
-"@MMK_R_k" = -30;
 "@MMK_R_m" = -2;
 "@MMK_R_period" = -15;
 "@MMK_R_s" = 5;
@@ -5818,7 +5797,6 @@ a.smcp = -65;
 "@MMK_R_fraction" = 37;
 };
 a.smcp = {
-"@MMK_R_f.smcp" = -10;
 "@MMK_R_i.smcp" = 10;
 "@MMK_R_j.smcp" = -8;
 "@MMK_R_n.smcp" = -20;
@@ -5885,9 +5863,6 @@ m004 = {
 a.smcp = 20;
 b.smcp = -10;
 };
-"@MMK_L_A.sc" = {
-"@MMK_R_A.sc" = 19;
-};
 "@MMK_L_B" = {
 "@MMK_R_A" = -5;
 "@MMK_R_V" = -21;
@@ -5908,9 +5883,6 @@ a.smcp = -13;
 "@MMK_L_E" = {
 "@MMK_R_H" = 0;
 "@MMK_R_j.smcp" = -6;
-};
-"@MMK_L_E.sc" = {
-"@MMK_R_H.sc" = 0;
 };
 "@MMK_L_F" = {
 "@MMK_R_A" = -79;
@@ -6126,7 +6098,6 @@ b.smcp = -10;
 "@MMK_R_o.smcp" = -68;
 "@MMK_R_period" = -84;
 "@MMK_R_quotedblleft" = 20;
-"@MMK_R_r" = -61;
 "@MMK_R_s.smcp" = -40;
 "@MMK_R_t.smcp" = -23;
 "@MMK_R_u.smcp" = -10;
@@ -6135,9 +6106,6 @@ b.smcp = -10;
 "@MMK_R_y.smcp" = -10;
 a.smcp = -120;
 b.smcp = -28;
-};
-"@MMK_L_V.sc" = {
-"@MMK_R_V.sc" = 20;
 };
 "@MMK_L_X" = {
 "@MMK_R_A" = -8;
@@ -6183,9 +6151,7 @@ b.smcp = -11;
 "@MMK_R_y" = -5;
 };
 "@MMK_L_a.smcp" = {
-"@MMK_R_O.smcp" = -30;
 "@MMK_R_a.smcp" = 19;
-"@MMK_R_f.smcp" = -4;
 "@MMK_R_o.smcp" = -25;
 "@MMK_R_s.smcp" = -10;
 "@MMK_R_t.smcp" = -55;
@@ -6272,7 +6238,6 @@ f = -5;
 "@MMK_R_o" = -42;
 "@MMK_R_parenright" = 35;
 "@MMK_R_period" = -10;
-"@MMK_R_q" = -60;
 "@MMK_R_ring" = 20;
 "@MMK_R_s" = -27;
 "@MMK_R_t" = -24;
@@ -6328,7 +6293,6 @@ a.smcp = -70;
 "@MMK_R_a.smcp" = -20;
 "@MMK_R_h.smcp" = -17;
 "@MMK_R_j.smcp" = -21;
-"@MMK_R_m.smcp" = -20;
 "@MMK_R_o.smcp" = -3;
 "@MMK_R_v.smcp" = -28;
 a.smcp = -10;
@@ -6417,9 +6381,6 @@ a.smcp = -19;
 "@MMK_L_lcaron" = {
 "@MMK_R_h" = 40;
 };
-"@MMK_L_m.smcp" = {
-"@MMK_R_o.smcp" = -10;
-};
 "@MMK_L_n" = {
 "@MMK_R_a" = -20;
 "@MMK_R_g" = -19;
@@ -6493,9 +6454,6 @@ a.smcp = -43;
 "@MMK_R_one.numr" = 5;
 "@MMK_R_seven.numr" = -6;
 };
-"@MMK_L_onesuperior" = {
-"@MMK_R_onesuperior" = 6;
-};
 "@MMK_L_p.smcp" = {
 "@MMK_R_a.smcp" = -35;
 "@MMK_R_h.smcp" = -8;
@@ -6505,10 +6463,8 @@ a.smcp = -36;
 };
 "@MMK_L_parenleft" = {
 "@MMK_R_b" = 10;
-"@MMK_R_d" = -20;
 "@MMK_R_h" = 27;
 "@MMK_R_j" = 40;
-"@MMK_R_k" = 21;
 "@MMK_R_l" = 30;
 "@MMK_R_o" = -18;
 "@MMK_R_s" = 0;
@@ -6662,7 +6618,6 @@ f_f = -25;
 };
 "@MMK_L_u.smcp" = {
 "@MMK_R_a.smcp" = -30;
-"@MMK_R_f.smcp" = -10;
 "@MMK_R_v.smcp" = 10;
 a.smcp = -27;
 };
@@ -6684,7 +6639,6 @@ a.smcp = -27;
 ytilde = 20;
 };
 "@MMK_L_v.smcp" = {
-"@MMK_R_O.smcp" = -32;
 "@MMK_R_a.smcp" = -116;
 "@MMK_R_h.smcp" = -15;
 "@MMK_R_j.smcp" = -69;
@@ -6715,7 +6669,6 @@ b.smcp = -10;
 "@MMK_R_f" = 16;
 "@MMK_R_i" = -4;
 "@MMK_R_j" = -7;
-"@MMK_R_k" = -30;
 "@MMK_R_m" = -13;
 "@MMK_R_period" = -43;
 "@MMK_R_s" = -4;
@@ -6847,15 +6800,11 @@ a.smcp = -10;
 "@MMK_R_j" = 30;
 "@MMK_R_j.smcp" = -6;
 };
-"@MMK_L_E.sc" = {
-"@MMK_R_H.sc" = 0;
-};
 "@MMK_L_F" = {
 "@MMK_R_A" = -75;
 "@MMK_R_O" = -2;
 "@MMK_R_V" = 14;
 "@MMK_R_a" = -32;
-"@MMK_R_d" = -40;
 "@MMK_R_g" = -60;
 "@MMK_R_h.smcp" = -14;
 "@MMK_R_j.smcp" = -45;
@@ -7065,7 +7014,6 @@ b.smcp = -10;
 "@MMK_R_o.smcp" = -62;
 "@MMK_R_period" = -84;
 "@MMK_R_quotedblleft" = 20;
-"@MMK_R_r" = -61;
 "@MMK_R_s.smcp" = -38;
 "@MMK_R_t.smcp" = -22;
 "@MMK_R_u.smcp" = -10;
@@ -7074,9 +7022,6 @@ b.smcp = -10;
 "@MMK_R_y.smcp" = -8;
 a.smcp = -99;
 b.smcp = -23;
-};
-"@MMK_L_V.sc" = {
-"@MMK_R_V.sc" = 20;
 };
 "@MMK_L_X" = {
 "@MMK_R_A" = -11;
@@ -7125,7 +7070,6 @@ b.smcp = -10;
 "@MMK_R_y" = -11;
 };
 "@MMK_L_a.smcp" = {
-"@MMK_R_O.smcp" = -26;
 "@MMK_R_o.smcp" = -21;
 "@MMK_R_s.smcp" = -2;
 "@MMK_R_t.smcp" = -28;
@@ -7135,7 +7079,6 @@ b.smcp = -10;
 "@MMK_R_a" = -19;
 "@MMK_R_g" = -28;
 "@MMK_R_h" = 20;
-"@MMK_R_k" = 0;
 "@MMK_R_l" = -19;
 "@MMK_R_m" = -10;
 "@MMK_R_o" = -19;
@@ -7207,7 +7150,6 @@ a.smcp = 4;
 "@MMK_R_h" = 29;
 "@MMK_R_i" = -11;
 "@MMK_R_j" = 0;
-"@MMK_R_k" = 29;
 "@MMK_R_l" = 23;
 "@MMK_R_m" = -10;
 "@MMK_R_o" = -29;
@@ -7268,7 +7210,6 @@ a.smcp = -66;
 "@MMK_R_a.smcp" = -13;
 "@MMK_R_h.smcp" = -20;
 "@MMK_R_j.smcp" = -21;
-"@MMK_R_m.smcp" = -20;
 "@MMK_R_o.smcp" = -8;
 "@MMK_R_v.smcp" = -31;
 a.smcp = -14;
@@ -7313,7 +7254,6 @@ a.smcp = -10;
 "@MMK_R_f" = 20;
 "@MMK_R_h" = -6;
 "@MMK_R_j" = 11;
-"@MMK_R_k" = -4;
 "@MMK_R_l" = -23;
 "@MMK_R_o" = -13;
 "@MMK_R_s" = -10;
@@ -7361,9 +7301,6 @@ a.smcp = -16;
 };
 "@MMK_L_lcaron" = {
 "@MMK_R_h" = 36;
-};
-"@MMK_L_m.smcp" = {
-"@MMK_R_o.smcp" = -6;
 };
 "@MMK_L_n" = {
 "@MMK_R_a" = -20;
@@ -7441,11 +7378,7 @@ a.smcp = -45;
 "@MMK_L_one.tf" = {
 "@MMK_R_two" = 0;
 };
-"@MMK_L_onesuperior" = {
-"@MMK_R_onesuperior" = 6;
-};
 "@MMK_L_p" = {
-"@MMK_R_k" = -3;
 "@MMK_R_o" = -24;
 };
 "@MMK_L_p.smcp" = {
@@ -7458,10 +7391,8 @@ a.smcp = -37;
 "@MMK_L_parenleft" = {
 "@MMK_R_J" = -28;
 "@MMK_R_b" = 16;
-"@MMK_R_d" = -20;
 "@MMK_R_h" = 0;
 "@MMK_R_j" = 45;
-"@MMK_R_k" = 23;
 "@MMK_R_l" = 30;
 "@MMK_R_parenright" = 0;
 "@MMK_R_s" = 0;
@@ -7479,7 +7410,6 @@ a.smcp = -37;
 "@MMK_R_m" = -8;
 "@MMK_R_o" = -21;
 "@MMK_R_parenright" = 38;
-"@MMK_R_r" = 8;
 "@MMK_R_slash" = 20;
 "@MMK_R_t" = -11;
 "@MMK_R_v" = 3;
@@ -7620,7 +7550,6 @@ f_f = -19;
 };
 "@MMK_L_u.smcp" = {
 "@MMK_R_a.smcp" = -28;
-"@MMK_R_f.smcp" = -10;
 "@MMK_R_period" = -30;
 "@MMK_R_v.smcp" = 10;
 a.smcp = -20;
@@ -7629,7 +7558,6 @@ a.smcp = -20;
 "@MMK_R_a" = -2;
 "@MMK_R_f" = -13;
 "@MMK_R_g" = -25;
-"@MMK_R_k" = 0;
 "@MMK_R_l" = -6;
 "@MMK_R_o" = -19;
 "@MMK_R_period" = -71;
@@ -7640,7 +7568,6 @@ a.smcp = -20;
 ytilde = 20;
 };
 "@MMK_L_v.smcp" = {
-"@MMK_R_O.smcp" = -30;
 "@MMK_R_a.smcp" = -106;
 "@MMK_R_h.smcp" = -15;
 "@MMK_R_j.smcp" = -68;
@@ -7654,7 +7581,6 @@ a.smcp = -83;
 "@MMK_R_a" = -35;
 "@MMK_R_i" = -4;
 "@MMK_R_j" = 16;
-"@MMK_R_k" = -6;
 "@MMK_R_l" = -7;
 "@MMK_R_o" = -47;
 "@MMK_R_period" = -30;
@@ -7674,7 +7600,6 @@ b.smcp = -10;
 "@MMK_R_a" = -28;
 "@MMK_R_f" = 20;
 "@MMK_R_i" = 1;
-"@MMK_R_k" = -30;
 "@MMK_R_m" = -10;
 "@MMK_R_period" = -39;
 "@MMK_R_s" = -2;
@@ -7713,7 +7638,6 @@ a.smcp = -54;
 "@MMK_R_fraction" = 46;
 };
 a.smcp = {
-"@MMK_R_f.smcp" = 0;
 "@MMK_R_h.smcp" = 0;
 "@MMK_R_j.smcp" = -7;
 "@MMK_R_n.smcp" = -21;
@@ -7802,9 +7726,6 @@ a.smcp = -2;
 "@MMK_L_E" = {
 "@MMK_R_H" = 0;
 "@MMK_R_j.smcp" = -2;
-};
-"@MMK_L_E.sc" = {
-"@MMK_R_H.sc" = 0;
 };
 "@MMK_L_F" = {
 "@MMK_R_A" = -67;
@@ -8021,7 +7942,6 @@ b.smcp = -10;
 "@MMK_R_o.smcp" = -50;
 "@MMK_R_period" = -84;
 "@MMK_R_quotedblleft" = 20;
-"@MMK_R_r" = -61;
 "@MMK_R_s.smcp" = -32;
 "@MMK_R_t.smcp" = -21;
 "@MMK_R_u.smcp" = -10;
@@ -8030,9 +7950,6 @@ b.smcp = -10;
 "@MMK_R_y.smcp" = -1;
 a.smcp = -57;
 b.smcp = -10;
-};
-"@MMK_L_V.sc" = {
-"@MMK_R_V.sc" = 20;
 };
 "@MMK_L_X" = {
 "@MMK_R_A" = -11;
@@ -8080,7 +7997,6 @@ b.smcp = -5;
 "@MMK_R_y" = -12;
 };
 "@MMK_L_a.smcp" = {
-"@MMK_R_O.smcp" = -11;
 "@MMK_R_o.smcp" = -31;
 "@MMK_R_t.smcp" = -62;
 "@MMK_R_v.smcp" = -89;
@@ -8118,16 +8034,6 @@ b.smcp = -10;
 "@MMK_L_d" = {
 "@MMK_R_h" = 10;
 };
-"@MMK_L_dcaron" = {
-"@MMK_R_b" = 70;
-"@MMK_R_h" = 40;
-"@MMK_R_i" = 20;
-"@MMK_R_k" = 40;
-"@MMK_R_l" = 60;
-"@MMK_R_p" = 30;
-"@MMK_R_parenright" = 51;
-itilde = 10;
-};
 "@MMK_L_e" = {
 "@MMK_R_a" = -3;
 "@MMK_R_f" = -41;
@@ -8164,7 +8070,6 @@ a.smcp = 11;
 "@MMK_R_h" = 83;
 "@MMK_R_i" = 1;
 "@MMK_R_j" = 12;
-"@MMK_R_k" = 44;
 "@MMK_R_l" = 74;
 "@MMK_R_m" = -1;
 "@MMK_R_o" = -20;
@@ -8228,7 +8133,6 @@ a.smcp = -59;
 "@MMK_R_a.smcp" = -1;
 "@MMK_R_h.smcp" = -20;
 "@MMK_R_j.smcp" = -20;
-"@MMK_R_m.smcp" = -20;
 "@MMK_R_o.smcp" = -21;
 "@MMK_R_v.smcp" = -42;
 a.smcp = -20;
@@ -8323,14 +8227,10 @@ a.smcp = 10;
 "@MMK_R_b" = 50;
 "@MMK_R_h" = 34;
 "@MMK_R_i" = 20;
-"@MMK_R_k" = 60;
 "@MMK_R_l" = 60;
 "@MMK_R_lslash" = 90;
 "@MMK_R_parenright" = 90;
 itilde = 10;
-};
-"@MMK_L_m.smcp" = {
-"@MMK_R_o.smcp" = -5;
 };
 "@MMK_L_n" = {
 "@MMK_R_a" = -20;
@@ -8399,9 +8299,6 @@ a.smcp = -39;
 "@MMK_R_one.numr" = 5;
 "@MMK_R_seven.numr" = -6;
 };
-"@MMK_L_onesuperior" = {
-"@MMK_R_onesuperior" = 6;
-};
 "@MMK_L_p" = {
 "@MMK_R_o" = 0;
 };
@@ -8414,10 +8311,8 @@ a.smcp = -100;
 };
 "@MMK_L_parenleft" = {
 "@MMK_R_b" = 30;
-"@MMK_R_d" = -23;
 "@MMK_R_h" = 50;
 "@MMK_R_j" = 80;
-"@MMK_R_k" = 31;
 "@MMK_R_l" = 30;
 "@MMK_R_o" = -23;
 "@MMK_R_s" = 0;
@@ -8560,7 +8455,6 @@ f_f = -11;
 };
 "@MMK_L_u.smcp" = {
 "@MMK_R_a.smcp" = -24;
-"@MMK_R_f.smcp" = -2;
 "@MMK_R_v.smcp" = 4;
 a.smcp = -11;
 };
@@ -8568,7 +8462,6 @@ a.smcp = -11;
 "@MMK_R_a" = -7;
 "@MMK_R_f" = -30;
 "@MMK_R_g" = -20;
-"@MMK_R_k" = -20;
 "@MMK_R_l" = -10;
 "@MMK_R_o" = -17;
 "@MMK_R_period" = -78;
@@ -8579,7 +8472,6 @@ a.smcp = -11;
 ytilde = 20;
 };
 "@MMK_L_v.smcp" = {
-"@MMK_R_O.smcp" = -24;
 "@MMK_R_a.smcp" = -98;
 "@MMK_R_h.smcp" = -12;
 "@MMK_R_j.smcp" = -57;
@@ -8610,7 +8502,6 @@ a.smcp = -7;
 "@MMK_R_f" = 36;
 "@MMK_R_i" = 20;
 "@MMK_R_j" = 60;
-"@MMK_R_k" = -30;
 "@MMK_R_m" = -2;
 "@MMK_R_period" = -15;
 "@MMK_R_s" = 5;
@@ -8649,7 +8540,6 @@ a.smcp = -65;
 "@MMK_R_fraction" = 37;
 };
 a.smcp = {
-"@MMK_R_f.smcp" = -10;
 "@MMK_R_i.smcp" = 10;
 "@MMK_R_j.smcp" = -8;
 "@MMK_R_n.smcp" = -20;

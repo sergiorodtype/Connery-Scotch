@@ -62,7 +62,7 @@ shapes = (
 ref = a.sc;
 },
 {
-pos = (236,46);
+pos = (240,46);
 ref = circumflexc_hookabove.sc;
 }
 );
@@ -102,7 +102,7 @@ shapes = (
 ref = a.sc;
 },
 {
-pos = (196,46);
+pos = (198,46);
 ref = circumflexc_hookabove.sc;
 }
 );
@@ -142,7 +142,7 @@ shapes = (
 ref = a.sc;
 },
 {
-pos = (251,46);
+pos = (253,46);
 ref = circumflexc_hookabove.sc;
 }
 );
@@ -171,7 +171,7 @@ shapes = (
 ref = a.sc;
 },
 {
-pos = (204,46);
+pos = (206,46);
 ref = circumflexc_hookabove.sc;
 }
 );
@@ -200,7 +200,7 @@ shapes = (
 ref = a.sc;
 },
 {
-pos = (213,46);
+pos = (214,46);
 ref = circumflexc_hookabove.sc;
 }
 );
