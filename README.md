@@ -24,7 +24,7 @@ Specimen designed by María Emilia Salomón: <a href="https://github.com/sergior
 | Axis | Tag | Range | Default | Description |
 |---|---|---|---|---|
 | Weight | `wght` | 300–900 | 400 | Spans 8 named weights: Light (300), Book (350), Regular (400), Semibold (600), Bold (700), Extrabold (800), Heavy (850), and Black (900). |
-| Optical Size | `opsz` | 10–100 | 10 | Interpolates smoothly from sturdy, legible running text (`10pt`) to high-contrast headlines (`96pt`). |
+| Optical Size | `opsz` | 10–96 | 10 | Interpolates smoothly from sturdy, legible running text (`10pt`) to high-contrast headlines (`96pt`). |
 | Italic | `ital` | 0–1 | 0 | Upright Roman (`0`) and true calligraphic-inflected Italic (`1`) variable font files. |
 
 ## OpenType Features

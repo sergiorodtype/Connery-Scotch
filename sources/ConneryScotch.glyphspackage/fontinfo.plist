@@ -2768,10 +2768,6 @@ value = (
 {
 Axis = Weight;
 Location = 300;
-},
-{
-Axis = "Optical size";
-Location = 10;
 }
 );
 }
@@ -2840,17 +2836,13 @@ value = (
 {
 Axis = Weight;
 Location = 350;
-},
-{
-Axis = "Optical size";
-Location = 10;
 }
 );
 }
 );
 instanceInterpolations = {
-"04CA16E4-B033-4EBE-9215-5C79DEB94EA3" = 0.375;
-"46DCCA9C-8ACC-4B7E-AA11-BF84ACA4CBBA" = 0.625;
+"04CA16E4-B033-4EBE-9215-5C79DEB94EA3" = 0.42857;
+"46DCCA9C-8ACC-4B7E-AA11-BF84ACA4CBBA" = 0.57143;
 };
 name = Book;
 properties = (
@@ -2916,17 +2908,12 @@ value = (
 {
 Axis = Weight;
 Location = 400;
-},
-{
-Axis = "Optical size";
-Location = 10;
 }
 );
 }
 );
 instanceInterpolations = {
-"04CA16E4-B033-4EBE-9215-5C79DEB94EA3" = 0.875;
-"46DCCA9C-8ACC-4B7E-AA11-BF84ACA4CBBA" = 0.125;
+"04CA16E4-B033-4EBE-9215-5C79DEB94EA3" = 1;
 };
 name = Regular;
 properties = (
@@ -2991,17 +2978,13 @@ value = (
 {
 Axis = Weight;
 Location = 600;
-},
-{
-Axis = "Optical size";
-Location = 10;
 }
 );
 }
 );
 instanceInterpolations = {
-"04CA16E4-B033-4EBE-9215-5C79DEB94EA3" = 0.85294;
-"59504889-CB00-402A-85FD-B384B1F06D0E" = 0.14706;
+"04CA16E4-B033-4EBE-9215-5C79DEB94EA3" = 0.82075;
+"59504889-CB00-402A-85FD-B384B1F06D0E" = 0.17925;
 };
 name = Semibold;
 properties = (
@@ -3067,17 +3050,13 @@ value = (
 {
 Axis = Weight;
 Location = 700;
-},
-{
-Axis = "Optical size";
-Location = 10;
 }
 );
 }
 );
 instanceInterpolations = {
-"04CA16E4-B033-4EBE-9215-5C79DEB94EA3" = 0.64706;
-"59504889-CB00-402A-85FD-B384B1F06D0E" = 0.35294;
+"04CA16E4-B033-4EBE-9215-5C79DEB94EA3" = 0.62264;
+"59504889-CB00-402A-85FD-B384B1F06D0E" = 0.37736;
 };
 isBold = 1;
 linkStyle = Roman;
@@ -3145,17 +3124,13 @@ value = (
 {
 Axis = Weight;
 Location = 800;
-},
-{
-Axis = "Optical size";
-Location = 10;
 }
 );
 }
 );
 instanceInterpolations = {
-"04CA16E4-B033-4EBE-9215-5C79DEB94EA3" = 0.42157;
-"59504889-CB00-402A-85FD-B384B1F06D0E" = 0.57843;
+"04CA16E4-B033-4EBE-9215-5C79DEB94EA3" = 0.40566;
+"59504889-CB00-402A-85FD-B384B1F06D0E" = 0.59434;
 };
 name = Extrabold;
 properties = (
@@ -3221,17 +3196,13 @@ value = (
 {
 Axis = Weight;
 Location = 850;
-},
-{
-Axis = "Optical size";
-Location = 10;
 }
 );
 }
 );
 instanceInterpolations = {
-"04CA16E4-B033-4EBE-9215-5C79DEB94EA3" = 0.20588;
-"59504889-CB00-402A-85FD-B384B1F06D0E" = 0.79412;
+"04CA16E4-B033-4EBE-9215-5C79DEB94EA3" = 0.19811;
+"59504889-CB00-402A-85FD-B384B1F06D0E" = 0.80189;
 };
 name = Heavy;
 properties = (
@@ -3297,10 +3268,6 @@ value = (
 {
 Axis = Weight;
 Location = 900;
-},
-{
-Axis = "Optical size";
-Location = 10;
 }
 );
 }
@@ -3453,8 +3420,8 @@ Location = 96;
 }
 );
 instanceInterpolations = {
-"F810EFBB-E4F7-48A0-B649-805841C3D9D7" = 0.375;
-m004 = 0.625;
+"F810EFBB-E4F7-48A0-B649-805841C3D9D7" = 0.42857;
+m004 = 0.57143;
 };
 name = Book;
 properties = (
@@ -3526,8 +3493,7 @@ Location = 96;
 }
 );
 instanceInterpolations = {
-"F810EFBB-E4F7-48A0-B649-805841C3D9D7" = 0.875;
-m004 = 0.125;
+"F810EFBB-E4F7-48A0-B649-805841C3D9D7" = 1;
 };
 name = Regular;
 properties = (
@@ -3598,8 +3564,8 @@ Location = 96;
 }
 );
 instanceInterpolations = {
-"F810EFBB-E4F7-48A0-B649-805841C3D9D7" = 0.85294;
-m006 = 0.14706;
+"F810EFBB-E4F7-48A0-B649-805841C3D9D7" = 0.82075;
+m006 = 0.17925;
 };
 name = Semibold;
 properties = (
@@ -3671,8 +3637,8 @@ Location = 96;
 }
 );
 instanceInterpolations = {
-"F810EFBB-E4F7-48A0-B649-805841C3D9D7" = 0.64706;
-m006 = 0.35294;
+"F810EFBB-E4F7-48A0-B649-805841C3D9D7" = 0.62264;
+m006 = 0.37736;
 };
 isBold = 1;
 linkStyle = Roman;
@@ -3746,8 +3712,8 @@ Location = 96;
 }
 );
 instanceInterpolations = {
-"F810EFBB-E4F7-48A0-B649-805841C3D9D7" = 0.42157;
-m006 = 0.57843;
+"F810EFBB-E4F7-48A0-B649-805841C3D9D7" = 0.40566;
+m006 = 0.59434;
 };
 name = Extrabold;
 properties = (
@@ -3819,8 +3785,8 @@ Location = 96;
 }
 );
 instanceInterpolations = {
-"F810EFBB-E4F7-48A0-B649-805841C3D9D7" = 0.20588;
-m006 = 0.79412;
+"F810EFBB-E4F7-48A0-B649-805841C3D9D7" = 0.19811;
+m006 = 0.80189;
 };
 name = Heavy;
 properties = (
