@@ -1,30 +1,31 @@
 # buildVariable: Build a variable font from a source file
 rule buildVariable
   command = $
-      /Users/sergio/Documents/GitHub/Connery-Scotch/.venv/bin/python3.15 -m $
-      gftools.jobrunner fontmake --output-path $out -o variable $
+      /Users/sergiorodriguez/Documents/Github/Connery-Scotch/venv/bin/python3.15 $
+      -m gftools.jobrunner fontmake --output-path $out -o variable $
       $fontmake_type $in $args $stamp
   description = buildVariable
 
 # fix: Run gftools-fix
 rule fix
   command = $
-      /Users/sergio/Documents/GitHub/Connery-Scotch/.venv/bin/python3.15 -m $
-      gftools.jobrunner gftools-fix-font -o $out $args $in $stamp
+      /Users/sergiorodriguez/Documents/Github/Connery-Scotch/venv/bin/python3.15 $
+      -m gftools.jobrunner gftools-fix-font -o $out $args $in $stamp
   description = fix
 
 # buildFvarInstances: Run gftools-gen-fvar-instances
 rule buildFvarInstances
   command = $
-      /Users/sergio/Documents/GitHub/Connery-Scotch/.venv/bin/python3.15 -m $
-      gftools.jobrunner gftools-gen-fvar-instances --inplace $in $args $stamp
+      /Users/sergiorodriguez/Documents/Github/Connery-Scotch/venv/bin/python3.15 $
+      -m gftools.jobrunner gftools-gen-fvar-instances --inplace $in $args $
+      $stamp
   description = buildFvarInstances
 
 # compress: Compress to webfont
 rule compress
   command = $
-      /Users/sergio/Documents/GitHub/Connery-Scotch/.venv/bin/python3.15 -m $
-      gftools.jobrunner fonttools ttLib.woff2 compress -o $out $in $stamp
+      /Users/sergiorodriguez/Documents/Github/Connery-Scotch/venv/bin/python3.15 $
+      -m gftools.jobrunner fonttools ttLib.woff2 compress -o $out $in $stamp
   description = compress
 
 # buildStat: Build a STAT table from one or more source files
@@ -37,43 +38,43 @@ rule buildSTAT-postprocess
 # instantiateUfo: Create instance UFOs from a Glyphs or designspace file
 rule instantiateUfo
   command = $
-      /Users/sergio/Documents/GitHub/Connery-Scotch/.venv/bin/python3.15 -m $
-      gftools.jobrunner fontmake -i "$instance_name" -o ufo $fontmake_type $
-      $in $args $stamp
+      /Users/sergiorodriguez/Documents/Github/Connery-Scotch/venv/bin/python3.15 $
+      -m gftools.jobrunner fontmake -i "$instance_name" -o ufo $
+      $fontmake_type $in $args $stamp
   description = instantiateUfo
 
 # buildTTF: Build a TTF from a source file
 rule buildTTF
   command = $
-      /Users/sergio/Documents/GitHub/Connery-Scotch/.venv/bin/python3.15 -m $
-      gftools.jobrunner fontmake --output-path $out -o ttf $fontmake_type $
-      $in $args $stamp
+      /Users/sergiorodriguez/Documents/Github/Connery-Scotch/venv/bin/python3.15 $
+      -m gftools.jobrunner fontmake --output-path $out -o ttf $
+      $fontmake_type $in $args $stamp
   description = buildTTF
 
 # autohint: Run gftools-autohint
 rule autohint
   command = $
-      /Users/sergio/Documents/GitHub/Connery-Scotch/.venv/bin/python3.15 -m $
-      gftools.jobrunner gftools-autohint $args -o $out $in $stamp
+      /Users/sergiorodriguez/Documents/Github/Connery-Scotch/venv/bin/python3.15 $
+      -m gftools.jobrunner gftools-autohint $args -o $out $in $stamp
   description = autohint
 
 # buildOTF: Build a OTF from a source file
 rule buildOTF
   command = $
-      /Users/sergio/Documents/GitHub/Connery-Scotch/.venv/bin/python3.15 -m $
-      gftools.jobrunner fontmake --output-path $out -o otf $fontmake_type $
-      $in $args $stamp
+      /Users/sergiorodriguez/Documents/Github/Connery-Scotch/venv/bin/python3.15 $
+      -m gftools.jobrunner fontmake --output-path $out -o otf $
+      $fontmake_type $in $args $stamp
   description = buildOTF
 
 # copy: Copy a file
 rule copy
   command = $
-      /Users/sergio/Documents/GitHub/Connery-Scotch/.venv/bin/python3.15 -m $
-      gftools.jobrunner cp $in $out $stamp
+      /Users/sergiorodriguez/Documents/Github/Connery-Scotch/venv/bin/python3.15 $
+      -m gftools.jobrunner cp $in $out $stamp
   description = copy
 
-# Generating /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmp2ssm502n
-build /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmp2ssm502n: $
+# Generating /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmp9bf1c4nd
+build /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmp9bf1c4nd: $
     buildVariable ConneryScotch.glyphspackage
   operation = buildVariable
   args = --filter ...  --filter FlattenComponentsFilter --filter $
@@ -208,8 +209,8 @@ build instance_ufos/Connery$ Scotch$ Display$ Black.ufo.json: $
   fontmake_type = -g
   fontmake_args =  --verbose WARNING 
   args =  --ufo-structure=json --instance-dir instance_ufos
-# Generating /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpardozn6r
-build /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpardozn6r: $
+# Generating /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmp4ggorifz
+build /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmp4ggorifz: $
     buildVariable ConneryScotch-Italic.glyphspackage
   operation = buildVariable
   args = --filter ...  --filter FlattenComponentsFilter --filter $
@@ -346,36 +347,36 @@ build instance_ufos/Connery$ Scotch$ Display$ Black$ Italic.ufo.json: $
   args =  --ufo-structure=json --instance-dir instance_ufos
 # Postprocessing  with BuildFvarInstances
 build $
-    /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmp50g19wsk.buildFvarInstancesstamp: $
+    /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpakfbag80.buildFvarInstancesstamp: $
     buildFvarInstances ../fonts/variable/ConneryScotch[opsz,wght].ttf | $
-    /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpf6ibml1i.buildStatstamp
+    /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmp_6p49xko.buildStatstamp
   stamp =  && touch $
-      /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmp50g19wsk.buildFvarInstancesstamp
-  args = /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpwiifv78s
+      /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpakfbag80.buildFvarInstancesstamp
+  args = /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpvvqkh1t4
   postprocess = buildFvarInstances
 # Generating ../fonts/webfonts/ConneryScotch[opsz,wght].woff2
 build ../fonts/webfonts/ConneryScotch[opsz,wght].woff2: compress $
     ../fonts/variable/ConneryScotch[opsz,wght].ttf | $
-    /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmp50g19wsk.buildFvarInstancesstamp $
-    /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpf6ibml1i.buildStatstamp
+    /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpakfbag80.buildFvarInstancesstamp $
+    /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmp_6p49xko.buildStatstamp
   operation = compress
 # Postprocessing  with BuildSTAT
 build $
-    /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpf6ibml1i.buildStatstamp: $
+    /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmp_6p49xko.buildStatstamp: $
     buildSTAT-postprocess $
     ../fonts/variable/ConneryScotch-Italic[opsz,wght].ttf $
     ../fonts/variable/ConneryScotch[opsz,wght].ttf | $
     ../fonts/variable/ConneryScotch-Italic[opsz,wght].ttf $
     ../fonts/variable/ConneryScotch[opsz,wght].ttf
   stamp =  && touch $
-      /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpf6ibml1i.buildStatstamp
+      /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmp_6p49xko.buildStatstamp
   postprocess = buildStat
-  args = --src /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmp1xa4ounk
+  args = --src /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpnz0kd2fh
 # Generating ../fonts/webfonts/ConneryScotch-Italic[opsz,wght].woff2
 build ../fonts/webfonts/ConneryScotch-Italic[opsz,wght].woff2: compress $
     ../fonts/variable/ConneryScotch-Italic[opsz,wght].ttf | $
-    /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpf6ibml1i.buildStatstamp $
-    /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpnyh4a23z.buildFvarInstancesstamp
+    /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmp_6p49xko.buildStatstamp $
+    /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpt_0my426.buildFvarInstancesstamp
   operation = compress
 # Generating ../fonts/webfonts/Connery Scotch Text Light.woff2
 build ../fonts/webfonts/Connery$ Scotch$ Text$ Light.woff2: compress $
@@ -507,925 +508,925 @@ build ../fonts/webfonts/Connery$ Scotch$ Display$ Black$ Italic.woff2: $
   operation = compress
 # Generating ../fonts/variable/ConneryScotch[opsz,wght].ttf
 build ../fonts/variable/ConneryScotch[opsz,wght].ttf: fix $
-    /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmp2ssm502n
+    /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmp9bf1c4nd
   operation = fix
   args = 
 # Generating ../fonts/variable/ConneryScotch-Italic[opsz,wght].ttf
 build ../fonts/variable/ConneryScotch-Italic[opsz,wght].ttf: fix $
-    /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpardozn6r
+    /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmp4ggorifz
   operation = fix
   args = 
 # Postprocessing  with BuildFvarInstances
 build $
-    /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpnyh4a23z.buildFvarInstancesstamp: $
+    /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpt_0my426.buildFvarInstancesstamp: $
     buildFvarInstances $
     ../fonts/variable/ConneryScotch-Italic[opsz,wght].ttf | $
-    /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpf6ibml1i.buildStatstamp
+    /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmp_6p49xko.buildStatstamp
   stamp =  && touch $
-      /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpnyh4a23z.buildFvarInstancesstamp
-  args = /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpwiifv78s
+      /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpt_0my426.buildFvarInstancesstamp
+  args = /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpvvqkh1t4
   postprocess = buildFvarInstances
-# Generating /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmp_5fsgbxt
-build /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmp_5fsgbxt: $
+# Generating /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpo9lz8jcf
+build /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpo9lz8jcf: $
     buildTTF instance_ufos/Connery$ Scotch$ Text$ Light.ufo.json
   operation = buildTTF
   args = --filter ...  --filter FlattenComponentsFilter --filter $
       DecomposeTransformedComponentsFilter
   fontmake_type = -u
   fontmake_args =  --verbose WARNING 
-# Generating /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmp0o1vymcs
-build /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmp0o1vymcs: $
+# Generating /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpbdvslnbt
+build /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpbdvslnbt: $
     buildOTF instance_ufos/Connery$ Scotch$ Text$ Light.ufo.json
   operation = buildOTF
   args = --filter ...  --filter FlattenComponentsFilter --filter $
       DecomposeTransformedComponentsFilter
   fontmake_type = -u
   fontmake_args =  --verbose WARNING 
-# Generating /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpkt3a0g95
-build /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpkt3a0g95: $
-    autohint /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmp_5fsgbxt
+# Generating /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpt5mhakf1
+build /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpt5mhakf1: $
+    autohint /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpo9lz8jcf
   operation = autohint
   args = --fail-ok 
 # Generating ../fonts/ttf/Connery Scotch Text Light.ttf
 build ../fonts/ttf/Connery$ Scotch$ Text$ Light.ttf: fix $
-    /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpkt3a0g95
+    /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpt5mhakf1
   operation = fix
   args = 
 # Generating ../fonts/otf/Connery Scotch Text Light.otf
 build ../fonts/otf/Connery$ Scotch$ Text$ Light.otf: fix $
-    /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmp0o1vymcs
+    /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpbdvslnbt
   operation = fix
   args = 
-# Generating /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpjyb4zlby
-build /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpjyb4zlby: $
+# Generating /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpj1mq1l04
+build /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpj1mq1l04: $
     buildTTF instance_ufos/Connery$ Scotch$ Text$ Book.ufo.json
   operation = buildTTF
   args = --filter ...  --filter FlattenComponentsFilter --filter $
       DecomposeTransformedComponentsFilter
   fontmake_type = -u
   fontmake_args =  --verbose WARNING 
-# Generating /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmp00srgtm9
-build /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmp00srgtm9: $
+# Generating /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmppw2j7mwh
+build /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmppw2j7mwh: $
     buildOTF instance_ufos/Connery$ Scotch$ Text$ Book.ufo.json
   operation = buildOTF
   args = --filter ...  --filter FlattenComponentsFilter --filter $
       DecomposeTransformedComponentsFilter
   fontmake_type = -u
   fontmake_args =  --verbose WARNING 
-# Generating /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpyxamv2tr
-build /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpyxamv2tr: $
-    autohint /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpjyb4zlby
+# Generating /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmp_utfbxzb
+build /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmp_utfbxzb: $
+    autohint /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpj1mq1l04
   operation = autohint
   args = --fail-ok 
 # Generating ../fonts/ttf/Connery Scotch Text Book.ttf
 build ../fonts/ttf/Connery$ Scotch$ Text$ Book.ttf: fix $
-    /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpyxamv2tr
+    /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmp_utfbxzb
   operation = fix
   args = 
 # Generating ../fonts/otf/Connery Scotch Text Book.otf
 build ../fonts/otf/Connery$ Scotch$ Text$ Book.otf: fix $
-    /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmp00srgtm9
+    /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmppw2j7mwh
   operation = fix
   args = 
-# Generating /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpsxat785e
-build /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpsxat785e: $
+# Generating /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpzrb70ufm
+build /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpzrb70ufm: $
     buildTTF instance_ufos/Connery$ Scotch$ Text$ Regular.ufo.json
   operation = buildTTF
   args = --filter ...  --filter FlattenComponentsFilter --filter $
       DecomposeTransformedComponentsFilter
   fontmake_type = -u
   fontmake_args =  --verbose WARNING 
-# Generating /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpi1oyuv5d
-build /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpi1oyuv5d: $
+# Generating /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmp0qwygnrs
+build /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmp0qwygnrs: $
     buildOTF instance_ufos/Connery$ Scotch$ Text$ Regular.ufo.json
   operation = buildOTF
   args = --filter ...  --filter FlattenComponentsFilter --filter $
       DecomposeTransformedComponentsFilter
   fontmake_type = -u
   fontmake_args =  --verbose WARNING 
-# Generating /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpbptzb35m
-build /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpbptzb35m: $
-    autohint /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpsxat785e
+# Generating /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmp6_owd__q
+build /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmp6_owd__q: $
+    autohint /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpzrb70ufm
   operation = autohint
   args = --fail-ok 
 # Generating ../fonts/ttf/Connery Scotch Text Regular.ttf
 build ../fonts/ttf/Connery$ Scotch$ Text$ Regular.ttf: fix $
-    /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpbptzb35m
+    /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmp6_owd__q
   operation = fix
   args = 
 # Generating ../fonts/otf/Connery Scotch Text Regular.otf
 build ../fonts/otf/Connery$ Scotch$ Text$ Regular.otf: fix $
-    /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpi1oyuv5d
+    /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmp0qwygnrs
   operation = fix
   args = 
-# Generating /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpo7fma_6b
-build /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpo7fma_6b: $
+# Generating /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpp1nsxlhx
+build /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpp1nsxlhx: $
     buildTTF instance_ufos/Connery$ Scotch$ Text$ Semibold.ufo.json
   operation = buildTTF
   args = --filter ...  --filter FlattenComponentsFilter --filter $
       DecomposeTransformedComponentsFilter
   fontmake_type = -u
   fontmake_args =  --verbose WARNING 
-# Generating /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpl7y68fff
-build /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpl7y68fff: $
+# Generating /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpzuhy7yed
+build /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpzuhy7yed: $
     buildOTF instance_ufos/Connery$ Scotch$ Text$ Semibold.ufo.json
   operation = buildOTF
   args = --filter ...  --filter FlattenComponentsFilter --filter $
       DecomposeTransformedComponentsFilter
   fontmake_type = -u
   fontmake_args =  --verbose WARNING 
-# Generating /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmp0w1_vfbw
-build /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmp0w1_vfbw: $
-    autohint /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpo7fma_6b
+# Generating /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpg_qldc3q
+build /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpg_qldc3q: $
+    autohint /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpp1nsxlhx
   operation = autohint
   args = --fail-ok 
 # Generating ../fonts/ttf/Connery Scotch Text Semibold.ttf
 build ../fonts/ttf/Connery$ Scotch$ Text$ Semibold.ttf: fix $
-    /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmp0w1_vfbw
+    /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpg_qldc3q
   operation = fix
   args = 
 # Generating ../fonts/otf/Connery Scotch Text Semibold.otf
 build ../fonts/otf/Connery$ Scotch$ Text$ Semibold.otf: fix $
-    /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpl7y68fff
+    /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpzuhy7yed
   operation = fix
   args = 
-# Generating /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpz9aww6sp
-build /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpz9aww6sp: $
+# Generating /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpwp1lnrwl
+build /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpwp1lnrwl: $
     buildTTF instance_ufos/Connery$ Scotch$ Text$ Bold.ufo.json
   operation = buildTTF
   args = --filter ...  --filter FlattenComponentsFilter --filter $
       DecomposeTransformedComponentsFilter
   fontmake_type = -u
   fontmake_args =  --verbose WARNING 
-# Generating /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpbvvssh8e
-build /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpbvvssh8e: $
+# Generating /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpwq0anru9
+build /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpwq0anru9: $
     buildOTF instance_ufos/Connery$ Scotch$ Text$ Bold.ufo.json
   operation = buildOTF
   args = --filter ...  --filter FlattenComponentsFilter --filter $
       DecomposeTransformedComponentsFilter
   fontmake_type = -u
   fontmake_args =  --verbose WARNING 
-# Generating /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpqw0g_k6c
-build /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpqw0g_k6c: $
-    autohint /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpz9aww6sp
+# Generating /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmp0j4ft6ho
+build /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmp0j4ft6ho: $
+    autohint /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpwp1lnrwl
   operation = autohint
   args = --fail-ok 
 # Generating ../fonts/ttf/Connery Scotch Text Bold.ttf
 build ../fonts/ttf/Connery$ Scotch$ Text$ Bold.ttf: fix $
-    /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpqw0g_k6c
+    /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmp0j4ft6ho
   operation = fix
   args = 
 # Generating ../fonts/otf/Connery Scotch Text Bold.otf
 build ../fonts/otf/Connery$ Scotch$ Text$ Bold.otf: fix $
-    /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpbvvssh8e
+    /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpwq0anru9
   operation = fix
   args = 
-# Generating /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpogtvdb39
-build /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpogtvdb39: $
+# Generating /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmp5gpntp5b
+build /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmp5gpntp5b: $
     buildTTF instance_ufos/Connery$ Scotch$ Text$ Extrabold.ufo.json
   operation = buildTTF
   args = --filter ...  --filter FlattenComponentsFilter --filter $
       DecomposeTransformedComponentsFilter
   fontmake_type = -u
   fontmake_args =  --verbose WARNING 
-# Generating /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpxxwn7uha
-build /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpxxwn7uha: $
+# Generating /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpi94izntc
+build /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpi94izntc: $
     buildOTF instance_ufos/Connery$ Scotch$ Text$ Extrabold.ufo.json
   operation = buildOTF
   args = --filter ...  --filter FlattenComponentsFilter --filter $
       DecomposeTransformedComponentsFilter
   fontmake_type = -u
   fontmake_args =  --verbose WARNING 
-# Generating /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpm1eox13i
-build /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpm1eox13i: $
-    autohint /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpogtvdb39
+# Generating /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmp43g9ox4v
+build /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmp43g9ox4v: $
+    autohint /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmp5gpntp5b
   operation = autohint
   args = --fail-ok 
 # Generating ../fonts/ttf/Connery Scotch Text Extrabold.ttf
 build ../fonts/ttf/Connery$ Scotch$ Text$ Extrabold.ttf: fix $
-    /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpm1eox13i
+    /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmp43g9ox4v
   operation = fix
   args = 
 # Generating ../fonts/otf/Connery Scotch Text Extrabold.otf
 build ../fonts/otf/Connery$ Scotch$ Text$ Extrabold.otf: fix $
-    /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpxxwn7uha
+    /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpi94izntc
   operation = fix
   args = 
-# Generating /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmppoqabmw7
-build /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmppoqabmw7: $
+# Generating /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmp06nmmvzz
+build /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmp06nmmvzz: $
     buildTTF instance_ufos/Connery$ Scotch$ Text$ Heavy.ufo.json
   operation = buildTTF
   args = --filter ...  --filter FlattenComponentsFilter --filter $
       DecomposeTransformedComponentsFilter
   fontmake_type = -u
   fontmake_args =  --verbose WARNING 
-# Generating /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmprxnqva1p
-build /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmprxnqva1p: $
+# Generating /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmp0pwgdfu1
+build /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmp0pwgdfu1: $
     buildOTF instance_ufos/Connery$ Scotch$ Text$ Heavy.ufo.json
   operation = buildOTF
   args = --filter ...  --filter FlattenComponentsFilter --filter $
       DecomposeTransformedComponentsFilter
   fontmake_type = -u
   fontmake_args =  --verbose WARNING 
-# Generating /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpqsgtpflp
-build /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpqsgtpflp: $
-    autohint /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmppoqabmw7
+# Generating /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpikl4esun
+build /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpikl4esun: $
+    autohint /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmp06nmmvzz
   operation = autohint
   args = --fail-ok 
 # Generating ../fonts/ttf/Connery Scotch Text Heavy.ttf
 build ../fonts/ttf/Connery$ Scotch$ Text$ Heavy.ttf: fix $
-    /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpqsgtpflp
+    /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpikl4esun
   operation = fix
   args = 
 # Generating ../fonts/otf/Connery Scotch Text Heavy.otf
 build ../fonts/otf/Connery$ Scotch$ Text$ Heavy.otf: fix $
-    /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmprxnqva1p
+    /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmp0pwgdfu1
   operation = fix
   args = 
-# Generating /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpo943lt4m
-build /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpo943lt4m: $
+# Generating /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpa3h3td_v
+build /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpa3h3td_v: $
     buildTTF instance_ufos/Connery$ Scotch$ Text$ Black.ufo.json
   operation = buildTTF
   args = --filter ...  --filter FlattenComponentsFilter --filter $
       DecomposeTransformedComponentsFilter
   fontmake_type = -u
   fontmake_args =  --verbose WARNING 
-# Generating /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmp6p30hlu4
-build /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmp6p30hlu4: $
+# Generating /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpw20np_dp
+build /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpw20np_dp: $
     buildOTF instance_ufos/Connery$ Scotch$ Text$ Black.ufo.json
   operation = buildOTF
   args = --filter ...  --filter FlattenComponentsFilter --filter $
       DecomposeTransformedComponentsFilter
   fontmake_type = -u
   fontmake_args =  --verbose WARNING 
-# Generating /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpcp8id2ts
-build /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpcp8id2ts: $
-    autohint /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpo943lt4m
+# Generating /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmp8owobir0
+build /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmp8owobir0: $
+    autohint /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpa3h3td_v
   operation = autohint
   args = --fail-ok 
 # Generating ../fonts/ttf/Connery Scotch Text Black.ttf
 build ../fonts/ttf/Connery$ Scotch$ Text$ Black.ttf: fix $
-    /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpcp8id2ts
+    /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmp8owobir0
   operation = fix
   args = 
 # Generating ../fonts/otf/Connery Scotch Text Black.otf
 build ../fonts/otf/Connery$ Scotch$ Text$ Black.otf: fix $
-    /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmp6p30hlu4
+    /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpw20np_dp
   operation = fix
   args = 
-# Generating /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmp3hbzec16
-build /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmp3hbzec16: $
+# Generating /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpjmpg3mhn
+build /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpjmpg3mhn: $
     buildTTF instance_ufos/Connery$ Scotch$ Display$ Light.ufo.json
   operation = buildTTF
   args = --filter ...  --filter FlattenComponentsFilter --filter $
       DecomposeTransformedComponentsFilter
   fontmake_type = -u
   fontmake_args =  --verbose WARNING 
-# Generating /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmp1a874d8u
-build /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmp1a874d8u: $
+# Generating /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmphf710d7y
+build /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmphf710d7y: $
     buildOTF instance_ufos/Connery$ Scotch$ Display$ Light.ufo.json
   operation = buildOTF
   args = --filter ...  --filter FlattenComponentsFilter --filter $
       DecomposeTransformedComponentsFilter
   fontmake_type = -u
   fontmake_args =  --verbose WARNING 
-# Generating /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmplqvi4di3
-build /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmplqvi4di3: $
-    autohint /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmp3hbzec16
+# Generating /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpnjth90ij
+build /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpnjth90ij: $
+    autohint /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpjmpg3mhn
   operation = autohint
   args = --fail-ok 
 # Generating ../fonts/ttf/Connery Scotch Display Light.ttf
 build ../fonts/ttf/Connery$ Scotch$ Display$ Light.ttf: fix $
-    /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmplqvi4di3
+    /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpnjth90ij
   operation = fix
   args = 
 # Generating ../fonts/otf/Connery Scotch Display Light.otf
 build ../fonts/otf/Connery$ Scotch$ Display$ Light.otf: fix $
-    /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmp1a874d8u
+    /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmphf710d7y
   operation = fix
   args = 
-# Generating /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmp4hvetgat
-build /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmp4hvetgat: $
+# Generating /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmp45k5hhky
+build /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmp45k5hhky: $
     buildTTF instance_ufos/Connery$ Scotch$ Display$ Book.ufo.json
   operation = buildTTF
   args = --filter ...  --filter FlattenComponentsFilter --filter $
       DecomposeTransformedComponentsFilter
   fontmake_type = -u
   fontmake_args =  --verbose WARNING 
-# Generating /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpc4pa3arj
-build /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpc4pa3arj: $
+# Generating /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpkfxgrnm5
+build /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpkfxgrnm5: $
     buildOTF instance_ufos/Connery$ Scotch$ Display$ Book.ufo.json
   operation = buildOTF
   args = --filter ...  --filter FlattenComponentsFilter --filter $
       DecomposeTransformedComponentsFilter
   fontmake_type = -u
   fontmake_args =  --verbose WARNING 
-# Generating /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmps0lggp1c
-build /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmps0lggp1c: $
-    autohint /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmp4hvetgat
+# Generating /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmp2hf0nfmq
+build /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmp2hf0nfmq: $
+    autohint /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmp45k5hhky
   operation = autohint
   args = --fail-ok 
 # Generating ../fonts/ttf/Connery Scotch Display Book.ttf
 build ../fonts/ttf/Connery$ Scotch$ Display$ Book.ttf: fix $
-    /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmps0lggp1c
+    /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmp2hf0nfmq
   operation = fix
   args = 
 # Generating ../fonts/otf/Connery Scotch Display Book.otf
 build ../fonts/otf/Connery$ Scotch$ Display$ Book.otf: fix $
-    /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpc4pa3arj
+    /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpkfxgrnm5
   operation = fix
   args = 
-# Generating /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpjx6_doqr
-build /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpjx6_doqr: $
+# Generating /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpfzri0jej
+build /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpfzri0jej: $
     buildTTF instance_ufos/Connery$ Scotch$ Display$ Regular.ufo.json
   operation = buildTTF
   args = --filter ...  --filter FlattenComponentsFilter --filter $
       DecomposeTransformedComponentsFilter
   fontmake_type = -u
   fontmake_args =  --verbose WARNING 
-# Generating /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmphd5j85x7
-build /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmphd5j85x7: $
+# Generating /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmp5a4n1du9
+build /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmp5a4n1du9: $
     buildOTF instance_ufos/Connery$ Scotch$ Display$ Regular.ufo.json
   operation = buildOTF
   args = --filter ...  --filter FlattenComponentsFilter --filter $
       DecomposeTransformedComponentsFilter
   fontmake_type = -u
   fontmake_args =  --verbose WARNING 
-# Generating /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmp3u75yghq
-build /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmp3u75yghq: $
-    autohint /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpjx6_doqr
+# Generating /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpga8z4ssh
+build /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpga8z4ssh: $
+    autohint /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpfzri0jej
   operation = autohint
   args = --fail-ok 
 # Generating ../fonts/ttf/Connery Scotch Display Regular.ttf
 build ../fonts/ttf/Connery$ Scotch$ Display$ Regular.ttf: fix $
-    /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmp3u75yghq
+    /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpga8z4ssh
   operation = fix
   args = 
 # Generating ../fonts/otf/Connery Scotch Display Regular.otf
 build ../fonts/otf/Connery$ Scotch$ Display$ Regular.otf: fix $
-    /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmphd5j85x7
+    /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmp5a4n1du9
   operation = fix
   args = 
-# Generating /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpr9nv8jhq
-build /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpr9nv8jhq: $
+# Generating /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmp8xmtakm_
+build /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmp8xmtakm_: $
     buildTTF instance_ufos/Connery$ Scotch$ Display$ Semibold.ufo.json
   operation = buildTTF
   args = --filter ...  --filter FlattenComponentsFilter --filter $
       DecomposeTransformedComponentsFilter
   fontmake_type = -u
   fontmake_args =  --verbose WARNING 
-# Generating /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmphne7w92l
-build /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmphne7w92l: $
+# Generating /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpdhzi7dxo
+build /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpdhzi7dxo: $
     buildOTF instance_ufos/Connery$ Scotch$ Display$ Semibold.ufo.json
   operation = buildOTF
   args = --filter ...  --filter FlattenComponentsFilter --filter $
       DecomposeTransformedComponentsFilter
   fontmake_type = -u
   fontmake_args =  --verbose WARNING 
-# Generating /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpwfa4j8g8
-build /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpwfa4j8g8: $
-    autohint /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpr9nv8jhq
+# Generating /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpujw5xq8s
+build /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpujw5xq8s: $
+    autohint /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmp8xmtakm_
   operation = autohint
   args = --fail-ok 
 # Generating ../fonts/ttf/Connery Scotch Display Semibold.ttf
 build ../fonts/ttf/Connery$ Scotch$ Display$ Semibold.ttf: fix $
-    /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpwfa4j8g8
+    /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpujw5xq8s
   operation = fix
   args = 
 # Generating ../fonts/otf/Connery Scotch Display Semibold.otf
 build ../fonts/otf/Connery$ Scotch$ Display$ Semibold.otf: fix $
-    /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmphne7w92l
+    /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpdhzi7dxo
   operation = fix
   args = 
-# Generating /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpc7l64z_w
-build /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpc7l64z_w: $
+# Generating /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpdhvau1y5
+build /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpdhvau1y5: $
     buildTTF instance_ufos/Connery$ Scotch$ Display$ Bold.ufo.json
   operation = buildTTF
   args = --filter ...  --filter FlattenComponentsFilter --filter $
       DecomposeTransformedComponentsFilter
   fontmake_type = -u
   fontmake_args =  --verbose WARNING 
-# Generating /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmp31w7ee2n
-build /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmp31w7ee2n: $
+# Generating /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmp7r1h6zly
+build /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmp7r1h6zly: $
     buildOTF instance_ufos/Connery$ Scotch$ Display$ Bold.ufo.json
   operation = buildOTF
   args = --filter ...  --filter FlattenComponentsFilter --filter $
       DecomposeTransformedComponentsFilter
   fontmake_type = -u
   fontmake_args =  --verbose WARNING 
-# Generating /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpd10lfl0n
-build /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpd10lfl0n: $
-    autohint /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpc7l64z_w
+# Generating /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmp2_3qirsc
+build /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmp2_3qirsc: $
+    autohint /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpdhvau1y5
   operation = autohint
   args = --fail-ok 
 # Generating ../fonts/ttf/Connery Scotch Display Bold.ttf
 build ../fonts/ttf/Connery$ Scotch$ Display$ Bold.ttf: fix $
-    /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpd10lfl0n
+    /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmp2_3qirsc
   operation = fix
   args = 
 # Generating ../fonts/otf/Connery Scotch Display Bold.otf
 build ../fonts/otf/Connery$ Scotch$ Display$ Bold.otf: fix $
-    /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmp31w7ee2n
+    /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmp7r1h6zly
   operation = fix
   args = 
-# Generating /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmph2wffcc8
-build /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmph2wffcc8: $
+# Generating /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpdvwnzf1l
+build /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpdvwnzf1l: $
     buildTTF instance_ufos/Connery$ Scotch$ Display$ Extrabold.ufo.json
   operation = buildTTF
   args = --filter ...  --filter FlattenComponentsFilter --filter $
       DecomposeTransformedComponentsFilter
   fontmake_type = -u
   fontmake_args =  --verbose WARNING 
-# Generating /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmp335q0y5s
-build /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmp335q0y5s: $
+# Generating /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmppbnpriq2
+build /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmppbnpriq2: $
     buildOTF instance_ufos/Connery$ Scotch$ Display$ Extrabold.ufo.json
   operation = buildOTF
   args = --filter ...  --filter FlattenComponentsFilter --filter $
       DecomposeTransformedComponentsFilter
   fontmake_type = -u
   fontmake_args =  --verbose WARNING 
-# Generating /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmptey4yqus
-build /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmptey4yqus: $
-    autohint /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmph2wffcc8
+# Generating /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpdpjv_ylh
+build /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpdpjv_ylh: $
+    autohint /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpdvwnzf1l
   operation = autohint
   args = --fail-ok 
 # Generating ../fonts/ttf/Connery Scotch Display Extrabold.ttf
 build ../fonts/ttf/Connery$ Scotch$ Display$ Extrabold.ttf: fix $
-    /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmptey4yqus
+    /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpdpjv_ylh
   operation = fix
   args = 
 # Generating ../fonts/otf/Connery Scotch Display Extrabold.otf
 build ../fonts/otf/Connery$ Scotch$ Display$ Extrabold.otf: fix $
-    /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmp335q0y5s
+    /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmppbnpriq2
   operation = fix
   args = 
-# Generating /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpcgjqvdey
-build /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpcgjqvdey: $
+# Generating /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpau_u6fuw
+build /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpau_u6fuw: $
     buildTTF instance_ufos/Connery$ Scotch$ Display$ Heavy.ufo.json
   operation = buildTTF
   args = --filter ...  --filter FlattenComponentsFilter --filter $
       DecomposeTransformedComponentsFilter
   fontmake_type = -u
   fontmake_args =  --verbose WARNING 
-# Generating /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpanb46iza
-build /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpanb46iza: $
+# Generating /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmp09nw1zck
+build /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmp09nw1zck: $
     buildOTF instance_ufos/Connery$ Scotch$ Display$ Heavy.ufo.json
   operation = buildOTF
   args = --filter ...  --filter FlattenComponentsFilter --filter $
       DecomposeTransformedComponentsFilter
   fontmake_type = -u
   fontmake_args =  --verbose WARNING 
-# Generating /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmp0ghzbbpr
-build /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmp0ghzbbpr: $
-    autohint /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpcgjqvdey
+# Generating /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpvznftv95
+build /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpvznftv95: $
+    autohint /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpau_u6fuw
   operation = autohint
   args = --fail-ok 
 # Generating ../fonts/ttf/Connery Scotch Display Heavy.ttf
 build ../fonts/ttf/Connery$ Scotch$ Display$ Heavy.ttf: fix $
-    /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmp0ghzbbpr
+    /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpvznftv95
   operation = fix
   args = 
 # Generating ../fonts/otf/Connery Scotch Display Heavy.otf
 build ../fonts/otf/Connery$ Scotch$ Display$ Heavy.otf: fix $
-    /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpanb46iza
+    /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmp09nw1zck
   operation = fix
   args = 
-# Generating /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpzu10bz91
-build /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpzu10bz91: $
+# Generating /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpi5dimjeo
+build /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpi5dimjeo: $
     buildTTF instance_ufos/Connery$ Scotch$ Display$ Black.ufo.json
   operation = buildTTF
   args = --filter ...  --filter FlattenComponentsFilter --filter $
       DecomposeTransformedComponentsFilter
   fontmake_type = -u
   fontmake_args =  --verbose WARNING 
-# Generating /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmprj97i0dj
-build /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmprj97i0dj: $
+# Generating /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpxig8esv1
+build /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpxig8esv1: $
     buildOTF instance_ufos/Connery$ Scotch$ Display$ Black.ufo.json
   operation = buildOTF
   args = --filter ...  --filter FlattenComponentsFilter --filter $
       DecomposeTransformedComponentsFilter
   fontmake_type = -u
   fontmake_args =  --verbose WARNING 
-# Generating /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpju8u4any
-build /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpju8u4any: $
-    autohint /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpzu10bz91
+# Generating /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmp1ly4em45
+build /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmp1ly4em45: $
+    autohint /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpi5dimjeo
   operation = autohint
   args = --fail-ok 
 # Generating ../fonts/ttf/Connery Scotch Display Black.ttf
 build ../fonts/ttf/Connery$ Scotch$ Display$ Black.ttf: fix $
-    /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpju8u4any
+    /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmp1ly4em45
   operation = fix
   args = 
 # Generating ../fonts/otf/Connery Scotch Display Black.otf
 build ../fonts/otf/Connery$ Scotch$ Display$ Black.otf: fix $
-    /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmprj97i0dj
+    /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpxig8esv1
   operation = fix
   args = 
-# Generating /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpyjp6h8i2
-build /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpyjp6h8i2: $
+# Generating /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmp2tixuq7s
+build /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmp2tixuq7s: $
     buildTTF instance_ufos/Connery$ Scotch$ Text$ Light$ Italic.ufo.json
   operation = buildTTF
   args = --filter ...  --filter FlattenComponentsFilter --filter $
       DecomposeTransformedComponentsFilter
   fontmake_type = -u
   fontmake_args =  --verbose WARNING 
-# Generating /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpq89iv39p
-build /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpq89iv39p: $
+# Generating /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmptu22ijzt
+build /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmptu22ijzt: $
     buildOTF instance_ufos/Connery$ Scotch$ Text$ Light$ Italic.ufo.json
   operation = buildOTF
   args = --filter ...  --filter FlattenComponentsFilter --filter $
       DecomposeTransformedComponentsFilter
   fontmake_type = -u
   fontmake_args =  --verbose WARNING 
-# Generating /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpqejm07q8
-build /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpqejm07q8: $
-    autohint /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpyjp6h8i2
+# Generating /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmp6b9w8lf0
+build /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmp6b9w8lf0: $
+    autohint /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmp2tixuq7s
   operation = autohint
   args = --fail-ok 
 # Generating ../fonts/ttf/Connery Scotch Text Light Italic.ttf
 build ../fonts/ttf/Connery$ Scotch$ Text$ Light$ Italic.ttf: fix $
-    /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpqejm07q8
+    /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmp6b9w8lf0
   operation = fix
   args = 
 # Generating ../fonts/otf/Connery Scotch Text Light Italic.otf
 build ../fonts/otf/Connery$ Scotch$ Text$ Light$ Italic.otf: fix $
-    /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpq89iv39p
+    /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmptu22ijzt
   operation = fix
   args = 
-# Generating /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpdir3glli
-build /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpdir3glli: $
+# Generating /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmp0vif7msh
+build /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmp0vif7msh: $
     buildTTF instance_ufos/Connery$ Scotch$ Text$ Book$ Italic.ufo.json
   operation = buildTTF
   args = --filter ...  --filter FlattenComponentsFilter --filter $
       DecomposeTransformedComponentsFilter
   fontmake_type = -u
   fontmake_args =  --verbose WARNING 
-# Generating /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpzs9vmmbz
-build /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpzs9vmmbz: $
+# Generating /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmp0jl82o0y
+build /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmp0jl82o0y: $
     buildOTF instance_ufos/Connery$ Scotch$ Text$ Book$ Italic.ufo.json
   operation = buildOTF
   args = --filter ...  --filter FlattenComponentsFilter --filter $
       DecomposeTransformedComponentsFilter
   fontmake_type = -u
   fontmake_args =  --verbose WARNING 
-# Generating /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmp3ot0ox3r
-build /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmp3ot0ox3r: $
-    autohint /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpdir3glli
+# Generating /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpknyeahrv
+build /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpknyeahrv: $
+    autohint /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmp0vif7msh
   operation = autohint
   args = --fail-ok 
 # Generating ../fonts/ttf/Connery Scotch Text Book Italic.ttf
 build ../fonts/ttf/Connery$ Scotch$ Text$ Book$ Italic.ttf: fix $
-    /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmp3ot0ox3r
+    /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpknyeahrv
   operation = fix
   args = 
 # Generating ../fonts/otf/Connery Scotch Text Book Italic.otf
 build ../fonts/otf/Connery$ Scotch$ Text$ Book$ Italic.otf: fix $
-    /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpzs9vmmbz
+    /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmp0jl82o0y
   operation = fix
   args = 
-# Generating /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmprwgn8zxk
-build /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmprwgn8zxk: $
+# Generating /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmphusy_3zo
+build /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmphusy_3zo: $
     buildTTF instance_ufos/Connery$ Scotch$ Text$ Italic.ufo.json
   operation = buildTTF
   args = --filter ...  --filter FlattenComponentsFilter --filter $
       DecomposeTransformedComponentsFilter
   fontmake_type = -u
   fontmake_args =  --verbose WARNING 
-# Generating /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpkwxpez4c
-build /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpkwxpez4c: $
+# Generating /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpgxw2qhq8
+build /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpgxw2qhq8: $
     buildOTF instance_ufos/Connery$ Scotch$ Text$ Italic.ufo.json
   operation = buildOTF
   args = --filter ...  --filter FlattenComponentsFilter --filter $
       DecomposeTransformedComponentsFilter
   fontmake_type = -u
   fontmake_args =  --verbose WARNING 
-# Generating /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpen_cypzo
-build /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpen_cypzo: $
-    autohint /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmprwgn8zxk
+# Generating /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpup1t9jb9
+build /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpup1t9jb9: $
+    autohint /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmphusy_3zo
   operation = autohint
   args = --fail-ok 
 # Generating ../fonts/ttf/Connery Scotch Text Italic.ttf
 build ../fonts/ttf/Connery$ Scotch$ Text$ Italic.ttf: fix $
-    /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpen_cypzo
+    /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpup1t9jb9
   operation = fix
   args = 
 # Generating ../fonts/otf/Connery Scotch Text Italic.otf
 build ../fonts/otf/Connery$ Scotch$ Text$ Italic.otf: fix $
-    /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpkwxpez4c
+    /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpgxw2qhq8
   operation = fix
   args = 
-# Generating /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmp2rp17opu
-build /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmp2rp17opu: $
+# Generating /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpdrhpt4mm
+build /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpdrhpt4mm: $
     buildTTF instance_ufos/Connery$ Scotch$ Text$ Semibold$ Italic.ufo.json
   operation = buildTTF
   args = --filter ...  --filter FlattenComponentsFilter --filter $
       DecomposeTransformedComponentsFilter
   fontmake_type = -u
   fontmake_args =  --verbose WARNING 
-# Generating /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpsvhyvdvu
-build /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpsvhyvdvu: $
+# Generating /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmp7qz61axr
+build /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmp7qz61axr: $
     buildOTF instance_ufos/Connery$ Scotch$ Text$ Semibold$ Italic.ufo.json
   operation = buildOTF
   args = --filter ...  --filter FlattenComponentsFilter --filter $
       DecomposeTransformedComponentsFilter
   fontmake_type = -u
   fontmake_args =  --verbose WARNING 
-# Generating /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpbzztbgwn
-build /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpbzztbgwn: $
-    autohint /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmp2rp17opu
+# Generating /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmp125j_ode
+build /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmp125j_ode: $
+    autohint /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpdrhpt4mm
   operation = autohint
   args = --fail-ok 
 # Generating ../fonts/ttf/Connery Scotch Text Semibold Italic.ttf
 build ../fonts/ttf/Connery$ Scotch$ Text$ Semibold$ Italic.ttf: fix $
-    /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpbzztbgwn
+    /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmp125j_ode
   operation = fix
   args = 
 # Generating ../fonts/otf/Connery Scotch Text Semibold Italic.otf
 build ../fonts/otf/Connery$ Scotch$ Text$ Semibold$ Italic.otf: fix $
-    /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpsvhyvdvu
+    /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmp7qz61axr
   operation = fix
   args = 
-# Generating /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmp106861j1
-build /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmp106861j1: $
+# Generating /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmps_b2whkt
+build /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmps_b2whkt: $
     buildTTF instance_ufos/Connery$ Scotch$ Text$ Bold$ Italic.ufo.json
   operation = buildTTF
   args = --filter ...  --filter FlattenComponentsFilter --filter $
       DecomposeTransformedComponentsFilter
   fontmake_type = -u
   fontmake_args =  --verbose WARNING 
-# Generating /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpqi2etu96
-build /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpqi2etu96: $
+# Generating /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpzomoqsqt
+build /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpzomoqsqt: $
     buildOTF instance_ufos/Connery$ Scotch$ Text$ Bold$ Italic.ufo.json
   operation = buildOTF
   args = --filter ...  --filter FlattenComponentsFilter --filter $
       DecomposeTransformedComponentsFilter
   fontmake_type = -u
   fontmake_args =  --verbose WARNING 
-# Generating /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpgikmmd8z
-build /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpgikmmd8z: $
-    autohint /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmp106861j1
+# Generating /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpi3thvk87
+build /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpi3thvk87: $
+    autohint /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmps_b2whkt
   operation = autohint
   args = --fail-ok 
 # Generating ../fonts/ttf/Connery Scotch Text Bold Italic.ttf
 build ../fonts/ttf/Connery$ Scotch$ Text$ Bold$ Italic.ttf: fix $
-    /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpgikmmd8z
+    /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpi3thvk87
   operation = fix
   args = 
 # Generating ../fonts/otf/Connery Scotch Text Bold Italic.otf
 build ../fonts/otf/Connery$ Scotch$ Text$ Bold$ Italic.otf: fix $
-    /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpqi2etu96
+    /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpzomoqsqt
   operation = fix
   args = 
-# Generating /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpgn1mhrfd
-build /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpgn1mhrfd: $
+# Generating /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpax2n49nf
+build /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpax2n49nf: $
     buildTTF instance_ufos/Connery$ Scotch$ Text$ Extrabold$ Italic.ufo.json
   operation = buildTTF
   args = --filter ...  --filter FlattenComponentsFilter --filter $
       DecomposeTransformedComponentsFilter
   fontmake_type = -u
   fontmake_args =  --verbose WARNING 
-# Generating /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpjn48ob5i
-build /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpjn48ob5i: $
+# Generating /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpqb9g03ps
+build /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpqb9g03ps: $
     buildOTF instance_ufos/Connery$ Scotch$ Text$ Extrabold$ Italic.ufo.json
   operation = buildOTF
   args = --filter ...  --filter FlattenComponentsFilter --filter $
       DecomposeTransformedComponentsFilter
   fontmake_type = -u
   fontmake_args =  --verbose WARNING 
-# Generating /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmp16erjl2l
-build /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmp16erjl2l: $
-    autohint /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpgn1mhrfd
+# Generating /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpn4rv_ezr
+build /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpn4rv_ezr: $
+    autohint /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpax2n49nf
   operation = autohint
   args = --fail-ok 
 # Generating ../fonts/ttf/Connery Scotch Text Extrabold Italic.ttf
 build ../fonts/ttf/Connery$ Scotch$ Text$ Extrabold$ Italic.ttf: fix $
-    /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmp16erjl2l
+    /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpn4rv_ezr
   operation = fix
   args = 
 # Generating ../fonts/otf/Connery Scotch Text Extrabold Italic.otf
 build ../fonts/otf/Connery$ Scotch$ Text$ Extrabold$ Italic.otf: fix $
-    /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpjn48ob5i
+    /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpqb9g03ps
   operation = fix
   args = 
-# Generating /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpryyisi16
-build /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpryyisi16: $
+# Generating /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmphirstxea
+build /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmphirstxea: $
     buildTTF instance_ufos/Connery$ Scotch$ Text$ Heavy$ Italic.ufo.json
   operation = buildTTF
   args = --filter ...  --filter FlattenComponentsFilter --filter $
       DecomposeTransformedComponentsFilter
   fontmake_type = -u
   fontmake_args =  --verbose WARNING 
-# Generating /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpnfqf5cdg
-build /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpnfqf5cdg: $
+# Generating /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmp7qkwk32j
+build /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmp7qkwk32j: $
     buildOTF instance_ufos/Connery$ Scotch$ Text$ Heavy$ Italic.ufo.json
   operation = buildOTF
   args = --filter ...  --filter FlattenComponentsFilter --filter $
       DecomposeTransformedComponentsFilter
   fontmake_type = -u
   fontmake_args =  --verbose WARNING 
-# Generating /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmp3yy3jwua
-build /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmp3yy3jwua: $
-    autohint /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpryyisi16
+# Generating /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpnjzw0lnv
+build /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpnjzw0lnv: $
+    autohint /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmphirstxea
   operation = autohint
   args = --fail-ok 
 # Generating ../fonts/ttf/Connery Scotch Text Heavy Italic.ttf
 build ../fonts/ttf/Connery$ Scotch$ Text$ Heavy$ Italic.ttf: fix $
-    /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmp3yy3jwua
+    /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpnjzw0lnv
   operation = fix
   args = 
 # Generating ../fonts/otf/Connery Scotch Text Heavy Italic.otf
 build ../fonts/otf/Connery$ Scotch$ Text$ Heavy$ Italic.otf: fix $
-    /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpnfqf5cdg
+    /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmp7qkwk32j
   operation = fix
   args = 
-# Generating /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpss31l9i6
-build /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpss31l9i6: $
+# Generating /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpuzdr0fmr
+build /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpuzdr0fmr: $
     buildTTF instance_ufos/Connery$ Scotch$ Text$ Black$ Italic.ufo.json
   operation = buildTTF
   args = --filter ...  --filter FlattenComponentsFilter --filter $
       DecomposeTransformedComponentsFilter
   fontmake_type = -u
   fontmake_args =  --verbose WARNING 
-# Generating /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmp8ex1xe4n
-build /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmp8ex1xe4n: $
+# Generating /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpa1o8reiu
+build /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpa1o8reiu: $
     buildOTF instance_ufos/Connery$ Scotch$ Text$ Black$ Italic.ufo.json
   operation = buildOTF
   args = --filter ...  --filter FlattenComponentsFilter --filter $
       DecomposeTransformedComponentsFilter
   fontmake_type = -u
   fontmake_args =  --verbose WARNING 
-# Generating /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmp0dyuilsu
-build /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmp0dyuilsu: $
-    autohint /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpss31l9i6
+# Generating /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpnc2mm8ti
+build /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpnc2mm8ti: $
+    autohint /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpuzdr0fmr
   operation = autohint
   args = --fail-ok 
 # Generating ../fonts/ttf/Connery Scotch Text Black Italic.ttf
 build ../fonts/ttf/Connery$ Scotch$ Text$ Black$ Italic.ttf: fix $
-    /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmp0dyuilsu
+    /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpnc2mm8ti
   operation = fix
   args = 
 # Generating ../fonts/otf/Connery Scotch Text Black Italic.otf
 build ../fonts/otf/Connery$ Scotch$ Text$ Black$ Italic.otf: fix $
-    /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmp8ex1xe4n
+    /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpa1o8reiu
   operation = fix
   args = 
-# Generating /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmp_dxb6d02
-build /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmp_dxb6d02: $
+# Generating /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpul6clhuv
+build /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpul6clhuv: $
     buildTTF instance_ufos/Connery$ Scotch$ Display$ Light$ Italic.ufo.json
   operation = buildTTF
   args = --filter ...  --filter FlattenComponentsFilter --filter $
       DecomposeTransformedComponentsFilter
   fontmake_type = -u
   fontmake_args =  --verbose WARNING 
-# Generating /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmp27gk6grj
-build /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmp27gk6grj: $
+# Generating /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpws1lbq6_
+build /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpws1lbq6_: $
     buildOTF instance_ufos/Connery$ Scotch$ Display$ Light$ Italic.ufo.json
   operation = buildOTF
   args = --filter ...  --filter FlattenComponentsFilter --filter $
       DecomposeTransformedComponentsFilter
   fontmake_type = -u
   fontmake_args =  --verbose WARNING 
-# Generating /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmp8e75sxxo
-build /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmp8e75sxxo: $
-    autohint /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmp_dxb6d02
+# Generating /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpr5kzn5pf
+build /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpr5kzn5pf: $
+    autohint /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpul6clhuv
   operation = autohint
   args = --fail-ok 
 # Generating ../fonts/ttf/Connery Scotch Display Light Italic.ttf
 build ../fonts/ttf/Connery$ Scotch$ Display$ Light$ Italic.ttf: fix $
-    /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmp8e75sxxo
+    /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpr5kzn5pf
   operation = fix
   args = 
 # Generating ../fonts/otf/Connery Scotch Display Light Italic.otf
 build ../fonts/otf/Connery$ Scotch$ Display$ Light$ Italic.otf: fix $
-    /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmp27gk6grj
+    /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpws1lbq6_
   operation = fix
   args = 
-# Generating /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmp4r_i6snh
-build /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmp4r_i6snh: $
+# Generating /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpl6bl6pg5
+build /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpl6bl6pg5: $
     buildTTF instance_ufos/Connery$ Scotch$ Display$ Book$ Italic.ufo.json
   operation = buildTTF
   args = --filter ...  --filter FlattenComponentsFilter --filter $
       DecomposeTransformedComponentsFilter
   fontmake_type = -u
   fontmake_args =  --verbose WARNING 
-# Generating /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmptlo89qhb
-build /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmptlo89qhb: $
+# Generating /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpg_skadrc
+build /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpg_skadrc: $
     buildOTF instance_ufos/Connery$ Scotch$ Display$ Book$ Italic.ufo.json
   operation = buildOTF
   args = --filter ...  --filter FlattenComponentsFilter --filter $
       DecomposeTransformedComponentsFilter
   fontmake_type = -u
   fontmake_args =  --verbose WARNING 
-# Generating /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpwmxg65ek
-build /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpwmxg65ek: $
-    autohint /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmp4r_i6snh
+# Generating /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpjjytf_az
+build /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpjjytf_az: $
+    autohint /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpl6bl6pg5
   operation = autohint
   args = --fail-ok 
 # Generating ../fonts/ttf/Connery Scotch Display Book Italic.ttf
 build ../fonts/ttf/Connery$ Scotch$ Display$ Book$ Italic.ttf: fix $
-    /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpwmxg65ek
+    /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpjjytf_az
   operation = fix
   args = 
 # Generating ../fonts/otf/Connery Scotch Display Book Italic.otf
 build ../fonts/otf/Connery$ Scotch$ Display$ Book$ Italic.otf: fix $
-    /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmptlo89qhb
+    /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpg_skadrc
   operation = fix
   args = 
-# Generating /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpc5rjn88j
-build /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpc5rjn88j: $
+# Generating /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmprzuq_fzn
+build /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmprzuq_fzn: $
     buildTTF instance_ufos/Connery$ Scotch$ Display$ Italic.ufo.json
   operation = buildTTF
   args = --filter ...  --filter FlattenComponentsFilter --filter $
       DecomposeTransformedComponentsFilter
   fontmake_type = -u
   fontmake_args =  --verbose WARNING 
-# Generating /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpqegcdhk_
-build /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpqegcdhk_: $
+# Generating /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpuaytnrri
+build /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpuaytnrri: $
     buildOTF instance_ufos/Connery$ Scotch$ Display$ Italic.ufo.json
   operation = buildOTF
   args = --filter ...  --filter FlattenComponentsFilter --filter $
       DecomposeTransformedComponentsFilter
   fontmake_type = -u
   fontmake_args =  --verbose WARNING 
-# Generating /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpikjmda4m
-build /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpikjmda4m: $
-    autohint /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpc5rjn88j
+# Generating /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmps_g66a4f
+build /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmps_g66a4f: $
+    autohint /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmprzuq_fzn
   operation = autohint
   args = --fail-ok 
 # Generating ../fonts/ttf/Connery Scotch Display Italic.ttf
 build ../fonts/ttf/Connery$ Scotch$ Display$ Italic.ttf: fix $
-    /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpikjmda4m
+    /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmps_g66a4f
   operation = fix
   args = 
 # Generating ../fonts/otf/Connery Scotch Display Italic.otf
 build ../fonts/otf/Connery$ Scotch$ Display$ Italic.otf: fix $
-    /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpqegcdhk_
+    /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpuaytnrri
   operation = fix
   args = 
-# Generating /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpiqorubee
-build /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpiqorubee: $
+# Generating /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmp11hn27mm
+build /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmp11hn27mm: $
     buildTTF instance_ufos/Connery$ Scotch$ Display$ Semibold$ Italic.ufo.json
   operation = buildTTF
   args = --filter ...  --filter FlattenComponentsFilter --filter $
       DecomposeTransformedComponentsFilter
   fontmake_type = -u
   fontmake_args =  --verbose WARNING 
-# Generating /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmp9rpdilow
-build /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmp9rpdilow: $
+# Generating /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmp91dzu1v5
+build /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmp91dzu1v5: $
     buildOTF instance_ufos/Connery$ Scotch$ Display$ Semibold$ Italic.ufo.json
   operation = buildOTF
   args = --filter ...  --filter FlattenComponentsFilter --filter $
       DecomposeTransformedComponentsFilter
   fontmake_type = -u
   fontmake_args =  --verbose WARNING 
-# Generating /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmp4gqet3eo
-build /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmp4gqet3eo: $
-    autohint /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpiqorubee
+# Generating /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmp3qbdoic8
+build /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmp3qbdoic8: $
+    autohint /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmp11hn27mm
   operation = autohint
   args = --fail-ok 
 # Generating ../fonts/ttf/Connery Scotch Display Semibold Italic.ttf
 build ../fonts/ttf/Connery$ Scotch$ Display$ Semibold$ Italic.ttf: fix $
-    /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmp4gqet3eo
+    /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmp3qbdoic8
   operation = fix
   args = 
 # Generating ../fonts/otf/Connery Scotch Display Semibold Italic.otf
 build ../fonts/otf/Connery$ Scotch$ Display$ Semibold$ Italic.otf: fix $
-    /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmp9rpdilow
+    /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmp91dzu1v5
   operation = fix
   args = 
-# Generating /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpcny_qk9u
-build /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpcny_qk9u: $
+# Generating /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmphh73y74g
+build /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmphh73y74g: $
     buildTTF instance_ufos/Connery$ Scotch$ Display$ Bold$ Italic.ufo.json
   operation = buildTTF
   args = --filter ...  --filter FlattenComponentsFilter --filter $
       DecomposeTransformedComponentsFilter
   fontmake_type = -u
   fontmake_args =  --verbose WARNING 
-# Generating /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpsyz4x4r6
-build /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpsyz4x4r6: $
+# Generating /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmp5xj7auqv
+build /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmp5xj7auqv: $
     buildOTF instance_ufos/Connery$ Scotch$ Display$ Bold$ Italic.ufo.json
   operation = buildOTF
   args = --filter ...  --filter FlattenComponentsFilter --filter $
       DecomposeTransformedComponentsFilter
   fontmake_type = -u
   fontmake_args =  --verbose WARNING 
-# Generating /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpg9fo4qc8
-build /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpg9fo4qc8: $
-    autohint /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpcny_qk9u
+# Generating /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmp16bq_jrj
+build /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmp16bq_jrj: $
+    autohint /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmphh73y74g
   operation = autohint
   args = --fail-ok 
 # Generating ../fonts/ttf/Connery Scotch Display Bold Italic.ttf
 build ../fonts/ttf/Connery$ Scotch$ Display$ Bold$ Italic.ttf: fix $
-    /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpg9fo4qc8
+    /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmp16bq_jrj
   operation = fix
   args = 
 # Generating ../fonts/otf/Connery Scotch Display Bold Italic.otf
 build ../fonts/otf/Connery$ Scotch$ Display$ Bold$ Italic.otf: fix $
-    /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpsyz4x4r6
+    /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmp5xj7auqv
   operation = fix
   args = 
-# Generating /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmplyxo4ffw
-build /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmplyxo4ffw: $
+# Generating /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpc_1iphzz
+build /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpc_1iphzz: $
     buildTTF $
     instance_ufos/Connery$ Scotch$ Display$ Extrabold$ Italic.ufo.json
   operation = buildTTF
@@ -1433,8 +1434,8 @@ build /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmplyxo4ffw: $
       DecomposeTransformedComponentsFilter
   fontmake_type = -u
   fontmake_args =  --verbose WARNING 
-# Generating /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmp0w1thwse
-build /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmp0w1thwse: $
+# Generating /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpzxww9ews
+build /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpzxww9ews: $
     buildOTF $
     instance_ufos/Connery$ Scotch$ Display$ Extrabold$ Italic.ufo.json
   operation = buildOTF
@@ -1442,85 +1443,85 @@ build /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmp0w1thwse: $
       DecomposeTransformedComponentsFilter
   fontmake_type = -u
   fontmake_args =  --verbose WARNING 
-# Generating /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpxamnrv_l
-build /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpxamnrv_l: $
-    autohint /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmplyxo4ffw
+# Generating /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmppgo2gxo3
+build /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmppgo2gxo3: $
+    autohint /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpc_1iphzz
   operation = autohint
   args = --fail-ok 
 # Generating ../fonts/ttf/Connery Scotch Display Extrabold Italic.ttf
 build ../fonts/ttf/Connery$ Scotch$ Display$ Extrabold$ Italic.ttf: fix $
-    /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpxamnrv_l
+    /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmppgo2gxo3
   operation = fix
   args = 
 # Generating ../fonts/otf/Connery Scotch Display Extrabold Italic.otf
 build ../fonts/otf/Connery$ Scotch$ Display$ Extrabold$ Italic.otf: fix $
-    /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmp0w1thwse
+    /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpzxww9ews
   operation = fix
   args = 
-# Generating /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpocu5orig
-build /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpocu5orig: $
+# Generating /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpqz_r8kc6
+build /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpqz_r8kc6: $
     buildTTF instance_ufos/Connery$ Scotch$ Display$ Heavy$ Italic.ufo.json
   operation = buildTTF
   args = --filter ...  --filter FlattenComponentsFilter --filter $
       DecomposeTransformedComponentsFilter
   fontmake_type = -u
   fontmake_args =  --verbose WARNING 
-# Generating /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpqae17ht6
-build /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpqae17ht6: $
+# Generating /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpzghjjs56
+build /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpzghjjs56: $
     buildOTF instance_ufos/Connery$ Scotch$ Display$ Heavy$ Italic.ufo.json
   operation = buildOTF
   args = --filter ...  --filter FlattenComponentsFilter --filter $
       DecomposeTransformedComponentsFilter
   fontmake_type = -u
   fontmake_args =  --verbose WARNING 
-# Generating /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpl_6g32ed
-build /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpl_6g32ed: $
-    autohint /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpocu5orig
+# Generating /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpnav00qj6
+build /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpnav00qj6: $
+    autohint /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpqz_r8kc6
   operation = autohint
   args = --fail-ok 
 # Generating ../fonts/ttf/Connery Scotch Display Heavy Italic.ttf
 build ../fonts/ttf/Connery$ Scotch$ Display$ Heavy$ Italic.ttf: fix $
-    /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpl_6g32ed
+    /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpnav00qj6
   operation = fix
   args = 
 # Generating ../fonts/otf/Connery Scotch Display Heavy Italic.otf
 build ../fonts/otf/Connery$ Scotch$ Display$ Heavy$ Italic.otf: fix $
-    /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpqae17ht6
+    /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpzghjjs56
   operation = fix
   args = 
-# Generating /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpm1jj0xis
-build /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpm1jj0xis: $
+# Generating /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmp4ejyrb31
+build /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmp4ejyrb31: $
     buildTTF instance_ufos/Connery$ Scotch$ Display$ Black$ Italic.ufo.json
   operation = buildTTF
   args = --filter ...  --filter FlattenComponentsFilter --filter $
       DecomposeTransformedComponentsFilter
   fontmake_type = -u
   fontmake_args =  --verbose WARNING 
-# Generating /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpthoszxha
-build /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpthoszxha: $
+# Generating /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpjkq41jp3
+build /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpjkq41jp3: $
     buildOTF instance_ufos/Connery$ Scotch$ Display$ Black$ Italic.ufo.json
   operation = buildOTF
   args = --filter ...  --filter FlattenComponentsFilter --filter $
       DecomposeTransformedComponentsFilter
   fontmake_type = -u
   fontmake_args =  --verbose WARNING 
-# Generating /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmp2wfd2kqz
-build /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmp2wfd2kqz: $
-    autohint /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpm1jj0xis
+# Generating /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpcdj3ep_3
+build /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpcdj3ep_3: $
+    autohint /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmp4ejyrb31
   operation = autohint
   args = --fail-ok 
 # Generating ../fonts/ttf/Connery Scotch Display Black Italic.ttf
 build ../fonts/ttf/Connery$ Scotch$ Display$ Black$ Italic.ttf: fix $
-    /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmp2wfd2kqz
+    /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpcdj3ep_3
   operation = fix
   args = 
 # Generating ../fonts/otf/Connery Scotch Display Black Italic.otf
 build ../fonts/otf/Connery$ Scotch$ Display$ Black$ Italic.otf: fix $
-    /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpthoszxha
+    /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpjkq41jp3
   operation = fix
   args = 
 default $
-    /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmp50g19wsk.buildFvarInstancesstamp $
+    /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpakfbag80.buildFvarInstancesstamp $
     ../fonts/webfonts/ConneryScotch[opsz,wght].woff2 $
     ../fonts/webfonts/ConneryScotch-Italic[opsz,wght].woff2 $
     ../fonts/webfonts/Connery$ Scotch$ Text$ Light.woff2 $
@@ -1555,7 +1556,7 @@ default $
     ../fonts/webfonts/Connery$ Scotch$ Display$ Extrabold$ Italic.woff2 $
     ../fonts/webfonts/Connery$ Scotch$ Display$ Heavy$ Italic.woff2 $
     ../fonts/webfonts/Connery$ Scotch$ Display$ Black$ Italic.woff2 $
-    /var/folders/my/yby_l28s23s277s55zp2x4240000gn/T/tmpnyh4a23z.buildFvarInstancesstamp $
+    /var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpt_0my426.buildFvarInstancesstamp $
     ../fonts/otf/Connery$ Scotch$ Text$ Light.otf $
     ../fonts/otf/Connery$ Scotch$ Text$ Book.otf $
     ../fonts/otf/Connery$ Scotch$ Text$ Regular.otf $

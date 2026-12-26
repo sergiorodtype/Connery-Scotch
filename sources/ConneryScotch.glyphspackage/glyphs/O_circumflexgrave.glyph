@@ -15,7 +15,7 @@ ref = O;
 alignment = -1;
 pos = (248,194);
 ref = circumflexcomb_gravecomb;
-},
+}
 );
 };
 layerId = "46DCCA9C-8ACC-4B7E-AA11-BF84ACA4CBBA";
@@ -28,7 +28,7 @@ ref = O;
 alignment = -1;
 pos = (248,194);
 ref = circumflexcomb_gravecomb;
-},
+}
 );
 userData = {
 com.hugojourdan.ColorFlow = {
@@ -57,7 +57,7 @@ ref = O;
 {
 pos = (256,194);
 ref = circumflexcomb_gravecomb;
-},
+}
 );
 };
 layerId = "59504889-CB00-402A-85FD-B384B1F06D0E";
@@ -68,7 +68,7 @@ ref = O;
 {
 pos = (256,194);
 ref = circumflexcomb_gravecomb;
-},
+}
 );
 userData = {
 com.hugojourdan.ColorFlow = {
@@ -99,7 +99,7 @@ ref = O;
 alignment = -1;
 pos = (248,194);
 ref = circumflexcomb_gravecomb;
-},
+}
 );
 };
 layerId = m004;
@@ -112,7 +112,7 @@ ref = O;
 alignment = -1;
 pos = (248,194);
 ref = circumflexcomb_gravecomb;
-},
+}
 );
 userData = {
 com.hugojourdan.ColorFlow = {
@@ -141,7 +141,7 @@ ref = O;
 {
 pos = (253,194);
 ref = circumflexcomb_gravecomb;
-},
+}
 );
 };
 layerId = m006;
@@ -152,7 +152,7 @@ ref = O;
 {
 pos = (253,194);
 ref = circumflexcomb_gravecomb;
-},
+}
 );
 userData = {
 com.hugojourdan.ColorFlow = {
@@ -181,7 +181,7 @@ ref = O;
 {
 pos = (250,194);
 ref = circumflexcomb_gravecomb;
-},
+}
 );
 userData = {
 com.hugojourdan.ColorFlow = {
@@ -210,7 +210,7 @@ ref = O;
 {
 pos = (245,194);
 ref = circumflexcomb_gravecomb;
-},
+}
 );
 userData = {
 com.hugojourdan.ColorFlow = {
@@ -229,7 +229,7 @@ com.hugojourdan.ColorFlow = {
 };
 };
 width = 713;
-},
+}
 );
 unicode = 7890;
 }

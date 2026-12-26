@@ -1,10 +1,4 @@
 {
-axes = (
-{
-default = 100;
-name = shoulderWidth;
-},
-);
 color = 4;
 export = 0;
 glyphname = _part.shoulder;
@@ -17,9 +11,12 @@ name = _connect;
 {
 name = connect;
 pos = (312,0);
-},
+}
 );
 layerId = "46DCCA9C-8ACC-4B7E-AA11-BF84ACA4CBBA";
+partSelection = {
+shoulderWidth = 2;
+};
 shapes = (
 {
 closed = 1;
@@ -49,9 +46,9 @@ nodes = (
 (239,42,o),
 (203,42,cs),
 (177,42,l),
-(177,0,l),
+(177,0,l)
 );
-},
+}
 );
 userData = {
 com.hugojourdan.ColorFlow = {
@@ -80,9 +77,12 @@ pos = (18,0);
 {
 name = connect;
 pos = (362,0);
-},
+}
 );
 layerId = "59504889-CB00-402A-85FD-B384B1F06D0E";
+partSelection = {
+shoulderWidth = 2;
+};
 shapes = (
 {
 closed = 1;
@@ -112,9 +112,9 @@ nodes = (
 (145,83,o),
 (114,83,cs),
 (97,83,l),
-(97,0,l),
+(97,0,l)
 );
-},
+}
 );
 userData = {
 com.hugojourdan.ColorFlow = {
@@ -143,9 +143,12 @@ pos = (10,0);
 {
 name = connect;
 pos = (322,0);
-},
+}
 );
 layerId = m004;
+partSelection = {
+shoulderWidth = 2;
+};
 shapes = (
 {
 closed = 1;
@@ -175,9 +178,9 @@ nodes = (
 (253,30,o),
 (205,30,cs),
 (189,30,l),
-(189,0,l),
+(189,0,l)
 );
-},
+}
 );
 userData = {
 com.hugojourdan.ColorFlow = {
@@ -206,9 +209,12 @@ pos = (19,0);
 {
 name = connect;
 pos = (352,0);
-},
+}
 );
 layerId = m006;
+partSelection = {
+shoulderWidth = 2;
+};
 shapes = (
 {
 closed = 1;
@@ -238,9 +244,9 @@ nodes = (
 (130,41,o),
 (105,41,cs),
 (95,41,l),
-(95,0,l),
+(95,0,l)
 );
-},
+}
 );
 userData = {
 com.hugojourdan.ColorFlow = {
@@ -268,18 +274,14 @@ name = _connect;
 {
 name = connect;
 pos = (304,0);
-},
+}
 );
 associatedMasterId = "46DCCA9C-8ACC-4B7E-AA11-BF84ACA4CBBA";
-attr = {
-coordinates = (
-"-",
-"-",
-0,
-);
-};
 layerId = "24FC29A0-2FB0-4D70-82EC-F4AF6FB64633";
 name = NarrowShoulder;
+partSelection = {
+shoulderWidth = 1;
+};
 shapes = (
 {
 closed = 1;
@@ -309,9 +311,9 @@ nodes = (
 (231,42,o),
 (195,42,cs),
 (169,42,l),
-(169,0,l),
+(169,0,l)
 );
-},
+}
 );
 width = 383;
 },
@@ -324,18 +326,14 @@ pos = (18,0);
 {
 name = connect;
 pos = (363,0);
-},
+}
 );
 associatedMasterId = "59504889-CB00-402A-85FD-B384B1F06D0E";
-attr = {
-coordinates = (
-"-",
-"-",
-0,
-);
-};
 layerId = "F15B110C-E542-4421-8525-04E806618C7C";
 name = NarrowShoulder;
+partSelection = {
+shoulderWidth = 1;
+};
 shapes = (
 {
 closed = 1;
@@ -365,9 +363,9 @@ nodes = (
 (137,83,o),
 (108,83,cs),
 (92,83,l),
-(92,0,l),
+(92,0,l)
 );
-},
+}
 );
 width = 409;
 },
@@ -380,18 +378,14 @@ pos = (10,0);
 {
 name = connect;
 pos = (310,0);
-},
+}
 );
 associatedMasterId = m004;
-attr = {
-coordinates = (
-"-",
-"-",
-0,
-);
-};
 layerId = "9918D1E3-427F-4DF0-B233-C6F9BEE304CA";
 name = NarrowShoulder;
+partSelection = {
+shoulderWidth = 1;
+};
 shapes = (
 {
 closed = 1;
@@ -421,9 +415,9 @@ nodes = (
 (241,30,o),
 (193,30,cs),
 (177,30,l),
-(177,0,l),
+(177,0,l)
 );
-},
+}
 );
 width = 387;
 },
@@ -436,18 +430,14 @@ pos = (19,0);
 {
 name = connect;
 pos = (342,0);
-},
+}
 );
 associatedMasterId = m006;
-attr = {
-coordinates = (
-"-",
-"-",
-0,
-);
-};
 layerId = "E2D38149-68E9-49CB-B6DB-B1791C06CB7C";
 name = NarrowShoulder;
+partSelection = {
+shoulderWidth = 1;
+};
 shapes = (
 {
 closed = 1;
@@ -477,9 +467,9 @@ nodes = (
 (117,41,o),
 (87,41,cs),
 (75,41,l),
-(75,0,l),
+(75,0,l)
 );
-},
+}
 );
 width = 423;
 },
@@ -492,9 +482,12 @@ pos = (1.016,0);
 {
 name = connect;
 pos = (312,0);
-},
+}
 );
 layerId = "04CA16E4-B033-4EBE-9215-5C79DEB94EA3";
+partSelection = {
+shoulderWidth = 2;
+};
 shapes = (
 {
 closed = 1;
@@ -524,9 +517,9 @@ nodes = (
 (216,53,o),
 (174,53,cs),
 (146,53,l),
-(146,0,l),
+(146,0,l)
 );
-},
+}
 );
 userData = {
 com.hugojourdan.ColorFlow = {
@@ -555,9 +548,12 @@ pos = (1.073,0);
 {
 name = connect;
 pos = (298,0);
-},
+}
 );
 layerId = "F810EFBB-E4F7-48A0-B649-805841C3D9D7";
+partSelection = {
+shoulderWidth = 2;
+};
 shapes = (
 {
 closed = 1;
@@ -587,9 +583,9 @@ nodes = (
 (189,36,o),
 (146,36,cs),
 (125,36,l),
-(125,0,l),
+(125,0,l)
 );
-},
+}
 );
 userData = {
 com.hugojourdan.ColorFlow = {
@@ -618,18 +614,14 @@ pos = (1.016,0);
 {
 name = connect;
 pos = (312.048,0);
-},
+}
 );
 associatedMasterId = "04CA16E4-B033-4EBE-9215-5C79DEB94EA3";
-attr = {
-coordinates = (
-"-",
-"-",
-0,
-);
-};
 layerId = "04CA16E4-NARROW-4EBE-9215-5C79DEB94EA3";
 name = NarrowShoulder;
+partSelection = {
+shoulderWidth = 1;
+};
 shapes = (
 {
 closed = 1;
@@ -659,9 +651,9 @@ nodes = (
 (216,53,o),
 (174,53,cs),
 (146,53,l),
-(146,0,l),
+(146,0,l)
 );
-},
+}
 );
 width = 390.93548;
 },
@@ -674,18 +666,14 @@ pos = (1.073,0);
 {
 name = connect;
 pos = (298.218,0);
-},
+}
 );
 associatedMasterId = "F810EFBB-E4F7-48A0-B649-805841C3D9D7";
-attr = {
-coordinates = (
-"-",
-"-",
-0,
-);
-};
 layerId = "F810EFBB-NARROW-48A0-B649-805841C3D9D7";
 name = NarrowShoulder;
+partSelection = {
+shoulderWidth = 1;
+};
 shapes = (
 {
 closed = 1;
@@ -715,11 +703,18 @@ nodes = (
 (189,36,o),
 (146,36,cs),
 (125,36,l),
-(125,0,l),
+(125,0,l)
 );
-},
+}
 );
 width = 385.10484;
-},
+}
+);
+partsSettings = (
+{
+bottomValue = 0;
+name = shoulderWidth;
+topValue = 100;
+}
 );
 }

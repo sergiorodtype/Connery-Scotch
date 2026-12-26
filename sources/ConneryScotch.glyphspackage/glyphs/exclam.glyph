@@ -30,13 +30,13 @@ nodes = (
 (60,555,cs),
 (68,477,o),
 (83,373,o),
-(83,201,cs),
+(83,201,cs)
 );
 },
 {
 pos = (-16,-2);
 ref = period;
-},
+}
 );
 };
 layerId = "46DCCA9C-8ACC-4B7E-AA11-BF84ACA4CBBA";
@@ -64,13 +64,13 @@ nodes = (
 (60,555,cs),
 (68,477,o),
 (83,373,o),
-(83,201,cs),
+(83,201,cs)
 );
 },
 {
 pos = (-16,-2);
 ref = period;
-},
+}
 );
 userData = {
 com.hugojourdan.ColorFlow = {
@@ -116,13 +116,13 @@ nodes = (
 (29,536,cs),
 (49,460,o),
 (100,415,o),
-(100,225,cs),
+(100,225,cs)
 );
 },
 {
 pos = (11,0);
 ref = period;
-},
+}
 );
 };
 layerId = "59504889-CB00-402A-85FD-B384B1F06D0E";
@@ -150,13 +150,13 @@ nodes = (
 (29,536,cs),
 (49,460,o),
 (100,415,o),
-(100,225,cs),
+(100,225,cs)
 );
 },
 {
 pos = (11,0);
 ref = period;
-},
+}
 );
 userData = {
 com.hugojourdan.ColorFlow = {
@@ -202,13 +202,13 @@ nodes = (
 (60,555,cs),
 (68,477,o),
 (83,373,o),
-(83,201,cs),
+(83,201,cs)
 );
 },
 {
 pos = (-16,-2);
 ref = period;
-},
+}
 );
 };
 layerId = m004;
@@ -236,13 +236,13 @@ nodes = (
 (60,555,cs),
 (68,477,o),
 (83,373,o),
-(83,201,cs),
+(83,201,cs)
 );
 },
 {
 pos = (-16,-2);
 ref = period;
-},
+}
 );
 userData = {
 com.hugojourdan.ColorFlow = {
@@ -288,13 +288,13 @@ nodes = (
 (29,536,cs),
 (49,460,o),
 (100,415,o),
-(100,225,cs),
+(100,225,cs)
 );
 },
 {
 pos = (11,0);
 ref = period;
-},
+}
 );
 };
 layerId = m006;
@@ -322,13 +322,13 @@ nodes = (
 (29,536,cs),
 (49,460,o),
 (100,415,o),
-(100,225,cs),
+(100,225,cs)
 );
 },
 {
 pos = (11,0);
 ref = period;
-},
+}
 );
 userData = {
 com.hugojourdan.ColorFlow = {
@@ -374,13 +374,13 @@ nodes = (
 (48.815,553.927,cs),
 (64.097,478.871,o),
 (80.185,378.202,o),
-(80.185,202.355,cs),
+(80.185,202.355,cs)
 );
 },
 {
 pos = (-11.645,0);
 ref = period;
-},
+}
 );
 userData = {
 com.hugojourdan.ColorFlow = {
@@ -426,13 +426,13 @@ nodes = (
 (48.815,553.927,cs),
 (64.097,478.871,o),
 (80.185,378.202,o),
-(80.185,202.355,cs),
+(80.185,202.355,cs)
 );
 },
 {
 pos = (-11.645,0);
 ref = period;
-},
+}
 );
 userData = {
 com.hugojourdan.ColorFlow = {
@@ -451,7 +451,7 @@ com.hugojourdan.ColorFlow = {
 };
 };
 width = 196.70968;
-},
+}
 );
 unicode = 33;
 }

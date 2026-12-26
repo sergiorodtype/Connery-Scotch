@@ -1,5 +1,5 @@
 {
-color = (0.671,0.949,0.38,1);
+color = (171,242,97,255);
 glyphname = Udieresisgrave;
 kernLeft = U;
 kernRight = U;
@@ -17,7 +17,7 @@ ref = dieresiscomb;
 {
 pos = (290,298);
 ref = gravecomb;
-},
+}
 );
 };
 layerId = "46DCCA9C-8ACC-4B7E-AA11-BF84ACA4CBBA";
@@ -32,7 +32,7 @@ ref = dieresiscomb;
 {
 pos = (290,298);
 ref = gravecomb;
-},
+}
 );
 userData = {
 com.hugojourdan.ColorFlow = {
@@ -65,7 +65,7 @@ ref = dieresiscomb;
 {
 pos = (302,362);
 ref = gravecomb;
-},
+}
 );
 };
 layerId = "59504889-CB00-402A-85FD-B384B1F06D0E";
@@ -80,7 +80,7 @@ ref = dieresiscomb;
 {
 pos = (312,362);
 ref = gravecomb;
-},
+}
 );
 userData = {
 com.hugojourdan.ColorFlow = {
@@ -113,7 +113,7 @@ ref = dieresiscomb;
 {
 pos = (290,298);
 ref = gravecomb;
-},
+}
 );
 };
 layerId = m004;
@@ -128,7 +128,7 @@ ref = dieresiscomb;
 {
 pos = (290,298);
 ref = gravecomb;
-},
+}
 );
 userData = {
 com.hugojourdan.ColorFlow = {
@@ -161,7 +161,7 @@ ref = dieresiscomb;
 {
 pos = (302,362);
 ref = gravecomb;
-},
+}
 );
 };
 layerId = m006;
@@ -176,7 +176,7 @@ ref = dieresiscomb;
 {
 pos = (312,362);
 ref = gravecomb;
-},
+}
 );
 userData = {
 com.hugojourdan.ColorFlow = {
@@ -209,7 +209,7 @@ ref = dieresiscomb;
 {
 pos = (292,316);
 ref = gravecomb;
-},
+}
 );
 userData = {
 com.hugojourdan.ColorFlow = {
@@ -242,7 +242,7 @@ ref = dieresiscomb;
 {
 pos = (292,312);
 ref = gravecomb;
-},
+}
 );
 userData = {
 com.hugojourdan.ColorFlow = {
@@ -261,7 +261,7 @@ com.hugojourdan.ColorFlow = {
 };
 };
 width = 725;
-},
+}
 );
 unicode = 475;
 }

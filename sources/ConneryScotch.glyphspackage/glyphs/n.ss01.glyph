@@ -159,9 +159,9 @@ nodes = (
 (440,31,cs),
 (440,-4,o),
 (468,-26,o),
-(500,-26,cs),
+(500,-26,cs)
 );
-},
+}
 );
 userData = {
 com.hugojourdan.ColorFlow = {
@@ -338,9 +338,9 @@ nodes = (
 (440,31,cs),
 (440,-4,o),
 (468,-26,o),
-(500,-26,cs),
+(500,-26,cs)
 );
-},
+}
 );
 userData = {
 com.hugojourdan.ColorFlow = {
@@ -517,9 +517,9 @@ nodes = (
 (440,31,cs),
 (440,-4,o),
 (468,-26,o),
-(500,-26,cs),
+(500,-26,cs)
 );
-},
+}
 );
 userData = {
 com.hugojourdan.ColorFlow = {
@@ -696,9 +696,9 @@ nodes = (
 (440,31,cs),
 (440,-4,o),
 (468,-26,o),
-(500,-26,cs),
+(500,-26,cs)
 );
-},
+}
 );
 };
 layerId = m006;
@@ -857,9 +857,9 @@ nodes = (
 (440,31,cs),
 (440,-4,o),
 (468,-26,o),
-(500,-26,cs),
+(500,-26,cs)
 );
-},
+}
 );
 userData = {
 com.hugojourdan.ColorFlow = {
@@ -1036,9 +1036,9 @@ nodes = (
 (440,31,cs),
 (440,-4,o),
 (468,-26,o),
-(500,-26,cs),
+(500,-26,cs)
 );
-},
+}
 );
 userData = {
 com.hugojourdan.ColorFlow = {
@@ -1215,9 +1215,9 @@ nodes = (
 (440,31,cs),
 (440,-4,o),
 (468,-26,o),
-(500,-26,cs),
+(500,-26,cs)
 );
-},
+}
 );
 userData = {
 com.hugojourdan.ColorFlow = {
@@ -1236,6 +1236,6 @@ com.hugojourdan.ColorFlow = {
 };
 };
 width = 1000;
-},
+}
 );
 }

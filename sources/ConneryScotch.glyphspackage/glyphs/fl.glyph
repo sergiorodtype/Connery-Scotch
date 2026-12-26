@@ -63,9 +63,9 @@ nodes = (
 (80,41,o),
 (48,41,cs),
 (25,41,l),
-(25,0,l),
+(25,0,l)
 );
-},
+}
 );
 };
 hints = (
@@ -92,7 +92,7 @@ type = Corner;
 name = _corner.left.lowercase;
 origin = (0,33);
 type = Corner;
-},
+}
 );
 layerId = "46DCCA9C-8ACC-4B7E-AA11-BF84ACA4CBBA";
 shapes = (
@@ -132,9 +132,9 @@ nodes = (
 (41,447,o),
 (61,448,o),
 (94,448,c),
-(94,0,l),
+(94,0,l)
 );
-},
+}
 );
 userData = {
 com.hugojourdan.ColorFlow = {
@@ -213,9 +213,9 @@ nodes = (
 (82,84,o),
 (53,84,cs),
 (33,84,l),
-(33,0,l),
+(33,0,l)
 );
-},
+}
 );
 };
 hints = (
@@ -243,7 +243,7 @@ type = Corner;
 name = _corner.left.lowercase;
 origin = (0,33);
 type = Corner;
-},
+}
 );
 layerId = "59504889-CB00-402A-85FD-B384B1F06D0E";
 shapes = (
@@ -283,9 +283,9 @@ nodes = (
 (53,393,o),
 (74,393,o),
 (93,393,c),
-(93,0,l),
+(93,0,l)
 );
-},
+}
 );
 userData = {
 com.hugojourdan.ColorFlow = {
@@ -364,9 +364,9 @@ nodes = (
 (78,31,o),
 (46,31,cs),
 (23,31,l),
-(23,0,l),
+(23,0,l)
 );
-},
+}
 );
 };
 hints = (
@@ -393,7 +393,7 @@ type = Corner;
 name = _corner.left.lowercase;
 origin = (0,33);
 type = Corner;
-},
+}
 );
 layerId = m004;
 shapes = (
@@ -433,9 +433,9 @@ nodes = (
 (39,447,o),
 (59,448,o),
 (92,448,c),
-(92,0,l),
+(92,0,l)
 );
-},
+}
 );
 userData = {
 com.hugojourdan.ColorFlow = {
@@ -514,9 +514,9 @@ nodes = (
 (87,42,o),
 (58,42,cs),
 (38,42,l),
-(38,0,l),
+(38,0,l)
 );
-},
+}
 );
 };
 hints = (
@@ -544,7 +544,7 @@ type = Corner;
 name = _corner.left.lowercase;
 origin = (0,33);
 type = Corner;
-},
+}
 );
 layerId = m006;
 shapes = (
@@ -584,9 +584,9 @@ nodes = (
 (54,429,o),
 (80,429,o),
 (99,429,c),
-(99,0,l),
+(99,0,l)
 );
-},
+}
 );
 userData = {
 com.hugojourdan.ColorFlow = {
@@ -632,7 +632,7 @@ type = Corner;
 name = _corner.left.lowercase;
 origin = (0,33);
 type = Corner;
-},
+}
 );
 layerId = "04CA16E4-B033-4EBE-9215-5C79DEB94EA3";
 shapes = (
@@ -672,9 +672,9 @@ nodes = (
 (49,434,o),
 (83,434,o),
 (107,434,c),
-(107,0,l),
+(107,0,l)
 );
-},
+}
 );
 userData = {
 com.hugojourdan.ColorFlow = {
@@ -720,7 +720,7 @@ type = Corner;
 name = _corner.left.lowercase;
 origin = (0,33);
 type = Corner;
-},
+}
 );
 layerId = "F810EFBB-E4F7-48A0-B649-805841C3D9D7";
 shapes = (
@@ -760,9 +760,9 @@ nodes = (
 (78.532,441.266,o),
 (89.435,441.266,o),
 (108.435,441.266,c),
-(108.435,0,l),
+(108.435,0,l)
 );
-},
+}
 );
 userData = {
 com.hugojourdan.ColorFlow = {
@@ -781,7 +781,7 @@ com.hugojourdan.ColorFlow = {
 };
 };
 width = 654;
-},
+}
 );
 metricLeft = f;
 metricRight = l;

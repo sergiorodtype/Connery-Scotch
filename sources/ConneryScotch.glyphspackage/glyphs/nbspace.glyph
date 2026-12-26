@@ -121,7 +121,7 @@ com.hugojourdan.ColorFlow = {
 };
 };
 width = 200;
-},
+}
 );
 metricWidth = space;
 unicode = 160;

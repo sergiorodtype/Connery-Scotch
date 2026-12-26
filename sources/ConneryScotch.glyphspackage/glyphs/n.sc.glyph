@@ -13,7 +13,7 @@ pos = (344,0);
 {
 name = top;
 pos = (351,527);
-},
+}
 );
 background = {
 anchors = (
@@ -24,7 +24,7 @@ pos = (345,0);
 {
 name = top;
 pos = (351,526);
-},
+}
 );
 shapes = (
 {
@@ -70,9 +70,9 @@ nodes = (
 (174,443,l),
 (291,301,o),
 (423,135,o),
-(536,-5,c),
+(536,-5,c)
 );
-},
+}
 );
 };
 hints = (
@@ -106,7 +106,7 @@ options = 2;
 origin = (0,0);
 scale = (-1,1);
 type = Corner;
-},
+}
 );
 layerId = "46DCCA9C-8ACC-4B7E-AA11-BF84ACA4CBBA";
 shapes = (
@@ -128,9 +128,9 @@ nodes = (
 (292,410,o),
 (200,527,c),
 (133,527,l),
-(133,0,l),
+(133,0,l)
 );
-},
+}
 );
 userData = {
 RMXScaler = {
@@ -164,7 +164,7 @@ pos = (403,0);
 {
 name = top;
 pos = (409,527);
-},
+}
 );
 background = {
 anchors = (
@@ -175,7 +175,7 @@ pos = (409,0);
 {
 name = top;
 pos = (417,527);
-},
+}
 );
 shapes = (
 {
@@ -221,9 +221,9 @@ nodes = (
 (177,422,l),
 (258,323,o),
 (387,144,o),
-(499,2,c),
+(499,2,c)
 );
-},
+}
 );
 };
 hints = (
@@ -257,7 +257,7 @@ options = 2;
 origin = (0,0);
 scale = (-1,1);
 type = Corner;
-},
+}
 );
 layerId = "59504889-CB00-402A-85FD-B384B1F06D0E";
 shapes = (
@@ -279,9 +279,9 @@ nodes = (
 (431,415,o),
 (348,526,c),
 (125,526,l),
-(125,0,l),
+(125,0,l)
 );
-},
+}
 );
 userData = {
 RMXScaler = {
@@ -315,7 +315,7 @@ pos = (344,0);
 {
 name = top;
 pos = (350,527);
-},
+}
 );
 background = {
 anchors = (
@@ -326,7 +326,7 @@ pos = (346,0);
 {
 name = top;
 pos = (353,527);
-},
+}
 );
 shapes = (
 {
@@ -372,9 +372,9 @@ nodes = (
 (169,453,l),
 (288,311,o),
 (427,135,o),
-(541,-5,c),
+(541,-5,c)
 );
-},
+}
 );
 };
 hints = (
@@ -408,7 +408,7 @@ options = 2;
 origin = (0,0);
 scale = (-1,1);
 type = Corner;
-},
+}
 );
 layerId = m004;
 shapes = (
@@ -430,9 +430,9 @@ nodes = (
 (291,410,o),
 (198,527,c),
 (133,527,l),
-(133,0,l),
+(133,0,l)
 );
-},
+}
 );
 userData = {
 RMXScaler = {
@@ -466,7 +466,7 @@ pos = (388,0);
 {
 name = top;
 pos = (394,527);
-},
+}
 );
 background = {
 anchors = (
@@ -477,7 +477,7 @@ pos = (409,0);
 {
 name = top;
 pos = (418,527);
-},
+}
 );
 shapes = (
 {
@@ -523,9 +523,9 @@ nodes = (
 (179,417,l),
 (260,318,o),
 (387,143,o),
-(500,2,c),
+(500,2,c)
 );
-},
+}
 );
 };
 hints = (
@@ -559,7 +559,7 @@ options = 2;
 origin = (0,0);
 scale = (-1,1);
 type = Corner;
-},
+}
 );
 layerId = m006;
 shapes = (
@@ -581,9 +581,9 @@ nodes = (
 (418,416,o),
 (335,527,c),
 (125,527,l),
-(125,0,l),
+(125,0,l)
 );
-},
+}
 );
 userData = {
 RMXScaler = {
@@ -617,7 +617,7 @@ pos = (361,0);
 {
 name = top;
 pos = (376,527);
-},
+}
 );
 hints = (
 {
@@ -650,7 +650,7 @@ options = 2;
 origin = (0,0);
 scale = (-1,1);
 type = Corner;
-},
+}
 );
 layerId = "04CA16E4-B033-4EBE-9215-5C79DEB94EA3";
 shapes = (
@@ -672,9 +672,9 @@ nodes = (
 (325,414,o),
 (239,527,c),
 (130,527,l),
-(130,0,l),
+(130,0,l)
 );
-},
+}
 );
 userData = {
 RMXScaler = {
@@ -708,7 +708,7 @@ pos = (353.089,0);
 {
 name = top;
 pos = (368.524,527);
-},
+}
 );
 hints = (
 {
@@ -741,7 +741,7 @@ options = 2;
 origin = (0,14);
 scale = (-1,1);
 type = Corner;
-},
+}
 );
 layerId = "F810EFBB-E4F7-48A0-B649-805841C3D9D7";
 shapes = (
@@ -763,9 +763,9 @@ nodes = (
 (318,413,o),
 (231,527,c),
 (129,527,l),
-(129,0,l),
+(129,0,l)
 );
-},
+}
 );
 userData = {
 RMXScaler = {
@@ -789,7 +789,7 @@ com.hugojourdan.ColorFlow = {
 };
 };
 width = 702;
-},
+}
 );
 metricLeft = "=h.sc";
 metricRight = "=h.sc";

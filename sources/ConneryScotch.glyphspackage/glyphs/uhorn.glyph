@@ -13,7 +13,7 @@ pos = (277,0);
 {
 name = top;
 pos = (277,481);
-},
+}
 );
 background = {
 anchors = (
@@ -24,7 +24,7 @@ pos = (277,0);
 {
 name = top;
 pos = (277,481);
-},
+}
 );
 shapes = (
 {
@@ -34,7 +34,7 @@ ref = u;
 {
 pos = (444,0);
 ref = horncomb;
-},
+}
 );
 };
 layerId = "46DCCA9C-8ACC-4B7E-AA11-BF84ACA4CBBA";
@@ -46,7 +46,7 @@ ref = u;
 {
 pos = (430,0);
 ref = horncomb;
-},
+}
 );
 userData = {
 com.hugojourdan.ColorFlow = {
@@ -75,7 +75,7 @@ pos = (334,0);
 {
 name = top;
 pos = (334,481);
-},
+}
 );
 background = {
 anchors = (
@@ -86,7 +86,7 @@ pos = (334,0);
 {
 name = top;
 pos = (334,481);
-},
+}
 );
 shapes = (
 {
@@ -96,7 +96,7 @@ ref = u;
 {
 pos = (599,0);
 ref = horncomb;
-},
+}
 );
 };
 layerId = "59504889-CB00-402A-85FD-B384B1F06D0E";
@@ -108,7 +108,7 @@ ref = u;
 {
 pos = (600,0);
 ref = horncomb;
-},
+}
 );
 userData = {
 com.hugojourdan.ColorFlow = {
@@ -137,7 +137,7 @@ pos = (277,0);
 {
 name = top;
 pos = (277,481);
-},
+}
 );
 background = {
 anchors = (
@@ -148,7 +148,7 @@ pos = (277,0);
 {
 name = top;
 pos = (277,481);
-},
+}
 );
 shapes = (
 {
@@ -158,7 +158,7 @@ ref = u;
 {
 pos = (444,0);
 ref = horncomb;
-},
+}
 );
 };
 layerId = m004;
@@ -170,7 +170,7 @@ ref = u;
 {
 pos = (428,0);
 ref = horncomb;
-},
+}
 );
 userData = {
 com.hugojourdan.ColorFlow = {
@@ -199,7 +199,7 @@ pos = (334,0);
 {
 name = top;
 pos = (334,481);
-},
+}
 );
 background = {
 anchors = (
@@ -210,7 +210,7 @@ pos = (334,0);
 {
 name = top;
 pos = (334,481);
-},
+}
 );
 shapes = (
 {
@@ -220,7 +220,7 @@ ref = u;
 {
 pos = (599,0);
 ref = horncomb;
-},
+}
 );
 };
 layerId = m006;
@@ -232,7 +232,7 @@ ref = u;
 {
 pos = (605,0);
 ref = horncomb;
-},
+}
 );
 userData = {
 com.hugojourdan.ColorFlow = {
@@ -261,7 +261,7 @@ pos = (289.653,0);
 {
 name = top;
 pos = (289.653,481);
-},
+}
 );
 layerId = "04CA16E4-B033-4EBE-9215-5C79DEB94EA3";
 shapes = (
@@ -272,7 +272,7 @@ ref = u;
 {
 pos = (484,0);
 ref = horncomb;
-},
+}
 );
 userData = {
 com.hugojourdan.ColorFlow = {
@@ -301,7 +301,7 @@ pos = (289.653,0);
 {
 name = top;
 pos = (289.653,481);
-},
+}
 );
 layerId = "F810EFBB-E4F7-48A0-B649-805841C3D9D7";
 shapes = (
@@ -312,7 +312,7 @@ ref = u;
 {
 pos = (481,0);
 ref = horncomb;
-},
+}
 );
 userData = {
 com.hugojourdan.ColorFlow = {
@@ -331,7 +331,7 @@ com.hugojourdan.ColorFlow = {
 };
 };
 width = 617;
-},
+}
 );
 metricRight = "=u+19";
 unicode = 432;

@@ -17,7 +17,7 @@ pos = (483,675);
 {
 name = top;
 pos = (165,675);
-},
+}
 );
 background = {
 anchors = (
@@ -32,7 +32,7 @@ pos = (483,675);
 {
 name = top;
 pos = (165,675);
-},
+}
 );
 hints = (
 {
@@ -65,7 +65,7 @@ type = Corner;
 name = _corner.left;
 origin = (0,12);
 type = Corner;
-},
+}
 );
 shapes = (
 {
@@ -83,9 +83,9 @@ nodes = (
 (193,108,c),
 (193,675,l),
 (126,675,l),
-(126,0,l),
+(126,0,l)
 );
-},
+}
 );
 };
 hints = (
@@ -105,7 +105,7 @@ type = Corner;
 name = _corner.left.uppercase;
 origin = (0,12);
 type = Corner;
-},
+}
 );
 layerId = "46DCCA9C-8ACC-4B7E-AA11-BF84ACA4CBBA";
 metricRight = "=H-32";
@@ -125,9 +125,9 @@ nodes = (
 (193,108,c),
 (193,675,l),
 (126,675,l),
-(126,0,l),
+(126,0,l)
 );
-},
+}
 );
 userData = {
 com.hugojourdan.ColorFlow = {
@@ -160,7 +160,7 @@ pos = (575,675);
 {
 name = top;
 pos = (225,675);
-},
+}
 );
 background = {
 anchors = (
@@ -175,7 +175,7 @@ pos = (575,675);
 {
 name = top;
 pos = (225,675);
-},
+}
 );
 hints = (
 {
@@ -194,7 +194,7 @@ type = Corner;
 name = _corner.left;
 origin = (0,12);
 type = Corner;
-},
+}
 );
 shapes = (
 {
@@ -212,9 +212,9 @@ nodes = (
 (329,137,c),
 (329,675,l),
 (122,675,l),
-(122,0,l),
+(122,0,l)
 );
-},
+}
 );
 };
 hints = (
@@ -234,7 +234,7 @@ type = Corner;
 name = _corner.left.uppercase;
 origin = (0,12);
 type = Corner;
-},
+}
 );
 layerId = "59504889-CB00-402A-85FD-B384B1F06D0E";
 shapes = (
@@ -253,9 +253,9 @@ nodes = (
 (329,137,c),
 (329,675,l),
 (122,675,l),
-(122,0,l),
+(122,0,l)
 );
-},
+}
 );
 userData = {
 com.hugojourdan.ColorFlow = {
@@ -288,7 +288,7 @@ pos = (483,675);
 {
 name = top;
 pos = (165,675);
-},
+}
 );
 background = {
 anchors = (
@@ -303,7 +303,7 @@ pos = (483,675);
 {
 name = top;
 pos = (165,675);
-},
+}
 );
 hints = (
 {
@@ -322,7 +322,7 @@ type = Corner;
 name = _corner.left;
 origin = (0,12);
 type = Corner;
-},
+}
 );
 shapes = (
 {
@@ -340,9 +340,9 @@ nodes = (
 (193,98,c),
 (193,675,l),
 (126,675,l),
-(126,0,l),
+(126,0,l)
 );
-},
+}
 );
 };
 hints = (
@@ -362,7 +362,7 @@ type = Corner;
 name = _corner.left.uppercase;
 origin = (0,12);
 type = Corner;
-},
+}
 );
 layerId = m004;
 metricRight = "=H-32";
@@ -382,9 +382,9 @@ nodes = (
 (193,98,c),
 (193,675,l),
 (126,675,l),
-(126,0,l),
+(126,0,l)
 );
-},
+}
 );
 userData = {
 com.hugojourdan.ColorFlow = {
@@ -417,7 +417,7 @@ pos = (575,675);
 {
 name = top;
 pos = (225,675);
-},
+}
 );
 background = {
 anchors = (
@@ -432,7 +432,7 @@ pos = (575,675);
 {
 name = top;
 pos = (225,675);
-},
+}
 );
 hints = (
 {
@@ -451,7 +451,7 @@ type = Corner;
 name = _corner.left;
 origin = (0,12);
 type = Corner;
-},
+}
 );
 shapes = (
 {
@@ -469,9 +469,9 @@ nodes = (
 (329,106,c),
 (329,675,l),
 (122,675,l),
-(122,0,l),
+(122,0,l)
 );
-},
+}
 );
 };
 hints = (
@@ -491,7 +491,7 @@ type = Corner;
 name = _corner.left.uppercase;
 origin = (0,12);
 type = Corner;
-},
+}
 );
 layerId = m006;
 shapes = (
@@ -510,9 +510,9 @@ nodes = (
 (329,106,c),
 (329,675,l),
 (122,675,l),
-(122,0,l),
+(122,0,l)
 );
-},
+}
 );
 userData = {
 com.hugojourdan.ColorFlow = {
@@ -545,7 +545,7 @@ pos = (481.589,675);
 {
 name = top;
 pos = (181.597,675);
-},
+}
 );
 hints = (
 {
@@ -564,7 +564,7 @@ type = Corner;
 name = _corner.left.uppercase;
 origin = (0,12);
 type = Corner;
-},
+}
 );
 layerId = "04CA16E4-B033-4EBE-9215-5C79DEB94EA3";
 shapes = (
@@ -583,9 +583,9 @@ nodes = (
 (226.153,114.355,c),
 (226.153,675,l),
 (128.605,675,l),
-(128.605,0,l),
+(128.605,0,l)
 );
-},
+}
 );
 userData = {
 com.hugojourdan.ColorFlow = {
@@ -618,7 +618,7 @@ pos = (481.589,675);
 {
 name = top;
 pos = (181.597,675);
-},
+}
 );
 hints = (
 {
@@ -637,7 +637,7 @@ type = Corner;
 name = _corner.left.uppercase;
 origin = (0,12);
 type = Corner;
-},
+}
 );
 layerId = "F810EFBB-E4F7-48A0-B649-805841C3D9D7";
 shapes = (
@@ -656,9 +656,9 @@ nodes = (
 (226.153,97.508,c),
 (226.153,675,l),
 (128.605,675,l),
-(128.605,0,l),
+(128.605,0,l)
 );
-},
+}
 );
 userData = {
 com.hugojourdan.ColorFlow = {
@@ -677,7 +677,7 @@ com.hugojourdan.ColorFlow = {
 };
 };
 width = 608;
-},
+}
 );
 metricLeft = "=H";
 metricRight = "=H-21";

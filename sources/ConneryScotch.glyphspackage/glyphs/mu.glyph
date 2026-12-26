@@ -22,12 +22,12 @@ nodes = (
 (93,-111,cs),
 (91,-140,o),
 (104,-155,o),
-(121,-155,cs),
+(121,-155,cs)
 );
 },
 {
 ref = u;
-},
+}
 );
 };
 layerId = "46DCCA9C-8ACC-4B7E-AA11-BF84ACA4CBBA";
@@ -47,12 +47,12 @@ nodes = (
 (79,-111,cs),
 (77,-140,o),
 (90,-155,o),
-(107,-155,cs),
+(107,-155,cs)
 );
 },
 {
 ref = u;
-},
+}
 );
 userData = {
 com.hugojourdan.ColorFlow = {
@@ -90,12 +90,12 @@ nodes = (
 (65,-116,cs),
 (56,-164,o),
 (89,-184,o),
-(120,-184,cs),
+(120,-184,cs)
 );
 },
 {
 ref = u;
-},
+}
 );
 };
 layerId = "59504889-CB00-402A-85FD-B384B1F06D0E";
@@ -115,12 +115,12 @@ nodes = (
 (66,-116,cs),
 (57,-164,o),
 (90,-184,o),
-(121,-184,cs),
+(121,-184,cs)
 );
 },
 {
 ref = u;
-},
+}
 );
 userData = {
 com.hugojourdan.ColorFlow = {
@@ -158,12 +158,12 @@ nodes = (
 (92,-111,cs),
 (89,-140,o),
 (101,-155,o),
-(118,-155,cs),
+(118,-155,cs)
 );
 },
 {
 ref = u;
-},
+}
 );
 };
 layerId = m004;
@@ -183,12 +183,12 @@ nodes = (
 (77,-111,cs),
 (74,-140,o),
 (86,-155,o),
-(103,-155,cs),
+(103,-155,cs)
 );
 },
 {
 ref = u;
-},
+}
 );
 userData = {
 com.hugojourdan.ColorFlow = {
@@ -226,12 +226,12 @@ nodes = (
 (61,-116,cs),
 (50,-164,o),
 (81,-184,o),
-(105,-184,cs),
+(105,-184,cs)
 );
 },
 {
 ref = u;
-},
+}
 );
 };
 layerId = m006;
@@ -251,12 +251,12 @@ nodes = (
 (67,-116,cs),
 (56,-164,o),
 (87,-184,o),
-(111,-184,cs),
+(111,-184,cs)
 );
 },
 {
 ref = u;
-},
+}
 );
 userData = {
 com.hugojourdan.ColorFlow = {
@@ -294,12 +294,12 @@ nodes = (
 (93,-121,cs),
 (89,-153,o),
 (110,-166,o),
-(127,-166,cs),
+(127,-166,cs)
 );
 },
 {
 ref = u;
-},
+}
 );
 userData = {
 com.hugojourdan.ColorFlow = {
@@ -337,12 +337,12 @@ nodes = (
 (91,-120,cs),
 (87,-152,o),
 (108,-165,o),
-(125,-165,cs),
+(125,-165,cs)
 );
 },
 {
 ref = u;
-},
+}
 );
 userData = {
 com.hugojourdan.ColorFlow = {
@@ -361,7 +361,7 @@ com.hugojourdan.ColorFlow = {
 };
 };
 width = 583;
-},
+}
 );
 metricLeft = u;
 metricRight = u;

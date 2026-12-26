@@ -13,7 +13,7 @@ pos = (60,481);
 {
 name = _topright;
 pos = (6,481);
-},
+}
 );
 background = {
 anchors = (
@@ -24,13 +24,13 @@ pos = (60,481);
 {
 name = _topright;
 pos = (6,481);
-},
+}
 );
 shapes = (
 {
 alignment = 1;
 ref = acutecomb;
-},
+}
 );
 };
 layerId = "46DCCA9C-8ACC-4B7E-AA11-BF84ACA4CBBA";
@@ -38,7 +38,7 @@ shapes = (
 {
 alignment = 1;
 ref = acutecomb;
-},
+}
 );
 userData = {
 com.hugojourdan.ColorFlow = {
@@ -67,7 +67,7 @@ pos = (94,481);
 {
 name = _topright;
 pos = (36,481);
-},
+}
 );
 background = {
 anchors = (
@@ -78,13 +78,13 @@ pos = (94,481);
 {
 name = _topright;
 pos = (36,481);
-},
+}
 );
 shapes = (
 {
 alignment = 1;
 ref = acutecomb;
-},
+}
 );
 };
 layerId = "59504889-CB00-402A-85FD-B384B1F06D0E";
@@ -92,7 +92,7 @@ shapes = (
 {
 alignment = 1;
 ref = acutecomb;
-},
+}
 );
 userData = {
 com.hugojourdan.ColorFlow = {
@@ -121,7 +121,7 @@ pos = (54,481);
 {
 name = _topright;
 pos = (10,481);
-},
+}
 );
 background = {
 anchors = (
@@ -132,13 +132,13 @@ pos = (54,481);
 {
 name = _topright;
 pos = (10,481);
-},
+}
 );
 shapes = (
 {
 alignment = 1;
 ref = acutecomb;
-},
+}
 );
 };
 layerId = m004;
@@ -146,7 +146,7 @@ shapes = (
 {
 alignment = 1;
 ref = acutecomb;
-},
+}
 );
 userData = {
 com.hugojourdan.ColorFlow = {
@@ -175,7 +175,7 @@ pos = (78,481);
 {
 name = _topright;
 pos = (24,481);
-},
+}
 );
 background = {
 anchors = (
@@ -186,13 +186,13 @@ pos = (78,481);
 {
 name = _topright;
 pos = (24,481);
-},
+}
 );
 shapes = (
 {
 alignment = 1;
 ref = acutecomb;
-},
+}
 );
 };
 layerId = m006;
@@ -200,7 +200,7 @@ shapes = (
 {
 alignment = 1;
 ref = acutecomb;
-},
+}
 );
 userData = {
 com.hugojourdan.ColorFlow = {
@@ -229,14 +229,14 @@ pos = (74.185,481);
 {
 name = _topright;
 pos = (18.073,481);
-},
+}
 );
 layerId = "04CA16E4-B033-4EBE-9215-5C79DEB94EA3";
 shapes = (
 {
 alignment = 1;
 ref = acutecomb;
-},
+}
 );
 userData = {
 com.hugojourdan.ColorFlow = {
@@ -265,14 +265,14 @@ pos = (69.508,481);
 {
 name = _topright;
 pos = (18.339,481);
-},
+}
 );
 layerId = "F810EFBB-E4F7-48A0-B649-805841C3D9D7";
 shapes = (
 {
 alignment = 1;
 ref = acutecomb;
-},
+}
 );
 userData = {
 com.hugojourdan.ColorFlow = {
@@ -291,7 +291,7 @@ com.hugojourdan.ColorFlow = {
 };
 };
 width = 165;
-},
+}
 );
 unicode = 180;
 }

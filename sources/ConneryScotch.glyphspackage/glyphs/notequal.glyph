@@ -17,13 +17,13 @@ nodes = (
 (221,289,o),
 (123,179,o),
 (23,71,c),
-(47,45,l),
+(47,45,l)
 );
 },
 {
 pos = (4,0);
 ref = equal;
-},
+}
 );
 };
 layerId = "46DCCA9C-8ACC-4B7E-AA11-BF84ACA4CBBA";
@@ -38,13 +38,13 @@ nodes = (
 (221,289,o),
 (123,179,o),
 (23,71,c),
-(47,45,l),
+(47,45,l)
 );
 },
 {
 pos = (4,0);
 ref = equal;
-},
+}
 );
 userData = {
 com.hugojourdan.ColorFlow = {
@@ -77,13 +77,13 @@ nodes = (
 (210,287,o),
 (119,167,o),
 (26,49,c),
-(67,8,l),
+(67,8,l)
 );
 },
 {
 pos = (6,0);
 ref = equal;
-},
+}
 );
 };
 layerId = "59504889-CB00-402A-85FD-B384B1F06D0E";
@@ -98,13 +98,13 @@ nodes = (
 (210,287,o),
 (119,167,o),
 (26,49,c),
-(67,8,l),
+(67,8,l)
 );
 },
 {
 pos = (6,0);
 ref = equal;
-},
+}
 );
 userData = {
 com.hugojourdan.ColorFlow = {
@@ -137,13 +137,13 @@ nodes = (
 (221,289,o),
 (123,179,o),
 (23,71,c),
-(47,45,l),
+(47,45,l)
 );
 },
 {
 pos = (4,0);
 ref = equal;
-},
+}
 );
 };
 layerId = m004;
@@ -158,13 +158,13 @@ nodes = (
 (221,289,o),
 (123,179,o),
 (23,71,c),
-(47,45,l),
+(47,45,l)
 );
 },
 {
 pos = (4,0);
 ref = equal;
-},
+}
 );
 userData = {
 com.hugojourdan.ColorFlow = {
@@ -197,13 +197,13 @@ nodes = (
 (226,290,o),
 (131,174,o),
 (34,59,c),
-(75,18,l),
+(75,18,l)
 );
 },
 {
 pos = (6,0);
 ref = equal;
-},
+}
 );
 };
 layerId = m006;
@@ -218,13 +218,13 @@ nodes = (
 (226,290,o),
 (131,174,o),
 (34,59,c),
-(75,18,l),
+(75,18,l)
 );
 },
 {
 pos = (6,0);
 ref = equal;
-},
+}
 );
 userData = {
 com.hugojourdan.ColorFlow = {
@@ -257,13 +257,13 @@ nodes = (
 (218.492,295.492,o),
 (120.887,184.927,o),
 (21.282,76.363,c),
-(58.508,38.194,l),
+(58.508,38.194,l)
 );
 },
 {
 pos = (2.226,0);
 ref = equal;
-},
+}
 );
 userData = {
 com.hugojourdan.ColorFlow = {
@@ -296,13 +296,13 @@ nodes = (
 (219.395,295.661,o),
 (121.565,185.323,o),
 (21.734,76.927,c),
-(58.96,38.758,l),
+(58.96,38.758,l)
 );
 },
 {
 pos = (2.226,0);
 ref = equal;
-},
+}
 );
 userData = {
 com.hugojourdan.ColorFlow = {
@@ -321,7 +321,7 @@ com.hugojourdan.ColorFlow = {
 };
 };
 width = 388.28226;
-},
+}
 );
 unicode = 8800;
 }

@@ -29,14 +29,14 @@ nodes = (
 (17,270,c),
 (17,262,o),
 (22,249,o),
-(27,244,c),
+(27,244,c)
 );
 },
 {
 alignment = -1;
 pos = (6,0);
 ref = l;
-},
+}
 );
 };
 layerId = "46DCCA9C-8ACC-4B7E-AA11-BF84ACA4CBBA";
@@ -63,14 +63,14 @@ nodes = (
 (17,270,c),
 (17,262,o),
 (22,249,o),
-(27,244,c),
+(27,244,c)
 );
 },
 {
 alignment = -1;
 pos = (6,0);
 ref = l;
-},
+}
 );
 userData = {
 com.hugojourdan.ColorFlow = {
@@ -115,14 +115,14 @@ nodes = (
 (16,278,c),
 (17,267,o),
 (34,229,o),
-(41,225,c),
+(41,225,c)
 );
 },
 {
 alignment = -1;
 pos = (-3,0);
 ref = l;
-},
+}
 );
 };
 layerId = "59504889-CB00-402A-85FD-B384B1F06D0E";
@@ -149,14 +149,14 @@ nodes = (
 (16,278,c),
 (17,267,o),
 (34,229,o),
-(41,225,c),
+(41,225,c)
 );
 },
 {
 alignment = -1;
 pos = (-3,0);
 ref = l;
-},
+}
 );
 userData = {
 com.hugojourdan.ColorFlow = {
@@ -201,14 +201,14 @@ nodes = (
 (17,270,c),
 (17,262,o),
 (22,249,o),
-(27,244,c),
+(27,244,c)
 );
 },
 {
 alignment = -1;
 pos = (6,0);
 ref = l;
-},
+}
 );
 };
 layerId = m004;
@@ -235,14 +235,14 @@ nodes = (
 (17,270,c),
 (17,262,o),
 (22,249,o),
-(27,244,c),
+(27,244,c)
 );
 },
 {
 alignment = -1;
 pos = (6,0);
 ref = l;
-},
+}
 );
 userData = {
 com.hugojourdan.ColorFlow = {
@@ -287,14 +287,14 @@ nodes = (
 (16,278,c),
 (17,267,o),
 (34,229,o),
-(41,225,c),
+(41,225,c)
 );
 },
 {
 alignment = -1;
 pos = (-3,0);
 ref = l;
-},
+}
 );
 };
 layerId = m006;
@@ -321,14 +321,14 @@ nodes = (
 (26,278,c),
 (27,267,o),
 (44,229,o),
-(51,225,c),
+(51,225,c)
 );
 },
 {
 alignment = -1;
 pos = (-3,0);
 ref = l;
-},
+}
 );
 userData = {
 com.hugojourdan.ColorFlow = {
@@ -373,14 +373,14 @@ nodes = (
 (13.169,283.661,c),
 (14.169,273.605,o),
 (22.677,256.363,o),
-(28.734,252.363,c),
+(28.734,252.363,c)
 );
 },
 {
 alignment = -1;
 pos = (-3,0);
 ref = l;
-},
+}
 );
 userData = {
 com.hugojourdan.ColorFlow = {
@@ -425,14 +425,14 @@ nodes = (
 (13.734,283.661,c),
 (14.734,273.605,o),
 (23.242,256.363,o),
-(29.298,252.363,c),
+(29.298,252.363,c)
 );
 },
 {
 alignment = -1;
 pos = (-3,0);
 ref = l;
-},
+}
 );
 userData = {
 com.hugojourdan.ColorFlow = {
@@ -451,7 +451,7 @@ com.hugojourdan.ColorFlow = {
 };
 };
 width = 313;
-},
+}
 );
 metricLeft = "=l-3";
 metricRight = "=l-13";
