@@ -9,14 +9,14 @@ anchors = (
 {
 name = top;
 pos = (396,675);
-}
+},
 );
 background = {
 anchors = (
 {
 name = top;
 pos = (396,675);
-}
+},
 );
 shapes = (
 {
@@ -55,9 +55,9 @@ nodes = (
 (39,136,cs),
 (39,68,o),
 (90,-8,o),
-(239,-8,cs)
+(239,-8,cs),
 );
-}
+},
 );
 };
 hints = (
@@ -74,7 +74,7 @@ options = 1;
 origin = (0,4);
 scale = (-1,1);
 type = Corner;
-}
+},
 );
 layerId = m006;
 shapes = (
@@ -104,9 +104,9 @@ nodes = (
 (39,135,cs),
 (39,65,o),
 (86,-8,o),
-(244,-8,cs)
+(244,-8,cs),
 );
-}
+},
 );
 userData = {
 com.hugojourdan.ColorFlow = {
@@ -131,7 +131,7 @@ anchors = (
 {
 name = top;
 pos = (396,675);
-}
+},
 );
 associatedMasterId = m006;
 background = {
@@ -139,7 +139,7 @@ anchors = (
 {
 name = top;
 pos = (396,675);
-}
+},
 );
 shapes = (
 {
@@ -178,9 +178,9 @@ nodes = (
 (39,136,cs),
 (39,68,o),
 (90,-8,o),
-(239,-8,cs)
+(239,-8,cs),
 );
-}
+},
 );
 };
 hints = (
@@ -196,7 +196,7 @@ options = 1;
 origin = (0,4);
 scale = (-1,1);
 type = Corner;
-}
+},
 );
 layerId = "2A79877A-2189-4FAB-A31D-64E6414DEE00";
 name = "16 Feb 26 at 20:06";
@@ -227,9 +227,9 @@ nodes = (
 (39,136,cs),
 (39,68,o),
 (90,-8,o),
-(239,-8,cs)
+(239,-8,cs),
 );
-}
+},
 );
 userData = {
 com.hugojourdan.ColorFlow = {
@@ -254,7 +254,7 @@ anchors = (
 {
 name = top;
 pos = (316,675);
-}
+},
 );
 associatedMasterId = "46DCCA9C-8ACC-4B7E-AA11-BF84ACA4CBBA";
 background = {
@@ -262,7 +262,7 @@ anchors = (
 {
 name = top;
 pos = (316,675);
-}
+},
 );
 shapes = (
 {
@@ -301,9 +301,9 @@ nodes = (
 (45,123,cs),
 (45,46,o),
 (101,-8,o),
-(188,-8,cs)
+(188,-8,cs),
 );
-}
+},
 );
 };
 hints = (
@@ -319,7 +319,7 @@ options = 1;
 origin = (0,4);
 scale = (-1,1);
 type = Corner;
-}
+},
 );
 layerId = "033011C1-3CBA-4F9C-B458-AEE447CFA8B8";
 name = "16 Feb 26 at 20:08";
@@ -350,9 +350,9 @@ nodes = (
 (45,123,cs),
 (45,46,o),
 (101,-8,o),
-(188,-8,cs)
+(188,-8,cs),
 );
-}
+},
 );
 userData = {
 com.hugojourdan.ColorFlow = {
@@ -377,14 +377,14 @@ anchors = (
 {
 name = top;
 pos = (323,675);
-}
+},
 );
 background = {
 anchors = (
 {
 name = top;
 pos = (323,675);
-}
+},
 );
 shapes = (
 {
@@ -423,9 +423,9 @@ nodes = (
 (52,123,cs),
 (52,46,o),
 (108,-8,o),
-(195,-8,cs)
+(195,-8,cs),
 );
-}
+},
 );
 };
 hints = (
@@ -441,7 +441,7 @@ options = 1;
 origin = (0,4);
 scale = (-1,1);
 type = Corner;
-}
+},
 );
 layerId = "46DCCA9C-8ACC-4B7E-AA11-BF84ACA4CBBA";
 name = "Text Light";
@@ -472,9 +472,9 @@ nodes = (
 (45,123,cs),
 (45,46,o),
 (103,-8,o),
-(193,-8,cs)
+(193,-8,cs),
 );
-}
+},
 );
 userData = {
 com.hugojourdan.ColorFlow = {
@@ -499,7 +499,7 @@ anchors = (
 {
 name = top;
 pos = (393,675);
-}
+},
 );
 associatedMasterId = "59504889-CB00-402A-85FD-B384B1F06D0E";
 background = {
@@ -507,7 +507,7 @@ anchors = (
 {
 name = top;
 pos = (393,675);
-}
+},
 );
 shapes = (
 {
@@ -546,9 +546,9 @@ nodes = (
 (39,136,cs),
 (39,68,o),
 (90,-8,o),
-(239,-8,cs)
+(239,-8,cs),
 );
-}
+},
 );
 };
 hints = (
@@ -563,7 +563,7 @@ options = 1;
 origin = (0,4);
 scale = (-1,1);
 type = Corner;
-}
+},
 );
 layerId = "BB346F4F-3F04-42DD-9310-69407EF5DEE5";
 name = "16 Feb 26 at 20:08";
@@ -594,9 +594,9 @@ nodes = (
 (39,136,cs),
 (39,68,o),
 (90,-8,o),
-(239,-8,cs)
+(239,-8,cs),
 );
-}
+},
 );
 userData = {
 com.hugojourdan.ColorFlow = {
@@ -621,14 +621,14 @@ anchors = (
 {
 name = top;
 pos = (396,675);
-}
+},
 );
 background = {
 anchors = (
 {
 name = top;
 pos = (396,675);
-}
+},
 );
 shapes = (
 {
@@ -667,9 +667,9 @@ nodes = (
 (42,136,cs),
 (42,68,o),
 (93,-8,o),
-(242,-8,cs)
+(242,-8,cs),
 );
-}
+},
 );
 };
 hints = (
@@ -684,7 +684,7 @@ options = 1;
 origin = (0,4);
 scale = (-1,1);
 type = Corner;
-}
+},
 );
 layerId = "59504889-CB00-402A-85FD-B384B1F06D0E";
 name = "Text Black";
@@ -715,9 +715,9 @@ nodes = (
 (39,139,cs),
 (39,70,o),
 (94,-8,o),
-(239,-8,cs)
+(239,-8,cs),
 );
-}
+},
 );
 userData = {
 com.hugojourdan.ColorFlow = {
@@ -742,7 +742,7 @@ anchors = (
 {
 name = top;
 pos = (316,675);
-}
+},
 );
 associatedMasterId = m004;
 background = {
@@ -750,7 +750,7 @@ anchors = (
 {
 name = top;
 pos = (316,675);
-}
+},
 );
 shapes = (
 {
@@ -789,9 +789,9 @@ nodes = (
 (45,123,cs),
 (45,46,o),
 (101,-8,o),
-(188,-8,cs)
+(188,-8,cs),
 );
-}
+},
 );
 };
 hints = (
@@ -807,7 +807,7 @@ name = _corner.left.uppercase;
 origin = (0,3);
 scale = (0.9,1);
 type = Corner;
-}
+},
 );
 layerId = "B53022AF-8FBC-420F-960B-909B040B8109";
 name = "16 Feb 26 at 20:16";
@@ -838,9 +838,9 @@ nodes = (
 (45,123,cs),
 (45,46,o),
 (101,-8,o),
-(188,-8,cs)
+(188,-8,cs),
 );
-}
+},
 );
 userData = {
 com.hugojourdan.ColorFlow = {
@@ -865,14 +865,14 @@ anchors = (
 {
 name = top;
 pos = (316,675);
-}
+},
 );
 background = {
 anchors = (
 {
 name = top;
 pos = (316,675);
-}
+},
 );
 shapes = (
 {
@@ -911,9 +911,9 @@ nodes = (
 (45,123,cs),
 (45,46,o),
 (101,-8,o),
-(188,-8,cs)
+(188,-8,cs),
 );
-}
+},
 );
 };
 hints = (
@@ -929,7 +929,7 @@ name = _corner.left.uppercase;
 origin = (0,3);
 scale = (0.9,1);
 type = Corner;
-}
+},
 );
 layerId = m004;
 name = "Display Light";
@@ -960,9 +960,9 @@ nodes = (
 (45,123,cs),
 (45,46,o),
 (101,-8,o),
-(188,-8,cs)
+(188,-8,cs),
 );
-}
+},
 );
 userData = {
 com.hugojourdan.ColorFlow = {
@@ -987,7 +987,7 @@ anchors = (
 {
 name = top;
 pos = (356.371,675);
-}
+},
 );
 hints = (
 {
@@ -1002,7 +1002,7 @@ options = 1;
 origin = (0,4);
 scale = (-1,1);
 type = Corner;
-}
+},
 );
 layerId = "04CA16E4-B033-4EBE-9215-5C79DEB94EA3";
 name = "Text Regular";
@@ -1033,9 +1033,9 @@ nodes = (
 (46.548,127.677,cs),
 (46.548,52.073,o),
 (107.21,-8,o),
-(213.524,-8,cs)
+(213.524,-8,cs),
 );
-}
+},
 );
 userData = {
 com.hugojourdan.ColorFlow = {
@@ -1060,7 +1060,7 @@ anchors = (
 {
 name = top;
 pos = (353.54,675);
-}
+},
 );
 hints = (
 {
@@ -1075,7 +1075,7 @@ options = 1;
 origin = (0,4);
 scale = (-1,1);
 type = Corner;
-}
+},
 );
 layerId = "F810EFBB-E4F7-48A0-B649-805841C3D9D7";
 shapes = (
@@ -1105,9 +1105,9 @@ nodes = (
 (46.548,127.452,cs),
 (46.548,51.79,o),
 (100.153,-8,o),
-(210.032,-8,cs)
+(210.032,-8,cs),
 );
-}
+},
 );
 userData = {
 com.hugojourdan.ColorFlow = {
@@ -1126,7 +1126,7 @@ com.hugojourdan.ColorFlow = {
 };
 };
 width = 510;
-}
+},
 );
 metricLeft = "=H+8";
 metricRight = "=H-7";

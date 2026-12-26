@@ -121,7 +121,7 @@ com.hugojourdan.ColorFlow = {
 };
 };
 width = 100;
-}
+},
 );
 unicode = 8201;
 }

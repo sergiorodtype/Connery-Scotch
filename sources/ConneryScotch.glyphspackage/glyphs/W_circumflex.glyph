@@ -13,7 +13,7 @@ ref = W;
 {
 pos = (396,194);
 ref = circumflexcomb;
-}
+},
 );
 };
 layerId = "46DCCA9C-8ACC-4B7E-AA11-BF84ACA4CBBA";
@@ -24,7 +24,7 @@ ref = W;
 {
 pos = (400,194);
 ref = circumflexcomb;
-}
+},
 );
 userData = {
 com.hugojourdan.ColorFlow = {
@@ -53,7 +53,7 @@ ref = W;
 {
 pos = (514,194);
 ref = circumflexcomb;
-}
+},
 );
 };
 layerId = "59504889-CB00-402A-85FD-B384B1F06D0E";
@@ -64,7 +64,7 @@ ref = W;
 {
 pos = (525,194);
 ref = circumflexcomb;
-}
+},
 );
 userData = {
 com.hugojourdan.ColorFlow = {
@@ -93,7 +93,7 @@ ref = W;
 {
 pos = (397,194);
 ref = circumflexcomb;
-}
+},
 );
 };
 layerId = m004;
@@ -104,7 +104,7 @@ ref = W;
 {
 pos = (396,194);
 ref = circumflexcomb;
-}
+},
 );
 userData = {
 com.hugojourdan.ColorFlow = {
@@ -133,7 +133,7 @@ ref = W;
 {
 pos = (509,194);
 ref = circumflexcomb;
-}
+},
 );
 };
 layerId = m006;
@@ -144,7 +144,7 @@ ref = W;
 {
 pos = (519,194);
 ref = circumflexcomb;
-}
+},
 );
 userData = {
 com.hugojourdan.ColorFlow = {
@@ -173,7 +173,7 @@ ref = W;
 {
 pos = (438,194);
 ref = circumflexcomb;
-}
+},
 );
 userData = {
 com.hugojourdan.ColorFlow = {
@@ -202,7 +202,7 @@ ref = W;
 {
 pos = (440,194);
 ref = circumflexcomb;
-}
+},
 );
 userData = {
 com.hugojourdan.ColorFlow = {
@@ -221,7 +221,7 @@ com.hugojourdan.ColorFlow = {
 };
 };
 width = 1122;
-}
+},
 );
 unicode = 372;
 }

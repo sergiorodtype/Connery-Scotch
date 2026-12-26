@@ -9,26 +9,26 @@ anchors = (
 {
 name = _top;
 pos = (139,481);
-}
+},
 );
 background = {
 anchors = (
 {
 name = _top;
 pos = (139,481);
-}
+},
 );
 shapes = (
 {
 ref = hungarumlautcomb;
-}
+},
 );
 };
 layerId = "46DCCA9C-8ACC-4B7E-AA11-BF84ACA4CBBA";
 shapes = (
 {
 ref = hungarumlautcomb;
-}
+},
 );
 userData = {
 com.hugojourdan.ColorFlow = {
@@ -53,20 +53,20 @@ anchors = (
 {
 name = _top;
 pos = (204,481);
-}
+},
 );
 background = {
 anchors = (
 {
 name = _top;
 pos = (204,481);
-}
+},
 );
 shapes = (
 {
 pos = (-2,10);
 ref = hungarumlautcomb;
-}
+},
 );
 };
 layerId = "59504889-CB00-402A-85FD-B384B1F06D0E";
@@ -74,7 +74,7 @@ shapes = (
 {
 pos = (-2,10);
 ref = hungarumlautcomb;
-}
+},
 );
 userData = {
 com.hugojourdan.ColorFlow = {
@@ -99,20 +99,20 @@ anchors = (
 {
 name = _top;
 pos = (135,481);
-}
+},
 );
 background = {
 anchors = (
 {
 name = _top;
 pos = (135,481);
-}
+},
 );
 shapes = (
 {
 pos = (2,0);
 ref = hungarumlautcomb;
-}
+},
 );
 };
 layerId = m004;
@@ -120,7 +120,7 @@ shapes = (
 {
 pos = (2,0);
 ref = hungarumlautcomb;
-}
+},
 );
 userData = {
 com.hugojourdan.ColorFlow = {
@@ -145,20 +145,20 @@ anchors = (
 {
 name = _top;
 pos = (202,481);
-}
+},
 );
 background = {
 anchors = (
 {
 name = _top;
 pos = (202,481);
-}
+},
 );
 shapes = (
 {
 pos = (0,10);
 ref = hungarumlautcomb;
-}
+},
 );
 };
 layerId = m006;
@@ -166,7 +166,7 @@ shapes = (
 {
 pos = (0,10);
 ref = hungarumlautcomb;
-}
+},
 );
 userData = {
 com.hugojourdan.ColorFlow = {
@@ -191,14 +191,14 @@ anchors = (
 {
 name = _top;
 pos = (165.315,481);
-}
+},
 );
 layerId = "04CA16E4-B033-4EBE-9215-5C79DEB94EA3";
 shapes = (
 {
 pos = (-0.113,0.565);
 ref = hungarumlautcomb;
-}
+},
 );
 userData = {
 com.hugojourdan.ColorFlow = {
@@ -223,14 +223,14 @@ anchors = (
 {
 name = _top;
 pos = (163.315,481);
-}
+},
 );
 layerId = "F810EFBB-E4F7-48A0-B649-805841C3D9D7";
 shapes = (
 {
 pos = (0,0.565);
 ref = hungarumlautcomb;
-}
+},
 );
 userData = {
 com.hugojourdan.ColorFlow = {
@@ -249,7 +249,7 @@ com.hugojourdan.ColorFlow = {
 };
 };
 width = 338.40323;
-}
+},
 );
 unicode = 733;
 }

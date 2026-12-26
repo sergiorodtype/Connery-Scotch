@@ -15,7 +15,7 @@ ref = a.sc;
 alignment = -1;
 pos = (216,46);
 ref = caron.sc;
-}
+},
 );
 };
 layerId = "46DCCA9C-8ACC-4B7E-AA11-BF84ACA4CBBA";
@@ -28,7 +28,7 @@ ref = a.sc;
 alignment = -1;
 pos = (216,46);
 ref = caron.sc;
-}
+},
 );
 userData = {
 com.hugojourdan.ColorFlow = {
@@ -57,7 +57,7 @@ ref = a.sc;
 {
 pos = (253,45);
 ref = caron.sc;
-}
+},
 );
 };
 layerId = "59504889-CB00-402A-85FD-B384B1F06D0E";
@@ -68,7 +68,7 @@ ref = a.sc;
 {
 pos = (248,46);
 ref = caron.sc;
-}
+},
 );
 userData = {
 com.hugojourdan.ColorFlow = {
@@ -99,7 +99,7 @@ ref = a.sc;
 alignment = -1;
 pos = (216,46);
 ref = caron.sc;
-}
+},
 );
 };
 layerId = m004;
@@ -112,7 +112,7 @@ ref = a.sc;
 alignment = -1;
 pos = (216,46);
 ref = caron.sc;
-}
+},
 );
 userData = {
 com.hugojourdan.ColorFlow = {
@@ -141,7 +141,7 @@ ref = a.sc;
 {
 pos = (242,46);
 ref = caron.sc;
-}
+},
 );
 };
 layerId = m006;
@@ -152,7 +152,7 @@ ref = a.sc;
 {
 pos = (255,46);
 ref = caron.sc;
-}
+},
 );
 userData = {
 com.hugojourdan.ColorFlow = {
@@ -181,7 +181,7 @@ ref = a.sc;
 {
 pos = (215,46);
 ref = caron.sc;
-}
+},
 );
 userData = {
 com.hugojourdan.ColorFlow = {
@@ -210,7 +210,7 @@ ref = a.sc;
 {
 pos = (223,46);
 ref = caron.sc;
-}
+},
 );
 userData = {
 com.hugojourdan.ColorFlow = {
@@ -229,6 +229,6 @@ com.hugojourdan.ColorFlow = {
 };
 };
 width = 653;
-}
+},
 );
 }

@@ -123,7 +123,7 @@ com.hugojourdan.ColorFlow = {
 };
 };
 width = 200;
-}
+},
 );
 unicode = 32;
 }

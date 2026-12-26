@@ -10,7 +10,7 @@ shapes = (
 {
 pos = (0,408);
 ref = nine.dnom;
-}
+},
 );
 };
 layerId = "46DCCA9C-8ACC-4B7E-AA11-BF84ACA4CBBA";
@@ -18,7 +18,7 @@ shapes = (
 {
 pos = (0,408);
 ref = nine.dnom;
-}
+},
 );
 userData = {
 com.hugojourdan.ColorFlow = {
@@ -44,7 +44,7 @@ shapes = (
 {
 pos = (0,415);
 ref = nine.dnom;
-}
+},
 );
 };
 layerId = "59504889-CB00-402A-85FD-B384B1F06D0E";
@@ -52,7 +52,7 @@ shapes = (
 {
 pos = (0,415);
 ref = nine.dnom;
-}
+},
 );
 userData = {
 RMXScaler = {
@@ -84,7 +84,7 @@ shapes = (
 {
 pos = (0,408);
 ref = nine.dnom;
-}
+},
 );
 };
 layerId = m004;
@@ -92,7 +92,7 @@ shapes = (
 {
 pos = (0,408);
 ref = nine.dnom;
-}
+},
 );
 userData = {
 com.hugojourdan.ColorFlow = {
@@ -118,7 +118,7 @@ shapes = (
 {
 pos = (0,415);
 ref = nine.dnom;
-}
+},
 );
 };
 layerId = m006;
@@ -126,7 +126,7 @@ shapes = (
 {
 pos = (0,415);
 ref = nine.dnom;
-}
+},
 );
 userData = {
 RMXScaler = {
@@ -158,7 +158,7 @@ shapes = (
 {
 pos = (0,407);
 ref = nine.dnom;
-}
+},
 );
 userData = {
 RMXScaler = {
@@ -190,7 +190,7 @@ shapes = (
 {
 pos = (0,407);
 ref = nine.dnom;
-}
+},
 );
 userData = {
 RMXScaler = {
@@ -215,7 +215,7 @@ com.hugojourdan.ColorFlow = {
 };
 };
 width = 354;
-}
+},
 );
 userData = {
 RMXScaler = {

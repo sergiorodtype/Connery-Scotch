@@ -1,0 +1,9 @@
+lookupflag IgnoreMarks;
+sub f f i by f_f_i;
+sub f f l by f_f_l;
+sub f f j by f_f_j;
+sub f f by f_f;
+sub f j by f_j;
+sub f i by fi;
+sub f l by fl;
+sub N o period by numero;

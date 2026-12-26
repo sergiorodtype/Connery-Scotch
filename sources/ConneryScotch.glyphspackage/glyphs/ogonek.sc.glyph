@@ -9,14 +9,14 @@ anchors = (
 {
 name = _ogonek;
 pos = (70,0);
-}
+},
 );
 background = {
 anchors = (
 {
 name = _ogonek;
 pos = (70,0);
-}
+},
 );
 shapes = (
 {
@@ -43,9 +43,9 @@ nodes = (
 (0,-68,cs),
 (0,-104,o),
 (28,-130,o),
-(69,-130,cs)
+(69,-130,cs),
 );
-}
+},
 );
 };
 layerId = "46DCCA9C-8ACC-4B7E-AA11-BF84ACA4CBBA";
@@ -74,9 +74,9 @@ nodes = (
 (0,-68,cs),
 (0,-104,o),
 (28,-130,o),
-(69,-130,cs)
+(69,-130,cs),
 );
-}
+},
 );
 userData = {
 RMXScaler = {
@@ -106,14 +106,14 @@ anchors = (
 {
 name = _ogonek;
 pos = (77,0);
-}
+},
 );
 background = {
 anchors = (
 {
 name = _ogonek;
 pos = (77,0);
-}
+},
 );
 shapes = (
 {
@@ -140,9 +140,9 @@ nodes = (
 (0,-74,cs),
 (0,-115,o),
 (31,-141,o),
-(81,-141,cs)
+(81,-141,cs),
 );
-}
+},
 );
 };
 layerId = "59504889-CB00-402A-85FD-B384B1F06D0E";
@@ -171,9 +171,9 @@ nodes = (
 (0,-74,cs),
 (0,-115,o),
 (31,-141,o),
-(81,-141,cs)
+(81,-141,cs),
 );
-}
+},
 );
 userData = {
 RMXScaler = {
@@ -203,14 +203,14 @@ anchors = (
 {
 name = _ogonek;
 pos = (71,0);
-}
+},
 );
 background = {
 anchors = (
 {
 name = _ogonek;
 pos = (71,0);
-}
+},
 );
 shapes = (
 {
@@ -237,9 +237,9 @@ nodes = (
 (0,-68,cs),
 (0,-104,o),
 (28,-130,o),
-(70,-130,cs)
+(70,-130,cs),
 );
-}
+},
 );
 };
 layerId = m004;
@@ -268,9 +268,9 @@ nodes = (
 (0,-68,cs),
 (0,-104,o),
 (28,-130,o),
-(70,-130,cs)
+(70,-130,cs),
 );
-}
+},
 );
 userData = {
 RMXScaler = {
@@ -300,14 +300,14 @@ anchors = (
 {
 name = _ogonek;
 pos = (77,0);
-}
+},
 );
 background = {
 anchors = (
 {
 name = _ogonek;
 pos = (77,0);
-}
+},
 );
 shapes = (
 {
@@ -334,9 +334,9 @@ nodes = (
 (0,-74,cs),
 (0,-113,o),
 (31,-137,o),
-(81,-137,cs)
+(81,-137,cs),
 );
-}
+},
 );
 };
 layerId = m006;
@@ -365,9 +365,9 @@ nodes = (
 (0,-74,cs),
 (0,-113,o),
 (31,-137,o),
-(81,-137,cs)
+(81,-137,cs),
 );
-}
+},
 );
 userData = {
 RMXScaler = {
@@ -397,7 +397,7 @@ anchors = (
 {
 name = _ogonek;
 pos = (66.621,0);
-}
+},
 );
 layerId = "04CA16E4-B033-4EBE-9215-5C79DEB94EA3";
 shapes = (
@@ -425,9 +425,9 @@ nodes = (
 (0,-67.395,cs),
 (0,-104.621,o),
 (30.056,-131.565,o),
-(73.452,-131.565,cs)
+(73.452,-131.565,cs),
 );
-}
+},
 );
 userData = {
 RMXScaler = {
@@ -457,7 +457,7 @@ anchors = (
 {
 name = _ogonek;
 pos = (67.565,0);
-}
+},
 );
 layerId = "F810EFBB-E4F7-48A0-B649-805841C3D9D7";
 shapes = (
@@ -485,9 +485,9 @@ nodes = (
 (0,-67.395,cs),
 (0,-104.508,o),
 (30.056,-130.395,o),
-(72.508,-130.395,cs)
+(72.508,-130.395,cs),
 );
-}
+},
 );
 userData = {
 RMXScaler = {
@@ -511,7 +511,7 @@ com.hugojourdan.ColorFlow = {
 };
 };
 width = 120.62097;
-}
+},
 );
 userData = {
 RMXScaler = {

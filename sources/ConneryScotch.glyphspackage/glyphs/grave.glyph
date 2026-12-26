@@ -9,14 +9,14 @@ anchors = (
 {
 name = _top;
 pos = (87,481);
-}
+},
 );
 background = {
 anchors = (
 {
 name = _top;
 pos = (87,481);
-}
+},
 );
 shapes = (
 {
@@ -24,7 +24,7 @@ alignment = 1;
 pos = (138,0);
 ref = acutecomb;
 scale = (-1,1);
-}
+},
 );
 };
 layerId = "46DCCA9C-8ACC-4B7E-AA11-BF84ACA4CBBA";
@@ -34,7 +34,7 @@ alignment = 1;
 pos = (138,0);
 ref = acutecomb;
 scale = (-1,1);
-}
+},
 );
 userData = {
 com.hugojourdan.ColorFlow = {
@@ -59,14 +59,14 @@ anchors = (
 {
 name = _top;
 pos = (110,481);
-}
+},
 );
 background = {
 anchors = (
 {
 name = _top;
 pos = (110,481);
-}
+},
 );
 shapes = (
 {
@@ -74,7 +74,7 @@ alignment = 1;
 pos = (206,0);
 ref = acutecomb;
 scale = (-1,1);
-}
+},
 );
 };
 layerId = "59504889-CB00-402A-85FD-B384B1F06D0E";
@@ -84,7 +84,7 @@ alignment = 1;
 pos = (206,0);
 ref = acutecomb;
 scale = (-1,1);
-}
+},
 );
 userData = {
 com.hugojourdan.ColorFlow = {
@@ -109,14 +109,14 @@ anchors = (
 {
 name = _top;
 pos = (87,481);
-}
+},
 );
 background = {
 anchors = (
 {
 name = _top;
 pos = (87,481);
-}
+},
 );
 shapes = (
 {
@@ -124,7 +124,7 @@ alignment = 1;
 pos = (133,0);
 ref = acutecomb;
 scale = (-1,1);
-}
+},
 );
 };
 layerId = m004;
@@ -134,7 +134,7 @@ alignment = 1;
 pos = (133,0);
 ref = acutecomb;
 scale = (-1,1);
-}
+},
 );
 userData = {
 com.hugojourdan.ColorFlow = {
@@ -159,14 +159,14 @@ anchors = (
 {
 name = _top;
 pos = (110,481);
-}
+},
 );
 background = {
 anchors = (
 {
 name = _top;
 pos = (110,481);
-}
+},
 );
 shapes = (
 {
@@ -174,7 +174,7 @@ alignment = 1;
 pos = (203,0);
 ref = acutecomb;
 scale = (-1,1);
-}
+},
 );
 };
 layerId = m006;
@@ -184,7 +184,7 @@ alignment = 1;
 pos = (203,0);
 ref = acutecomb;
 scale = (-1,1);
-}
+},
 );
 userData = {
 com.hugojourdan.ColorFlow = {
@@ -209,7 +209,7 @@ anchors = (
 {
 name = _top;
 pos = (101.508,481);
-}
+},
 );
 layerId = "04CA16E4-B033-4EBE-9215-5C79DEB94EA3";
 shapes = (
@@ -218,7 +218,7 @@ alignment = 1;
 pos = (168,0);
 ref = acutecomb;
 scale = (-1,1);
-}
+},
 );
 userData = {
 com.hugojourdan.ColorFlow = {
@@ -243,7 +243,7 @@ anchors = (
 {
 name = _top;
 pos = (101.508,481);
-}
+},
 );
 layerId = "F810EFBB-E4F7-48A0-B649-805841C3D9D7";
 shapes = (
@@ -252,7 +252,7 @@ alignment = 1;
 pos = (165,0);
 ref = acutecomb;
 scale = (-1,1);
-}
+},
 );
 userData = {
 com.hugojourdan.ColorFlow = {
@@ -271,7 +271,7 @@ com.hugojourdan.ColorFlow = {
 };
 };
 width = 165;
-}
+},
 );
 unicode = 96;
 }

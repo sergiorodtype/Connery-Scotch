@@ -15,7 +15,7 @@ ref = fraction;
 {
 pos = (405,0);
 ref = eight.dnom;
-}
+},
 );
 };
 layerId = "46DCCA9C-8ACC-4B7E-AA11-BF84ACA4CBBA";
@@ -30,7 +30,7 @@ ref = fraction;
 {
 pos = (405,0);
 ref = eight.dnom;
-}
+},
 );
 userData = {
 com.hugojourdan.ColorFlow = {
@@ -63,7 +63,7 @@ ref = fraction;
 {
 pos = (476,0);
 ref = eight.dnom;
-}
+},
 );
 };
 layerId = "59504889-CB00-402A-85FD-B384B1F06D0E";
@@ -78,7 +78,7 @@ ref = fraction;
 {
 pos = (476,0);
 ref = eight.dnom;
-}
+},
 );
 userData = {
 com.hugojourdan.ColorFlow = {
@@ -111,7 +111,7 @@ ref = fraction;
 {
 pos = (405,0);
 ref = eight.dnom;
-}
+},
 );
 };
 layerId = m004;
@@ -126,7 +126,7 @@ ref = fraction;
 {
 pos = (405,0);
 ref = eight.dnom;
-}
+},
 );
 userData = {
 com.hugojourdan.ColorFlow = {
@@ -159,7 +159,7 @@ ref = fraction;
 {
 pos = (476,0);
 ref = eight.dnom;
-}
+},
 );
 };
 layerId = m006;
@@ -174,7 +174,7 @@ ref = fraction;
 {
 pos = (476,0);
 ref = eight.dnom;
-}
+},
 );
 userData = {
 com.hugojourdan.ColorFlow = {
@@ -207,7 +207,7 @@ ref = fraction;
 {
 pos = (442,0);
 ref = eight.dnom;
-}
+},
 );
 userData = {
 com.hugojourdan.ColorFlow = {
@@ -240,7 +240,7 @@ ref = fraction;
 {
 pos = (442,0);
 ref = eight.dnom;
-}
+},
 );
 userData = {
 com.hugojourdan.ColorFlow = {
@@ -259,7 +259,7 @@ com.hugojourdan.ColorFlow = {
 };
 };
 width = 795;
-}
+},
 );
 unicode = 8542;
 }
