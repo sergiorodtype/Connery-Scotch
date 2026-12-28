@@ -1,5 +1,5 @@
 {
-.appVersion = "4209";
+.appVersion = "4208";
 .formatVersion = 3;
 axes = (
 {
@@ -8645,7 +8645,7 @@ GSDimensionPlugin.Dimensions = {
 "46DCCA9C-8ACC-4B7E-AA11-BF84ACA4CBBA" = {
 HH = "42";
 HV = "68";
-OH = "37";
+OH = "36";
 OV = "83";
 nV = "56";
 nd = "32";
@@ -8890,12 +8890,12 @@ D,
 ),
 (
 G,
-1,
+0,
 0
 ),
 (
 O,
-0,
+1,
 0
 ),
 (

@@ -4086,8 +4086,8 @@ bracketright = 20;
 "@MMK_R_r" = -61;
 "@MMK_R_u" = -21;
 "@MMK_R_y" = -30;
-bracketright = 40;
 "@MMK_R_y.sc" = -10;
+bracketright = 40;
 };
 "@MMK_L_X" = {
 "@MMK_R_A" = 1;
@@ -4836,9 +4836,9 @@ ocircumflexhookabove = -2;
 "@MMK_R_r" = -61;
 "@MMK_R_u" = -20;
 "@MMK_R_y" = -19;
+"@MMK_R_y.sc" = -10;
 braceright = 30;
 bracketright = 41;
-"@MMK_R_y.sc" = -10;
 };
 "@MMK_L_X" = {
 "@MMK_R_A" = 5;
@@ -5275,6 +5275,9 @@ braceright = 0;
 "@MMK_R_four.numr" = -22;
 "@MMK_R_fraction" = 20;
 };
+"@MMK_L_six.tf" = {
+"@MMK_R_four" = -36;
+};
 "@MMK_L_slash" = {
 "@MMK_R_eight" = -11;
 "@MMK_R_four" = -65;
@@ -5322,6 +5325,9 @@ five = -20;
 "@MMK_L_two.numr" = {
 "@MMK_R_four.numr" = -16;
 "@MMK_R_fraction" = 26;
+};
+"@MMK_L_two.tf" = {
+"@MMK_R_four" = 0;
 };
 "@MMK_L_u" = {
 "@MMK_R_v" = -19;
@@ -5453,12 +5459,6 @@ won = {
 ytilde = {
 "@MMK_R_x" = 15;
 "@MMK_R_y" = 20;
-};
-"@MMK_L_six.tf" = {
-"@MMK_R_four" = -36;
-};
-"@MMK_L_two.tf" = {
-"@MMK_R_four" = 0;
 };
 };
 "59504889-CB00-402A-85FD-B384B1F06D0E" = {
@@ -5641,9 +5641,9 @@ Aring = -30;
 "@MMK_R_r" = -61;
 "@MMK_R_u" = -20;
 "@MMK_R_y" = -10;
+"@MMK_R_y.sc" = -10;
 braceright = 30;
 bracketright = 50;
-"@MMK_R_y.sc" = -10;
 };
 "@MMK_L_X" = {
 "@MMK_R_A" = 14;
@@ -6397,8 +6397,8 @@ bracketright = 20;
 "@MMK_R_r" = -61;
 "@MMK_R_u" = -21;
 "@MMK_R_y" = -30;
-bracketright = 40;
 "@MMK_R_y.sc" = -10;
+bracketright = 40;
 };
 "@MMK_L_X" = {
 "@MMK_R_A" = 4;
@@ -7142,9 +7142,9 @@ ocircumflexhookabove = -2;
 "@MMK_R_r" = -61;
 "@MMK_R_u" = -20;
 "@MMK_R_y" = -19;
+"@MMK_R_y.sc" = -10;
 braceright = 30;
 bracketright = 41;
-"@MMK_R_y.sc" = -10;
 };
 "@MMK_L_X" = {
 "@MMK_R_A" = 5;
@@ -7588,6 +7588,9 @@ braceright = 0;
 "@MMK_R_four.numr" = -22;
 "@MMK_R_fraction" = 20;
 };
+"@MMK_L_six.tf" = {
+"@MMK_R_four" = -36;
+};
 "@MMK_L_slash" = {
 "@MMK_R_eight" = -11;
 "@MMK_R_four" = -65;
@@ -7634,6 +7637,9 @@ five = -20;
 "@MMK_L_two.numr" = {
 "@MMK_R_four.numr" = -16;
 "@MMK_R_fraction" = 26;
+};
+"@MMK_L_two.tf" = {
+"@MMK_R_four" = 0;
 };
 "@MMK_L_u" = {
 "@MMK_R_v" = -19;
@@ -7764,12 +7770,6 @@ won = {
 ytilde = {
 "@MMK_R_x" = 15;
 "@MMK_R_y" = 20;
-};
-"@MMK_L_six.tf" = {
-"@MMK_R_four" = -36;
-};
-"@MMK_L_two.tf" = {
-"@MMK_R_four" = 0;
 };
 };
 m006 = {
@@ -7953,9 +7953,9 @@ Aring = -30;
 "@MMK_R_r" = -61;
 "@MMK_R_u" = -20;
 "@MMK_R_y" = -10;
+"@MMK_R_y.sc" = -10;
 braceright = 30;
 bracketright = 50;
-"@MMK_R_y.sc" = -10;
 };
 "@MMK_L_X" = {
 "@MMK_R_A" = 24;
@@ -8633,9 +8633,18 @@ name = vStem1;
 unitsPerEm = 1000;
 userData = {
 GSDimensionPlugin.Dimensions = {
+"04CA16E4-B033-4EBE-9215-5C79DEB94EA3" = {
+HH = "45";
+HV = "97";
+OH = "42";
+OV = "121";
+nV = "88";
+oH = "48";
+oV = "102";
+};
 "46DCCA9C-8ACC-4B7E-AA11-BF84ACA4CBBA" = {
 HH = "31";
-HV = "68";
+HV = "66";
 OH = "36";
 OV = "81";
 nV = "56";
@@ -8646,18 +8655,21 @@ tH = "41";
 };
 "59504889-CB00-402A-85FD-B384B1F06D0E" = {
 HH = "65";
-HV = "202";
-OH = "66";
-OV = "214";
-nV = "185";
+HV = "207";
+OH = "67";
+OV = "219";
+nV = "205";
 nd = "86";
 oH = "62";
 oV = "193";
 tH = "80";
 };
+"F810EFBB-E4F7-48A0-B649-805841C3D9D7" = {
+HV = "97";
+};
 m004 = {
 HH = "34";
-HV = "67";
+HV = "66";
 OH = "31";
 OV = "81";
 nV = "56";
@@ -8679,7 +8691,7 @@ tH = "44";
 };
 m006 = {
 HH = "41";
-HV = "202";
+HV = "207";
 OH = "36";
 OV = "214";
 nV = "184";
