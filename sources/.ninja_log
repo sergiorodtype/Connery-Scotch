@@ -3183,3 +3183,220 @@
 108828	109183	1798515855364077872	../fonts/otf/Connery Scotch Display Extrabold Italic.otf	8fc004eaf07b2821
 108842	109189	1798515855377689843	../fonts/otf/Connery Scotch Display Heavy Italic.otf	b266dd374f536e9f
 108944	109262	1798515855479512915	../fonts/otf/Connery Scotch Display Black Italic.otf	22d531c891e18ce4
+3	6179	1798516452911202814	instance_ufos/Connery Scotch Text Light Italic.ufo.json	afe0d5044e08f725
+5	6246	1798516452912599446	instance_ufos/Connery Scotch Text Extrabold Italic.ufo.json	1f24b29e4b9daeac
+5	6293	1798516452912991240	instance_ufos/Connery Scotch Text Heavy Italic.ufo.json	f1c21058ad96324c
+4	7671	1798516452911781567	instance_ufos/Connery Scotch Text Semibold Italic.ufo.json	82d88398b16ae4b0
+4	7780	1798516452911406982	instance_ufos/Connery Scotch Text Book Italic.ufo.json	42a7b6fc740a0310
+4	8034	1798516452911600274	instance_ufos/Connery Scotch Text Italic.ufo.json	984cf9f68072c293
+5	8110	1798516452913316450	instance_ufos/Connery Scotch Text Black Italic.ufo.json	1ae2bdc3d068ca2e
+4	8587	1798516452912282028	instance_ufos/Connery Scotch Text Bold Italic.ufo.json	56479ca28c73b3de
+6246	13150	1798516459153755110	instance_ufos/Connery Scotch Display Book Italic.ufo.json	9e120e0d6ede0740
+3	13280	1798516452910611603	/var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpwpint3uh	c07a701fd04bfdd4
+3	13523	1798516452910989146	/var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmp3rrzgqt_	e679ba13d4788759
+6179	13527	1798516459087129370	instance_ufos/Connery Scotch Display Light Italic.ufo.json	c119f3a3a6d534fe
+6294	13669	1798516459201504092	instance_ufos/Connery Scotch Display Italic.ufo.json	2937dc56c1562d1e
+13280	13699	1798516466188291690	../fonts/variable/ConneryScotch[opsz,wght].ttf	8233bed841dec8b8
+13523	13922	1798516466431151974	../fonts/variable/ConneryScotch-Italic[opsz,wght].ttf	c55cf7518134c77d
+7780	14465	1798516460687679514	instance_ufos/Connery Scotch Display Bold Italic.ufo.json	28961dd43f6bb4a
+7672	14531	1798516460579460198	instance_ufos/Connery Scotch Display Semibold Italic.ufo.json	da5f28bc8079a91b
+8035	14709	1798516460942534747	instance_ufos/Connery Scotch Display Extrabold Italic.ufo.json	2ab1ad1e504d85eb
+8110	14982	1798516461017716986	instance_ufos/Connery Scotch Display Heavy Italic.ufo.json	b5b12d51737a3277
+8587	15228	1798516461495443460	instance_ufos/Connery Scotch Display Black Italic.ufo.json	18b1d72a3177028c
+13150	15809	1798516466057681234	/var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpf1apznem	949e133e8c8719a1
+13527	16496	1798516466434929950	/var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmp4q5ojqzw	ee3b24675cc484de
+13699	16584	1798516466606521393	/var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpxvgh9wty	4f9f2d0383ec495d
+13669	16599	1798516466576909461	/var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmp1eez_4vs	627be9ca064e3923
+13922	17053	1798516466830131668	/var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpouxwojp7	de24640f3588762c
+14465	17728	1798516467372652209	/var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmp_a86ymfn	4be17665ada1e263
+14709	17759	1798516467617400541	/var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpb9aeliu4	aa1e168db33f74cc
+14531	17775	1798516467439160109	/var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpuxqv6_93	4d5bbb7063fd8898
+14982	18316	1798516467890382881	/var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmp3h4_zls3	a597c81a3af8fb00
+15228	18469	1798516468135964298	/var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmp76ku5_mr	97e22011f9ef0355
+15809	18938	1798516468716743640	/var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmp65h7bkvk	7266fdf2707aa14d
+16496	19018	1798516469403669605	/var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpxfus257w	505c2c9e881ab659
+16584	19539	1798516469492429485	/var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpdinsfq0x	9f6ba02e209c8bc7
+16599	19694	1798516469506820761	/var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmp0hixyk1z	8527027b785112cd
+17053	19929	1798516469961394582	/var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpaq9v3yrb	dc5cdbd14a013487
+17775	20537	1798516470682782621	/var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmptoi14z71	6adf7a9f231892f4
+17728	20607	1798516470635660981	/var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmp_fwwo7mr	839f4f84fd3817fc
+17760	20642	1798516470667485090	/var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmptdu1t7i6	2e9d21a0c8e136b2
+18469	21235	1798516471377405863	/var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmp3ts2jahq	1b233087e531f74d
+18316	21956	1798516471223710053	/var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpxyz6zh7y	646dc71241af4a64
+19018	22458	1798516471926098871	/var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpltb99465	89fe6d5ecc3fd613
+18938	22549	1798516471845953410	/var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpazqi0vds	b27c47126864b917
+19539	23163	1798516472446874745	/var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpizgni87w	b4b934c063b2461e
+19694	23174	1798516472601930643	/var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmp6ugwz1vy	8f473cf7ee9c8889
+23163	23515	1798516476070867002	/var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpyy3dj_q0.buildStatstamp	7f31c59a1cf60204
+19929	23562	1798516472836955501	/var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmplr1gdzvc	fb5aca49c8a1ebe7
+23174	23866	1798516476081975054	/var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpxz0j150d	4097976576022c88
+20537	23929	1798516473444901199	/var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmp0dgp72vx	8be2d02ac80983c
+20642	24019	1798516473549953402	/var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpxqrlhgbk	635b6165b630ea18
+23562	24306	1798516476470233668	/var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpfhmkw_el	2d48cb8d1226fc18
+20607	24327	1798516473515217947	/var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmp13kyya4k	8cbcc568f9b8c7ba
+23515	24349	1798516476422583069	/var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpl8iylr9m	b5cd56c935f51341
+23929	24716	1798516476836907138	/var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmp88_hhtaa	217875cab04b4e23
+23867	24761	1798516476774719471	/var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpfz_pbzvx	f9d30e531ea0a60b
+21235	24810	1798516474142612400	/var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpd33lc65i	fdeb991e02823d7f
+24019	24933	1798516476926947268	/var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpevbt1v4b	4a22dca635911d4f
+24306	25098	1798516477213707153	/var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpohbour_l	e92c8d686047d136
+24327	25132	1798516477235256671	/var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmp_z5c35h8	f0b8d644ed79a1a0
+24349	25310	1798516477257064065	/var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpvzs3hij6	663b14486b2daf13
+24810	25497	1798516477718143851	/var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpll_vqas4	3d61a48850c461eb
+24716	25503	1798516477624321994	/var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpj9sls4z4	d9877dacecea2c79
+21956	25533	1798516474864420003	/var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpuhl2cn1f	8ccb6a0c10c4cddd
+24761	25535	1798516477668654410	/var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmp778atmkq	c6bd1457c68c7da1
+24933	25691	1798516477841081968	/var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpyvaxdll2	f034743084b3b7f8
+25132	25810	1798516478040050692	/var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmp88cdv_g1	d2d982fa91839ead
+25098	25889	1798516478006526285	/var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpxtp6w6mu	c96195ca104fae09
+25310	25996	1798516478218353485	/var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmp9f8vwdnk	fdb604fe64123740
+22458	26011	1798516475366290111	/var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmp77yvtwar	b85bef7bc34d2a0c
+22549	26025	1798516475457323289	/var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmp5_e76gq1	d1c78275c94d2351
+25503	26144	1798516478411321513	/var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmp7zrlt8ki	db0edfbaa4cee611
+25534	26162	1798516478441530905	/var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpr5gl9q6c	78299e0372a5011d
+25497	26281	1798516478405082484	/var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpkcl6twgl	573c261659298574
+25535	26321	1798516478443464747	/var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpg86_giet	fc7fa06fd5835efa
+25691	26453	1798516478598656099	/var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpmsbn6z_s	5107459531e5e83d
+25889	26597	1798516478797006777	/var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpdcqzfo9r	13f9a5a5f59a6c3a
+25810	26610	1798516478717736656	/var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpn85wxgf4	a51e1eb1e2da1082
+26025	26752	1798516478932640203	/var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpebhmuyqx	e1b33a051e4c58c1
+25996	26754	1798516478904306112	/var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmp13nt16t7	498b16f8becc234d
+26011	26855	1798516478918954305	/var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmp6lh7oqiw	76fddb199007bb6f
+26163	26858	1798516479070844807	/var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpej6nv0r8	b7997509c0156874
+26610	26942	1798516479518418234	/var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmp14m_11ag.buildFvarInstancesstamp	7057ced57021b420
+26144	26958	1798516479051692134	/var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmprfhim70_	5ce28ad6af3a6b1c
+26321	26963	1798516479229052089	/var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpblqtelm1	d9b77f89535797ad
+26281	26979	1798516479189369737	/var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmp86kwk9uj	41a6fc6e9ec81e8e
+26752	27052	1798516479659921937	/var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpb1g3ncyy.buildFvarInstancesstamp	4c4a1c8284e71e07
+26453	27186	1798516479360794538	/var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpox2vlrk4	e8b59f96b9842f47
+26855	27249	1798516479762976919	../fonts/ttf/Connery Scotch Text Light.ttf	58780cc384165961
+26597	27301	1798516479505090505	/var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmp9k2t36ls	ef5c28b3e889ed6f
+26963	27396	1798516479870854382	../fonts/ttf/Connery Scotch Text Regular.ttf	c343242b0581b0c5
+26942	27420	1798516479849820076	../fonts/ttf/Connery Scotch Text Book.ttf	93fb93a8ffe21caa
+27053	27429	1798516479960674094	../fonts/ttf/Connery Scotch Text Semibold.ttf	880a84d82ea34eef
+27249	27644	1798516480157526555	../fonts/ttf/Connery Scotch Text Bold.ttf	f9196deab829d085
+27396	27677	1798516480304004656	../fonts/ttf/Connery Scotch Text Extrabold.ttf	fe6eaf46b506ca75
+27429	27753	1798516480337106686	../fonts/ttf/Connery Scotch Text Heavy.ttf	4842a554657a3d64
+27677	27954	1798516480584831510	../fonts/ttf/Connery Scotch Text Black.ttf	f181358b2874619c
+27954	28267	1798516480862025763	../fonts/ttf/Connery Scotch Display Light.ttf	e77bbb402754a90
+26754	31800	1798516479661871155	/var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpa7yo3dh5	974e1642711f20f9
+26979	31945	1798516479887606960	/var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpqb_sevmd	55f8c7e8835ad302
+31800	32050	1798516484707860112	../fonts/ttf/Connery Scotch Display Book.ttf	4888251ab0acc84c
+26858	32105	1798516479766004267	/var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpc3pyg2cd	b768a3f164819ccf
+27187	32339	1798516480094511802	/var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpjunb7y1_	5514e7bf57db74
+26958	32352	1798516479866447528	/var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpat6g4_e_	a0c04e9af55984f3
+32050	32361	1798516484957906526	../fonts/ttf/Connery Scotch Display Regular.ttf	f00a8732d5a244a
+27301	32404	1798516480209332714	/var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmphjgo4p8r	af1b409f6bc7eeab
+27645	32440	1798516480552662235	/var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmptdfqi_cb	1974145c598cf7a1
+27420	32499	1798516480327778975	/var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmph3uu9th3	487c8048de94ffc8
+27753	32521	1798516480661190158	/var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpha52drhp	8e7e530a1d67d127
+32364	32710	1798516485271709279	../fonts/ttf/Connery Scotch Display Bold.ttf	fafd4f5f0abe330a
+32339	32736	1798516485247493624	../fonts/ttf/Connery Scotch Display Semibold.ttf	547ab1fb17aa91c0
+32441	32823	1798516485348654595	../fonts/ttf/Connery Scotch Display Extrabold.ttf	3bf45a490906df3d
+32521	32872	1798516485429384513	../fonts/ttf/Connery Scotch Display Heavy.ttf	5d5ee3f8b68c04be
+32736	33114	1798516485644274471	../fonts/ttf/Connery Scotch Display Black.ttf	fdd2db3808c289be
+32872	33197	1798516485780239645	../fonts/ttf/Connery Scotch Text Light Italic.ttf	cc515d2bfede11c4
+33197	33465	1798516486105497659	../fonts/ttf/Connery Scotch Text Book Italic.ttf	1d5bac5fb5693963
+28267	33588	1798516481174887432	/var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpury5xucg	ac4c6b8f2b59d4ce
+33588	33902	1798516486496205059	../fonts/ttf/Connery Scotch Text Italic.ttf	f47e5c6e50418f90
+31945	38185	1798516484853073497	/var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpekql113o	945be6e76e4cd0c
+32105	38378	1798516485013004658	/var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmp2747ajh8	48871d11df35a239
+38185	38514	1798516491093097911	../fonts/ttf/Connery Scotch Text Semibold Italic.ttf	556e04234a3f64bb
+32352	38565	1798516485259892807	/var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpqhdxp9f0	37a03b158fc259f1
+32404	38856	1798516485312451302	/var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmp5f4ylpi3	30a3b6faf906d874
+32710	38863	1798516485617899056	/var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpwm9n_074	54a9e64dfabd523b
+38514	38865	1798516491421829311	../fonts/ttf/Connery Scotch Text Bold Italic.ttf	15362502a24f9aee
+32499	38995	1798516485406723574	/var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpl_w9taw4	efa27a5843b5be43
+38865	39245	1798516491772774481	../fonts/ttf/Connery Scotch Text Heavy Italic.ttf	d77f037a557ee5d0
+38856	39250	1798516491763874564	../fonts/ttf/Connery Scotch Text Extrabold Italic.ttf	828487fd0d924f
+33114	39269	1798516486021627310	/var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmp39sqc1nd	9fe50d7045d318
+32823	39536	1798516485730751082	/var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpsbo11v1b	2136f374fffc1dba
+39245	39554	1798516492152769950	../fonts/ttf/Connery Scotch Text Black Italic.ttf	7799803d407d82ec
+39269	39580	1798516492177020396	../fonts/ttf/Connery Scotch Display Light Italic.ttf	98c0af7876e26a7c
+33465	39797	1798516486373481822	/var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmphuld7y9w	b8fb40642659db15
+39554	39897	1798516492461863467	../fonts/ttf/Connery Scotch Display Book Italic.ttf	6a5517d5ae717203
+39797	40038	1798516492704744676	../fonts/ttf/Connery Scotch Display Italic.ttf	a47d468fc3b8b154
+33902	40292	1798516486810466771	/var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpsvkwyyje	3468a056df0d4e8
+40038	40338	1798516492945962544	../fonts/ttf/Connery Scotch Display Semibold Italic.ttf	5ff119845cd31f2d
+40338	40635	1798516493246354853	../fonts/ttf/Connery Scotch Display Bold Italic.ttf	e06862dab898d328
+38378	44105	1798516491286416058	/var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpq7tnwk0o	9fb8c6d5f7a31ce3
+44106	44500	1798516497014512640	../fonts/ttf/Connery Scotch Display Extrabold Italic.ttf	f81001088f624230
+38565	44714	1798516491473176591	/var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpgr1puk4q	8ecadc36fe952b46
+38863	44750	1798516491771238682	/var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpcy5fg3uf	737c4be1fe30e85a
+44714	44991	1798516497621732451	../fonts/ttf/Connery Scotch Display Heavy Italic.ttf	60ebd477d241df77
+38995	45150	1798516491903369044	/var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmp55i2rl8u	bb7ca5e13a7e30af
+39250	45179	1798516492157965558	/var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpdn2pmsio	98ec0bf644052dc
+44991	45272	1798516497898688733	../fonts/ttf/Connery Scotch Display Black Italic.ttf	56c0b30512355d1d
+39536	45522	1798516492443790716	/var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpthpag87d	2f17a5639d932e36
+39580	45553	1798516492487716587	/var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmp5l4mlh_o	55ea4162bdbda847
+39898	45728	1798516492806255189	/var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmp9op17fnm	ebd4739966148cb2
+45272	46163	1798516498179869950	../fonts/webfonts/Connery Scotch Text Light.woff2	c95fae42dd0c4a38
+40292	46251	1798516493200628808	/var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpxvfqe0q0	5188076a4ccb4240
+45522	46367	1798516498430373859	../fonts/webfonts/Connery Scotch Text Book.woff2	5e1cbaf32c566189
+45553	46423	1798516498461579045	../fonts/webfonts/Connery Scotch Text Regular.woff2	b3b0a068fd937853
+45728	46629	1798516498635822560	../fonts/webfonts/Connery Scotch Text Semibold.woff2	a515a697262f220d
+45151	46792	1798516498058822015	../fonts/webfonts/ConneryScotch[opsz,wght].woff2	532836ad0649b7ea
+45179	46876	1798516498087555065	../fonts/webfonts/ConneryScotch-Italic[opsz,wght].woff2	5ca8cbe5721148f5
+46163	46893	1798516499071526992	../fonts/webfonts/Connery Scotch Text Bold.woff2	c2819d8ab2fac9f0
+46251	47032	1798516499159260190	../fonts/webfonts/Connery Scotch Text Extrabold.woff2	6af8aa56d2438da1
+40635	47053	1798516493542806019	/var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpveo7l1q5	e1a6af124739cfa2
+46367	47164	1798516499275093059	../fonts/webfonts/Connery Scotch Text Heavy.woff2	b23148e284359b83
+46423	47274	1798516499330761441	../fonts/webfonts/Connery Scotch Text Black.woff2	fab502e1754c9449
+46629	47393	1798516499537653523	../fonts/webfonts/Connery Scotch Display Light.woff2	5403bee424e43e37
+46792	47580	1798516499699946816	../fonts/webfonts/Connery Scotch Display Book.woff2	529772892a289956
+46893	47664	1798516499801172409	../fonts/webfonts/Connery Scotch Display Semibold.woff2	f9fecc9b685a78f8
+46876	47682	1798516499783870329	../fonts/webfonts/Connery Scotch Display Regular.woff2	904f32024a91601
+47053	47786	1798516499961095439	../fonts/webfonts/Connery Scotch Display Extrabold.woff2	7ef5e6f9e9a169d9
+47032	47793	1798516499940504094	../fonts/webfonts/Connery Scotch Display Bold.woff2	bdc0eb4d30c36e60
+47164	47940	1798516500071798702	../fonts/webfonts/Connery Scotch Display Heavy.woff2	b8f1a89e42001606
+47274	47982	1798516500181872919	../fonts/webfonts/Connery Scotch Display Black.woff2	2802d0bc3901fbe3
+47393	48210	1798516500300832302	../fonts/webfonts/Connery Scotch Text Light Italic.woff2	65cbb00094b6e2cf
+47580	48405	1798516500488041501	../fonts/webfonts/Connery Scotch Text Book Italic.woff2	43a62c2b2b872f4
+47793	48414	1798516500701083570	../fonts/webfonts/Connery Scotch Text Extrabold Italic.woff2	9da874b24abbd71f
+47665	48450	1798516500572837185	../fonts/webfonts/Connery Scotch Text Italic.woff2	a36723b346b7ffb1
+47682	48464	1798516500590131390	../fonts/webfonts/Connery Scotch Text Semibold Italic.woff2	66e86296d6b91b4d
+47786	48682	1798516500694069496	../fonts/webfonts/Connery Scotch Text Bold Italic.woff2	becde923d448278b
+47982	48767	1798516500890118611	../fonts/webfonts/Connery Scotch Text Black Italic.woff2	1420e12f5e00b8c7
+47940	48807	1798516500847918290	../fonts/webfonts/Connery Scotch Text Heavy Italic.woff2	1745b29af68c3d9e
+48210	49040	1798516501117797747	../fonts/webfonts/Connery Scotch Display Light Italic.woff2	f50f1976dea097d7
+48415	49150	1798516501323013570	../fonts/webfonts/Connery Scotch Display Italic.woff2	7274cc6c14a34ef4
+48405	49298	1798516501313282650	../fonts/webfonts/Connery Scotch Display Book Italic.woff2	f29fb84dfb72b188
+49040	49325	1798516501948501545	../fonts/otf/Connery Scotch Text Light.otf	79cc6d5bc31bfa3c
+48464	49428	1798516501372099964	../fonts/webfonts/Connery Scotch Display Bold Italic.woff2	cb854d5c440c1050
+48451	49450	1798516501358654902	../fonts/webfonts/Connery Scotch Display Semibold Italic.woff2	6a07cd1d7fa46410
+49150	49454	1798516502058185302	../fonts/otf/Connery Scotch Text Book.otf	fe1118304b1ac052
+49298	49540	1798516502206580655	../fonts/otf/Connery Scotch Text Regular.otf	87dd780838872fc1
+49325	49581	1798516502232987902	../fonts/otf/Connery Scotch Text Semibold.otf	57360dc3a6817e18
+48682	49687	1798516501590466932	../fonts/webfonts/Connery Scotch Display Extrabold Italic.woff2	efb1b1670851cd09
+49450	49742	1798516502358675441	../fonts/otf/Connery Scotch Text Extrabold.otf	57778553e0371008
+48807	49758	1798516501715001299	../fonts/webfonts/Connery Scotch Display Black Italic.woff2	2428e84667ccbb70
+49428	49759	1798516502335994795	../fonts/otf/Connery Scotch Text Bold.otf	c731a2b0bdff07cc
+48767	49769	1798516501675474908	../fonts/webfonts/Connery Scotch Display Heavy Italic.woff2	9a894d364bdd8e77
+49454	49828	1798516502362541459	../fonts/otf/Connery Scotch Text Heavy.otf	4b2b3a94284b1910
+49581	49986	1798516502489317962	../fonts/otf/Connery Scotch Display Light.otf	754e897d56ae270b
+49540	49996	1798516502447824020	../fonts/otf/Connery Scotch Text Black.otf	d395d10140657726
+49688	50016	1798516502595719162	../fonts/otf/Connery Scotch Display Book.otf	494a57a89328096e
+49769	50069	1798516502677493957	../fonts/otf/Connery Scotch Display Extrabold.otf	98086cb466f42e40
+49758	50097	1798516502666287197	../fonts/otf/Connery Scotch Display Semibold.otf	ad0f9168767e6be0
+44500	50124	1798516497408606631	/var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpt9hwj4gj	5752a5afa656c241
+49828	50144	1798516502736151936	../fonts/otf/Connery Scotch Display Heavy.otf	3118a7c5f313033d
+49742	50154	1798516502649999746	../fonts/otf/Connery Scotch Display Regular.otf	844b9f9803a3ba9f
+49759	50221	1798516502666772115	../fonts/otf/Connery Scotch Display Bold.otf	285a15cb88ef9af8
+49986	50406	1798516502893731456	../fonts/otf/Connery Scotch Display Black.otf	e812dcf22ab6352c
+50069	50484	1798516502977371051	../fonts/otf/Connery Scotch Text Italic.otf	e125dc424fc0882a
+49997	50509	1798516502904702840	../fonts/otf/Connery Scotch Text Light Italic.otf	45d8b97003af5453
+44750	50557	1798516497657845660	/var/folders/8b/cx4377lx7fz02l0vbfkxr9400000gn/T/tmpdsw2bot9	acbb23c586c011c7
+50016	50574	1798516502924550807	../fonts/otf/Connery Scotch Text Book Italic.otf	bc52d96f94fae12b
+50124	50581	1798516503032338930	../fonts/otf/Connery Scotch Text Bold Italic.otf	e51db9afcc99e770
+50097	50603	1798516503005477348	../fonts/otf/Connery Scotch Text Semibold Italic.otf	ac6dd22ddddb69f2
+50221	50707	1798516503129213128	../fonts/otf/Connery Scotch Text Black Italic.otf	ef8dd882a3edb557
+50154	50720	1798516503062335319	../fonts/otf/Connery Scotch Text Heavy Italic.otf	84acf6e05d1a7550
+50144	50758	1798516503052278939	../fonts/otf/Connery Scotch Text Extrabold Italic.otf	8dd55c45a0a6802c
+50407	50859	1798516503314645985	../fonts/otf/Connery Scotch Display Light Italic.otf	fa86da50252153e4
+50485	50918	1798516503392653345	../fonts/otf/Connery Scotch Display Book Italic.otf	423ea0222c1eb616
+50557	50953	1798516503465279264	../fonts/otf/Connery Scotch Display Semibold Italic.otf	2d5064698e94f8b8
+50509	50965	1798516503417425501	../fonts/otf/Connery Scotch Display Italic.otf	caef32051b9ca5fd
+50581	51013	1798516503489309167	../fonts/otf/Connery Scotch Display Extrabold Italic.otf	4b9efd67fdc353f6
+50707	51047	1798516503614987914	../fonts/otf/Connery Scotch Display Black Italic.otf	e5e8d80d786808cf
+50574	51053	1798516503482107717	../fonts/otf/Connery Scotch Display Bold Italic.otf	b65e2278170c6a85
+50603	51070	1798516503510687557	../fonts/otf/Connery Scotch Display Heavy Italic.otf	43ca7451e5846276

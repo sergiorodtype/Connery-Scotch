@@ -1948,6 +1948,8 @@ Location = 300;
 instanceInterpolations = {
 "46DCCA9C-8ACC-4B7E-AA11-BF84ACA4CBBA" = 1;
 };
+isItalic = 1;
+linkStyle = Light;
 name = "Light Italic";
 properties = (
 {
@@ -2017,6 +2019,8 @@ instanceInterpolations = {
 "46DCCA9C-8ACC-4B7E-AA11-BF84ACA4CBBA" = 0.57143;
 m005 = 0.42857;
 };
+isItalic = 1;
+linkStyle = Book;
 name = "Book Italic";
 properties = (
 {
@@ -2085,6 +2089,8 @@ Location = 400;
 instanceInterpolations = {
 m005 = 1;
 };
+isItalic = 1;
+linkStyle = Regular;
 name = Italic;
 properties = (
 {
@@ -2153,6 +2159,8 @@ instanceInterpolations = {
 "59504889-CB00-402A-85FD-B384B1F06D0E" = 0.17925;
 m005 = 0.82075;
 };
+isItalic = 1;
+linkStyle = Semibold;
 name = "Semibold Italic";
 properties = (
 {
@@ -2222,7 +2230,8 @@ instanceInterpolations = {
 "59504889-CB00-402A-85FD-B384B1F06D0E" = 0.37736;
 m005 = 0.62264;
 };
-isBold = 1;
+isItalic = 1;
+linkStyle = Bold;
 name = "Bold Italic";
 properties = (
 {
@@ -2292,6 +2301,8 @@ instanceInterpolations = {
 "59504889-CB00-402A-85FD-B384B1F06D0E" = 0.59434;
 m005 = 0.40566;
 };
+isItalic = 1;
+linkStyle = Extrabold;
 name = "Extrabold Italic";
 properties = (
 {
@@ -2361,6 +2372,8 @@ instanceInterpolations = {
 "59504889-CB00-402A-85FD-B384B1F06D0E" = 0.80189;
 m005 = 0.19811;
 };
+isItalic = 1;
+linkStyle = Heavy;
 name = "Heavy Italic";
 properties = (
 {
@@ -2429,6 +2442,8 @@ Location = 900;
 instanceInterpolations = {
 "59504889-CB00-402A-85FD-B384B1F06D0E" = 1;
 };
+isItalic = 1;
+linkStyle = Black;
 name = "Black Italic";
 properties = (
 {
@@ -2501,6 +2516,8 @@ Location = 96;
 instanceInterpolations = {
 m004 = 1;
 };
+isItalic = 1;
+linkStyle = Light;
 name = "Light Italic";
 properties = (
 {
@@ -2574,6 +2591,8 @@ instanceInterpolations = {
 m004 = 0.57143;
 master01 = 0.42857;
 };
+isItalic = 1;
+linkStyle = Book;
 name = "Book Italic";
 properties = (
 {
@@ -2646,6 +2665,8 @@ Location = 96;
 instanceInterpolations = {
 master01 = 1;
 };
+isItalic = 1;
+linkStyle = Regular;
 name = Italic;
 properties = (
 {
@@ -2718,6 +2739,8 @@ instanceInterpolations = {
 m006 = 0.17925;
 master01 = 0.82075;
 };
+isItalic = 1;
+linkStyle = Semibold;
 name = "Semibold Italic";
 properties = (
 {
@@ -2791,8 +2814,8 @@ instanceInterpolations = {
 m006 = 0.37736;
 master01 = 0.62264;
 };
-isBold = 1;
 isItalic = 1;
+linkStyle = Bold;
 name = "Bold Italic";
 properties = (
 {
@@ -2866,6 +2889,8 @@ instanceInterpolations = {
 m006 = 0.59434;
 master01 = 0.40566;
 };
+isItalic = 1;
+linkStyle = Extrabold;
 name = "Extrabold Italic";
 properties = (
 {
@@ -2939,6 +2964,8 @@ instanceInterpolations = {
 m006 = 0.80189;
 master01 = 0.19811;
 };
+isItalic = 1;
+linkStyle = Heavy;
 name = "Heavy Italic";
 properties = (
 {
@@ -3011,6 +3038,8 @@ Location = 96;
 instanceInterpolations = {
 m006 = 1;
 };
+isItalic = 1;
+linkStyle = Black;
 name = "Black Italic";
 properties = (
 {
