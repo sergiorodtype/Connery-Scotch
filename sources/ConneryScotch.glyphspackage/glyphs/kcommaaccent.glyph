@@ -142,7 +142,7 @@ shapes = (
 ref = k;
 },
 {
-pos = (277,0);
+pos = (267,0);
 ref = commaaccentcomb;
 }
 );
@@ -162,7 +162,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 740;
+width = 730;
 },
 {
 layerId = "04CA16E4-B033-4EBE-9215-5C79DEB94EA3";
@@ -171,7 +171,7 @@ shapes = (
 ref = k;
 },
 {
-pos = (224,0);
+pos = (214,0);
 ref = commaaccentcomb;
 }
 );
@@ -191,7 +191,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 557;
+width = 547;
 },
 {
 layerId = "F810EFBB-E4F7-48A0-B649-805841C3D9D7";
@@ -200,7 +200,7 @@ shapes = (
 ref = k;
 },
 {
-pos = (232,0);
+pos = (222,0);
 ref = commaaccentcomb;
 }
 );
@@ -220,7 +220,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 565;
+width = 555;
 }
 );
 unicode = 311;

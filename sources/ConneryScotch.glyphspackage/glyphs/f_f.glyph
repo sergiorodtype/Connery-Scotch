@@ -235,7 +235,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 663;
+width = 662;
 },
 {
 background = {
@@ -453,7 +453,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 870;
+width = 872;
 },
 {
 associatedMasterId = "59504889-CB00-402A-85FD-B384B1F06D0E";
@@ -818,7 +818,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 662;
+width = 661;
 },
 {
 background = {
@@ -1036,7 +1036,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 867;
+width = 869;
 },
 {
 associatedMasterId = m006;
@@ -1304,7 +1304,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 721;
+width = 723;
 },
 {
 hints = (
@@ -1426,7 +1426,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 730;
+width = 732;
 }
 );
 metricLeft = f;

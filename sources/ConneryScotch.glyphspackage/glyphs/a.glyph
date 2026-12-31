@@ -780,7 +780,7 @@ pos = (249,481);
 }
 );
 layerId = "04CA16E4-B033-4EBE-9215-5C79DEB94EA3";
-metricRight = "=n+1";
+metricRight = "=n+2";
 shapes = (
 {
 closed = 1;
@@ -866,7 +866,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 554;
+width = 555;
 },
 {
 anchors = (

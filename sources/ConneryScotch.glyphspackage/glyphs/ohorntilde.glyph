@@ -102,7 +102,7 @@ shapes = (
 ref = ohorn;
 },
 {
-pos = (154,0);
+pos = (149,0);
 ref = tildecomb;
 }
 );
@@ -122,7 +122,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 516;
+width = 506;
 },
 {
 background = {
@@ -142,7 +142,7 @@ shapes = (
 ref = ohorn;
 },
 {
-pos = (136,0);
+pos = (139,0);
 ref = tildecomb;
 }
 );
@@ -171,7 +171,7 @@ shapes = (
 ref = ohorn;
 },
 {
-pos = (157,0);
+pos = (154,0);
 ref = tildecomb;
 }
 );

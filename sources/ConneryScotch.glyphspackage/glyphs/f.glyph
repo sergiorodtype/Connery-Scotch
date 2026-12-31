@@ -81,7 +81,7 @@ type = Corner;
 );
 layerId = "46DCCA9C-8ACC-4B7E-AA11-BF84ACA4CBBA";
 metricLeft = "=n-18";
-metricRight = "=n-42";
+metricRight = "=n-43";
 shapes = (
 {
 closed = 1;
@@ -145,7 +145,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 320;
+width = 319;
 },
 {
 background = {
@@ -285,7 +285,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 465;
+width = 467;
 },
 {
 background = {
@@ -363,7 +363,7 @@ type = Corner;
 );
 layerId = m004;
 metricLeft = "=n-15";
-metricRight = "=n-42";
+metricRight = "=n-43";
 shapes = (
 {
 closed = 1;
@@ -427,7 +427,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 326;
+width = 325;
 },
 {
 background = {
@@ -568,7 +568,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 452;
+width = 454;
 },
 {
 hints = (
@@ -650,7 +650,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 373;
+width = 375;
 },
 {
 hints = (
@@ -733,10 +733,10 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 383;
+width = 385;
 }
 );
 metricLeft = "=n-11";
-metricRight = "=n-45";
+metricRight = "=n-43";
 unicode = 102;
 }

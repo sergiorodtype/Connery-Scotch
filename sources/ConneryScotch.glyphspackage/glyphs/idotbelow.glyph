@@ -102,7 +102,7 @@ shapes = (
 ref = i;
 },
 {
-pos = (103,0);
+pos = (98,0);
 ref = dotbelowcomb;
 }
 );
@@ -122,7 +122,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 281;
+width = 274;
 },
 {
 background = {
@@ -171,7 +171,7 @@ shapes = (
 ref = i;
 },
 {
-pos = (83,0);
+pos = (87,0);
 ref = dotbelowcomb;
 }
 );
@@ -191,7 +191,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 288;
+width = 295;
 },
 {
 layerId = "F810EFBB-E4F7-48A0-B649-805841C3D9D7";
