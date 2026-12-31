@@ -269,7 +269,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 1022;
+width = 1020;
 },
 {
 background = {
@@ -538,7 +538,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 1300;
+width = 1303;
 },
 {
 background = {
@@ -807,7 +807,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 1023;
+width = 1018;
 },
 {
 background = {
@@ -1076,7 +1076,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 1312;
+width = 1315;
 },
 {
 hints = (
@@ -1224,7 +1224,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 1099;
+width = 1096;
 },
 {
 hints = (
@@ -1372,7 +1372,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 1105;
+width = 1103;
 }
 );
 metricLeft = P;

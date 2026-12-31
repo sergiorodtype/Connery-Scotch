@@ -24,7 +24,7 @@ ref = e;
 },
 {
 anchor = top;
-pos = (150,-1);
+pos = (151,-1);
 ref = circumflexcomb;
 }
 );
@@ -44,7 +44,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 492;
+width = 494;
 },
 {
 background = {
@@ -66,7 +66,7 @@ ref = e;
 },
 {
 anchor = top;
-pos = (155,-1);
+pos = (158,-1);
 ref = circumflexcomb;
 }
 );
@@ -86,7 +86,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 552;
+width = 558;
 },
 {
 background = {
@@ -210,7 +210,7 @@ ref = e;
 },
 {
 anchor = top;
-pos = (144,0);
+pos = (142,0);
 ref = circumflexcomb;
 }
 );
@@ -230,7 +230,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 497;
+width = 498;
 }
 );
 unicode = 234;

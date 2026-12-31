@@ -22,7 +22,7 @@ shapes = (
 ref = ohorn;
 },
 {
-pos = (210,30);
+pos = (211,30);
 ref = dotbelowcomb;
 }
 );
@@ -42,7 +42,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 507;
+width = 506;
 },
 {
 background = {
@@ -62,7 +62,7 @@ shapes = (
 ref = ohorn;
 },
 {
-pos = (213,30);
+pos = (216,30);
 ref = dotbelowcomb;
 }
 );
@@ -142,7 +142,7 @@ shapes = (
 ref = ohorn;
 },
 {
-pos = (218,20);
+pos = (221,20);
 ref = dotbelowcomb;
 }
 );
@@ -200,7 +200,7 @@ shapes = (
 ref = ohorn;
 },
 {
-pos = (208,20);
+pos = (206,20);
 ref = dotbelowcomb;
 }
 );

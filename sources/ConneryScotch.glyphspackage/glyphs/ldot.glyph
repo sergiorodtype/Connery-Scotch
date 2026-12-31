@@ -23,7 +23,7 @@ ref = l;
 },
 {
 alignment = 1;
-pos = (172,96);
+pos = (184,96);
 ref = periodcentered;
 }
 );
@@ -43,7 +43,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 248;
+width = 279;
 },
 {
 background = {
@@ -107,7 +107,7 @@ ref = l;
 },
 {
 alignment = 1;
-pos = (170,96);
+pos = (181,96);
 ref = periodcentered;
 }
 );
@@ -127,7 +127,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 247;
+width = 272;
 },
 {
 background = {
@@ -179,7 +179,7 @@ alignment = -1;
 ref = l;
 },
 {
-pos = (172,96);
+pos = (182,96);
 ref = periodcentered;
 }
 );
@@ -209,7 +209,7 @@ alignment = -1;
 ref = l;
 },
 {
-pos = (213,91);
+pos = (225,91);
 ref = periodcentered;
 }
 );
