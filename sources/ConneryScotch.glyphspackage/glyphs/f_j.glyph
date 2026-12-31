@@ -222,7 +222,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 592;
+width = 585;
 },
 {
 background = {
@@ -666,7 +666,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 590;
+width = 583;
 },
 {
 background = {
@@ -1010,7 +1010,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 630;
+width = 623;
 },
 {
 hints = (
@@ -1132,7 +1132,7 @@ com.hugojourdan.ColorFlow = {
 "9" = 0;
 };
 };
-width = 638;
+width = 631;
 }
 );
 metricLeft = f;

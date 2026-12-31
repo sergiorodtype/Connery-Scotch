@@ -4120,12 +4120,12 @@ bracketright = 40;
 "@MMK_R_o.smcp" = -10;
 };
 "@MMK_L_a" = {
-"@MMK_R_a" = 10;
-"@MMK_R_b" = -4;
+"@MMK_R_b" = 0;
+"@MMK_R_g" = -12;
 "@MMK_R_j" = 0;
 "@MMK_R_question" = -12;
 "@MMK_R_t" = -10;
-"@MMK_R_u" = -14;
+"@MMK_R_u" = -24;
 "@MMK_R_v" = -32;
 "@MMK_R_x" = 10;
 "@MMK_R_y" = -20;
@@ -4259,7 +4259,7 @@ bracketright = 60;
 "@MMK_R_zero.dnom" = 36;
 };
 "@MMK_L_g" = {
-"@MMK_R_a" = -10;
+"@MMK_R_a" = -7;
 "@MMK_R_d" = -30;
 "@MMK_R_h" = -9;
 "@MMK_R_j" = 3;
@@ -4280,6 +4280,7 @@ bracketright = 60;
 "@MMK_R_A" = -60;
 };
 "@MMK_L_h" = {
+"@MMK_R_u" = -10;
 "@MMK_R_y" = -20;
 };
 "@MMK_L_h.sc" = {
@@ -4305,6 +4306,7 @@ bracketright = 60;
 };
 "@MMK_L_k" = {
 "@MMK_R_d" = 0;
+"@MMK_R_g" = -20;
 "@MMK_R_i" = 24;
 "@MMK_R_l" = 10;
 "@MMK_R_o" = -4;
@@ -4875,11 +4877,11 @@ bracketright = 40;
 };
 "@MMK_L_a" = {
 "@MMK_R_b" = -4;
-"@MMK_R_j" = -16;
+"@MMK_R_g" = -15;
 "@MMK_R_n" = 0;
 "@MMK_R_question" = -18;
 "@MMK_R_t" = -14;
-"@MMK_R_u" = -16;
+"@MMK_R_u" = -26;
 "@MMK_R_v" = -37;
 "@MMK_R_y" = -22;
 };
@@ -5018,7 +5020,7 @@ bracketright = 60;
 "@MMK_R_zero.dnom" = 40;
 };
 "@MMK_L_g" = {
-"@MMK_R_a" = -16;
+"@MMK_R_a" = -5;
 "@MMK_R_d" = -26;
 "@MMK_R_f" = 1;
 "@MMK_R_h" = -11;
@@ -5040,6 +5042,7 @@ bracketright = 60;
 "@MMK_R_O" = -9;
 };
 "@MMK_L_h" = {
+"@MMK_R_u" = -13;
 "@MMK_R_y" = -19;
 };
 "@MMK_L_h.sc" = {
@@ -5056,6 +5059,7 @@ bracketright = 60;
 "@MMK_L_j" = {
 "@MMK_R_b" = 20;
 "@MMK_R_f" = 0;
+"@MMK_R_g" = -10;
 "@MMK_R_h" = -9;
 "@MMK_R_j" = 8;
 "@MMK_R_z" = -18;
@@ -5682,11 +5686,12 @@ bracketright = 40;
 };
 "@MMK_L_a" = {
 "@MMK_R_b" = 0;
+"@MMK_R_g" = -25;
 "@MMK_R_j" = -41;
 "@MMK_R_n" = 0;
 "@MMK_R_question" = -26;
 "@MMK_R_t" = -24;
-"@MMK_R_u" = -23;
+"@MMK_R_u" = -33;
 "@MMK_R_v" = -53;
 "@MMK_R_y" = -29;
 };
@@ -5815,7 +5820,6 @@ bracketright = 60;
 "@MMK_R_zero.dnom" = 57;
 };
 "@MMK_L_g" = {
-"@MMK_R_a" = -24;
 "@MMK_R_d" = -20;
 "@MMK_R_f" = 10;
 "@MMK_R_h" = -14;
@@ -5832,6 +5836,7 @@ bracketright = 60;
 "@MMK_R_j.sc" = -30;
 };
 "@MMK_L_h" = {
+"@MMK_R_u" = -20;
 "@MMK_R_y" = -10;
 };
 "@MMK_L_h.sc" = {
@@ -5849,7 +5854,7 @@ bracketright = 60;
 "@MMK_R_b" = 20;
 "@MMK_R_f" = 0;
 "@MMK_R_h" = -4;
-"@MMK_R_j" = 48;
+"@MMK_R_j" = 28;
 "@MMK_R_z" = -31;
 };
 "@MMK_L_j.sc" = {
@@ -5860,7 +5865,7 @@ bracketright = 60;
 "@MMK_R_f" = 7;
 "@MMK_R_h" = 0;
 "@MMK_R_i" = 8;
-"@MMK_R_l" = 2;
+"@MMK_R_l" = 5;
 "@MMK_R_o" = -13;
 "@MMK_R_v" = 10;
 "@MMK_R_x" = 20;
@@ -6111,6 +6116,7 @@ five = -20;
 "@MMK_R_fraction" = 30;
 };
 "@MMK_L_u" = {
+"@MMK_R_h" = 20;
 "@MMK_R_v" = 0;
 };
 "@MMK_L_u.sc" = {
@@ -6443,12 +6449,12 @@ bracketright = 40;
 "@MMK_R_o.smcp" = -10;
 };
 "@MMK_L_a" = {
-"@MMK_R_a" = 10;
 "@MMK_R_b" = -4;
+"@MMK_R_g" = -13;
 "@MMK_R_j" = 0;
 "@MMK_R_question" = -12;
 "@MMK_R_t" = -10;
-"@MMK_R_u" = -14;
+"@MMK_R_u" = -24;
 "@MMK_R_v" = -40;
 "@MMK_R_y" = -20;
 };
@@ -6578,7 +6584,7 @@ bracketright = 60;
 "@MMK_R_zero.dnom" = 36;
 };
 "@MMK_L_g" = {
-"@MMK_R_a" = -10;
+"@MMK_R_a" = -7;
 "@MMK_R_d" = -30;
 "@MMK_R_h" = -8;
 "@MMK_R_j" = 3;
@@ -6598,6 +6604,7 @@ bracketright = 60;
 "@MMK_R_A" = -60;
 };
 "@MMK_L_h" = {
+"@MMK_R_u" = -10;
 "@MMK_R_y" = -20;
 };
 "@MMK_L_h.sc" = {
@@ -7193,11 +7200,12 @@ bracketright = 40;
 "@MMK_L_a" = {
 "@MMK_R_a" = 1;
 "@MMK_R_b" = -4;
+"@MMK_R_g" = -17;
 "@MMK_R_j" = -14;
 "@MMK_R_n" = 0;
 "@MMK_R_question" = -18;
 "@MMK_R_t" = -13;
-"@MMK_R_u" = -16;
+"@MMK_R_u" = -26;
 "@MMK_R_v" = -46;
 "@MMK_R_y" = -23;
 };
@@ -7335,7 +7343,7 @@ bracketright = 60;
 "@MMK_R_zero.dnom" = 40;
 };
 "@MMK_L_g" = {
-"@MMK_R_a" = -16;
+"@MMK_R_a" = -5;
 "@MMK_R_d" = -26;
 "@MMK_R_f" = 1;
 "@MMK_R_h" = -11;
@@ -7356,6 +7364,7 @@ bracketright = 60;
 "@MMK_R_O" = -9;
 };
 "@MMK_L_h" = {
+"@MMK_R_u" = -13;
 "@MMK_R_y" = -19;
 };
 "@MMK_L_h.sc" = {
@@ -8005,13 +8014,13 @@ bracketright = 40;
 "@MMK_R_o.smcp" = -10;
 };
 "@MMK_L_a" = {
-"@MMK_R_a" = 13;
 "@MMK_R_b" = 0;
+"@MMK_R_g" = -23;
 "@MMK_R_j" = -39;
 "@MMK_R_n" = 0;
 "@MMK_R_question" = -26;
 "@MMK_R_t" = -24;
-"@MMK_R_u" = -23;
+"@MMK_R_u" = -33;
 "@MMK_R_v" = -53;
 "@MMK_R_y" = -29;
 };
@@ -8142,7 +8151,6 @@ bracketright = 60;
 "@MMK_R_zero.dnom" = 57;
 };
 "@MMK_L_g" = {
-"@MMK_R_a" = -24;
 "@MMK_R_d" = -20;
 "@MMK_R_f" = 10;
 "@MMK_R_h" = -13;
@@ -8159,6 +8167,7 @@ bracketright = 60;
 "@MMK_R_h.sc" = -9;
 };
 "@MMK_L_h" = {
+"@MMK_R_u" = -20;
 "@MMK_R_y" = -10;
 };
 "@MMK_L_h.sc" = {
@@ -8190,6 +8199,7 @@ bracketright = 60;
 "@MMK_R_i" = 8;
 "@MMK_R_l" = 2;
 "@MMK_R_o" = -13;
+"@MMK_R_u" = 10;
 "@MMK_R_v" = 10;
 "@MMK_R_x" = 20;
 "@MMK_R_y" = 10;
